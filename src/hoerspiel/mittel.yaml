@@ -1,0 +1,95 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Mittel des Hörspiels
+description: "Stimme, Geräusch, Musik und Stille: So entsteht im Ohr eine Stimmung."
+competencies: [hoerspiel]
+scope: |
+  Die Seite zeigt vier Mittel des Hörspiels: die Stimme (laut, leise, schnell, langsam, zitternd), Geräusche, Musik
+  und Stille. Sie erzeugen eine Stimmung, zum Beispiel unheimlich, fröhlich, spannend oder traurig. Ton hört man auf
+  der Seite nicht; die Klänge stehen als Beschreibung da.
+blocks:
+  - type: section
+    id: einstieg
+    title: Augen zu
+    blocks:
+      - type: single-choice
+        id: knarren
+        text: "In einem Hörspiel hörst du Schritte auf knarrendem Holz und jemanden, der leise flüstert. Was macht das mit dir?"
+        options:
+          - text: Es klingt vor allem lustig
+            correct: false
+            info: Knarren und Flüstern klingen eher, als ob jemand heimlich unterwegs ist.
+          - text: Es macht neugierig und etwas unheimlich
+            correct: true
+            info: Leises Flüstern und knarrendes Holz lassen dich lauschen.
+          - text: Es macht gar nichts, denn man sieht nichts
+            correct: false
+            info: Gerade weil du nichts siehst, hörst du genauer hin.
+        explanation: Im Hörspiel erzählen auch die Klänge.
+  - type: section
+    id: regel
+    title: Vier Mittel
+    blocks:
+      - type: table
+        caption: Womit ein Hörspiel arbeitet
+        header: [Mittel, Beispiel, Wirkung]
+        rows:
+          - [Stimme, "leise und zitternd", "Angst"]
+          - [Geräusch, "Donner, Schritte", "zeigt, was passiert und wo"]
+          - [Musik, "schnell und hell", "gute Laune"]
+          - [Stille, "plötzlich nichts", "Spannung"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: „Die Wörter erzählen alles.“ Derselbe Satz klingt geflüstert ganz anders als gerufen.
+  - type: section
+    id: pruefen
+    title: Welche Stimmung?
+    blocks:
+      - type: vue-component
+        id: stimmungen
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: stimmungen
+          anzahl: 5
+          texte:
+            karte: Wähle zu jeder Beschreibung eine Stimmung.
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Wähle zu jeder Karte eine Stimmung. Dann kannst du prüfen.
+            grenzfall: Knifflig war
+        examples:
+          accepted:
+            - { seed: 1, answer: { h8: traurig, h4: froehlich, h3: froehlich, h6: spannend, h9: unheimlich } }
+          rejected:
+            - { seed: 1, answer: { h8: froehlich, h4: froehlich, h3: froehlich, h6: spannend, h9: unheimlich } }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: matching
+        id: mittel-arten
+        text: Welches Mittel ist das?
+        explanation: Stimme, Geräusch, Musik und Stille arbeiten zusammen.
+        pairs:
+          - { left: "Jemand flüstert zitternd.", right: Stimme }
+          - { left: "Eine Scheibe klirrt.", right: Geräusch }
+          - { left: "Eine Trommel wird immer schneller.", right: Musik }
+          - { left: "Drei Sekunden hört man nichts.", right: Stille }
+      - type: single-choice
+        id: gleicher-satz
+        text: "Der Satz „Du bist wieder da!“ soll erschrocken klingen. Wie spricht man ihn am besten?"
+        options:
+          - text: Langsam und fröhlich singend
+            correct: false
+            info: So klingt Freude, nicht Schreck.
+          - text: Schnell, hoch und mit kurzem Luftholen
+            correct: true
+            info: Schreck macht die Stimme schnell und hoch.
+          - text: Ganz gleichmäßig wie beim Vorlesen einer Liste
+            correct: false
+            info: Ohne Veränderung hört man kein Gefühl.
+          - text: Laut lachend
+            correct: false
+            info: Lachen klingt nach Spaß.
+        explanation: Die Stimme macht den Satz zu einem Gefühl.

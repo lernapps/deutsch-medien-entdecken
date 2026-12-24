@@ -211,7 +211,7 @@ page, which a link. -->
 - [x] Kapitel 2: wann, wozu, belege, urteil, vergleichen; Checkliste mit simulierter Quelle
 - [x] Kapitel 1: SuchSimulation, Seiten suchen und bibliothek
 - [x] Kapitel 3: Sortieren (Kopie), Medientag, Seiten zwecke und medientag
-- [ ] Kapitel 4: Wiederholung, ComicStelle, Ordnen (Kopie), drei Seiten
+- [x] Kapitel 4: Wiederholung, ComicStelle, Ordnen (Kopie), drei Seiten
 - [ ] Kapitel 5: Seiten mittel und szene
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

@@ -82,3 +82,67 @@
         fach: gestalten,
         hinweis: "Was entsteht am Ende?",
       }
+- id: stimmungen
+  auftrag: "Hörspiel: Welche Stimmung erzeugt das Mittel?"
+  faecher:
+    - { id: unheimlich, name: unheimlich }
+    - { id: froehlich, name: fröhlich }
+    - { id: spannend, name: spannend }
+    - { id: traurig, name: traurig }
+  karten:
+    - {
+        id: h1,
+        text: "Eine Tür knarrt langsam, irgendwo heult der Wind.",
+        fach: unheimlich,
+        hinweis: "Würdest du hier allein weitergehen?",
+      }
+    - {
+        id: h2,
+        text: "Eine Stimme flüstert ganz leise deinen Namen, niemand ist zu sehen.",
+        fach: unheimlich,
+        hinweis: "Wie fühlt sich eine Stimme an, deren Herkunft keiner kennt?",
+      }
+    - {
+        id: h3,
+        text: "Schnelle Flöten und Klatschen, Kinder lachen.",
+        fach: froehlich,
+        hinweis: "Würdest du dazu hüpfen oder stillsitzen?",
+      }
+    - {
+        id: h4,
+        text: "Vögel zwitschern, eine helle Stimme ruft: „Guten Morgen!“",
+        fach: froehlich,
+        hinweis: "Welche Laune hat man bei solchen Geräuschen?",
+      }
+    - {
+        id: h5,
+        text: "Ein Herz klopft immer schneller, dazu ein tiefer Ton, der anschwillt.",
+        fach: spannend,
+        hinweis: "Was erwartest du als Nächstes? Passiert gleich etwas?",
+      }
+    - {
+        id: h6,
+        text: "Eine Uhr tickt laut, die Stimme wird schneller: „Gleich ist es zu spät!“",
+        fach: spannend,
+        hinweis: "Wie klingt es, wenn die Zeit knapp wird?",
+      }
+    - {
+        id: h7,
+        text: "Eine langsame Geige, dazu leises Schluchzen.",
+        fach: traurig,
+        hinweis: "Welches Gefühl gehört zum Weinen?",
+      }
+    - {
+        id: h8,
+        text: "Regen am Fenster, eine zitternde Stimme sagt: „Er kommt nicht wieder.“",
+        fach: traurig,
+        hinweis: "Hör auf die Worte und die Stimme. Was ist passiert?",
+      }
+    - {
+        id: h9,
+        text: "Völlige Stille, dann ein einzelnes Tropfen.",
+        fach: unheimlich,
+        auch: spannend,
+        hinweis: "Was tut Stille mit dir, wenn du nicht weißt, was kommt?",
+        grenzfall: "Beides passt, „unheimlich“ und „spannend“: Die Stille lässt dich warten und weckt Unbehagen.",
+      }

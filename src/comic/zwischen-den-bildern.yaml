@@ -64,6 +64,7 @@ blocks:
         component: Ordnen
         props:
           runden: { data: ordnen }
+          auswahl: kuehlschrank,drachen
           texte:
             frage: Bring die Panels mit den Pfeilen in die richtige Reihenfolge.
             hoch: Nach oben

@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Hörspiel
+summary: Wie Stimmen, Geräusche, Musik und Stille eine Stimmung erzeugen.
+pages: [mittel, szene]

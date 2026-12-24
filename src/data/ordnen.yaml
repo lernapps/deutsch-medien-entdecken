@@ -55,3 +55,30 @@
         platz: 5,
         hinweis: "Zurückholen muss man nur, was weg ist.",
       }
+- id: szene-fenster
+  auftrag: "Hörspiel: Aus ruhig wird unheimlich, dann lustig. Bring das Skript in die richtige Reihenfolge."
+  saetze:
+    - {
+        id: s1,
+        text: "(Leise Musik. Regen am Fenster.) LEA liest ruhig vor.",
+        platz: 1,
+        hinweis: "Die Szene soll ruhig beginnen.",
+      }
+    - {
+        id: s2,
+        text: "(Ein lautes Klopfen. Die Musik bricht ab.) LEA (flüstert): Wer ist da?",
+        platz: 2,
+        hinweis: "Unheimlich wird es erst nach der Ruhe.",
+      }
+    - {
+        id: s3,
+        text: "(Langsame Schritte. Die Tür knarrt.) BEN (zittert): Mach nicht auf!",
+        platz: 3,
+        hinweis: "Wer warnt, hat das Klopfen schon gehört.",
+      }
+    - {
+        id: s4,
+        text: "(Miauen.) LEA (lacht): Es ist nur die Katze vom Hausmeister!",
+        platz: 4,
+        hinweis: "Die Auflösung kommt nach der Warnung.",
+      }
