@@ -98,3 +98,12 @@ blocks:
             correct: false
             info: Lachen klingt nach Spaß.
         explanation: Die Stimme macht den Satz zu einem Gefühl.
+      - type: matching
+        id: was-erzaehlt
+        text: Was erzählt dir das Gehörte, ohne dass jemand es sagt?
+        explanation: Geräusche und Stimmen verraten Ort, Zeit und Gefühl.
+        pairs:
+          - { left: "Schulgong, dann viele Schritte und Rufe", right: eine Pause beginnt }
+          - { left: "Grillen zirpen, eine Eule ruft", right: es ist Nacht }
+          - { left: "Hallende Schritte und Tropfen", right: "eine Höhle oder ein großer leerer Raum" }
+          - { left: "Eine Stimme bricht ab und schluckt", right: jemand ist traurig }

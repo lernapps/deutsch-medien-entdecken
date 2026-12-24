@@ -108,3 +108,20 @@ blocks:
             correct: false
             info: Mit „Geschenk“ findest du eher Dinge zum Kaufen.
         explanation: Füge das Wort hinzu, das zu deiner Frage gehört.
+      - type: multiple-choice
+        id: anzeige-zeichen
+        text: "Du siehst einen Treffer. Was spricht dafür, dass er dir etwas verkaufen will?"
+        options:
+          - text: Über dem Titel steht „Anzeige“.
+            correct: true
+            info: Dafür hat jemand bezahlt, damit du es zuerst siehst.
+          - text: In der Vorschau steht ein Preis.
+            correct: true
+            info: Ein Preis zeigt, dass es etwas zu kaufen gibt.
+          - text: Der Titel enthält dein Suchwort.
+            correct: false
+            info: Das tun auch Seiten, die nichts verkaufen.
+          - text: Die Adresse endet auf „.example“.
+            correct: false
+            info: Alle Adressen hier sind erfunden. Sie sagen nichts über den Zweck.
+        explanation: Achte auf das Wort „Anzeige“ und auf Preise.
