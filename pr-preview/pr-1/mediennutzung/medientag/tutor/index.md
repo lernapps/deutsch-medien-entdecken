@@ -109,7 +109,7 @@ Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Am Abend habe ich zwei Stunden gespielt und war danach gereizt. – Dauer, Tätigkeit und Befinden stehen da.
   - ✗ Mein Abend war total schlecht und völlig sinnlos. – Das ist nur ein Urteil. Was Mia getan hat, fehlt.
-  - ✗ Spiele sind immer schlecht für alle Menschen auf der Welt. – Das ist eine Behauptung über alle, nicht Mias Tag.
+  - ✗ Ich habe wie immer viel zu lange gespielt. – „Viel zu lange“ bewertet nur. Dauer und Befinden fehlen.
 - Lösung: Am Abend habe ich zwei Stunden gespielt und war danach gereizt.
 - Erklärung: Erst beschreiben, dann überlegen, was du ändern willst.
 - Link: [../?via=tutor#mia-satz](../?via=tutor#mia-satz)

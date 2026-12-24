@@ -71,12 +71,12 @@ Bild und Text:
 
 ### Aufgabe chaos
 
-- Aufgabe: Ein Panel zeigt ein Kind, dem die Haare wild nach allen Seiten stehen. Darunter steht: „Meine Frisur sitzt perfekt.“ Warum ist das lustig?
+- Aufgabe: Ein Bildfeld im Comic (Panel) zeigt ein Kind, dem die Haare wild nach allen Seiten stehen. Darunter steht: „Meine Frisur sitzt perfekt.“ Warum ist das lustig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Weil das Bild genau das zeigt, was im Text steht – Schau auf die Haare. Sitzt da etwas?
   - ✓ Weil Text und Bild Gegenteiliges sagen – Der Widerspruch macht die Stelle komisch.
-  - ✗ Weil der Text sehr kurz ist – Kurze Texte sind nicht von selbst lustig.
+  - ✗ Weil das Bild etwas Neues zum Text ergänzt – Das Bild fügt nicht nur etwas hinzu. Es sagt das Gegenteil.
 - Lösung: Weil Text und Bild Gegenteiliges sagen
 - Erklärung: Comics spielen oft damit, dass Text und Bild nicht übereinstimmen.
 - Link: [../?via=tutor#chaos](../?via=tutor#chaos)
@@ -175,7 +175,7 @@ Bild und Text:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Nichts, der Text erklärt alles – Die Haltung sagt etwas, das im Text fehlt.
   - ✓ Vielleicht geht es ihr in Wahrheit nicht gut – Das Bild zeigt das Gefühl und widerspricht dem Satz.
-  - ✗ Die Figur ist sehr groß – Hängende Schultern sagen nichts über die Größe.
+  - ✗ Die Figur ist heute sehr zufrieden – Hängende Schultern und gesenkter Blick passen nicht zu Zufriedenheit.
 - Lösung: Vielleicht geht es ihr in Wahrheit nicht gut
 - Erklärung: Körperhaltung und Blick erzählen mit.
 - Link: [../?via=tutor#gefuehl](../?via=tutor#gefuehl)
