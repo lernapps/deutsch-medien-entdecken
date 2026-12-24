@@ -1,0 +1,13 @@
+# Die Mittel des Hörspiels
+
+Die Seite zeigt vier Mittel des Hörspiels: die Stimme (laut, leise, schnell, langsam, zitternd), Geräusche, Musik
+und Stille. Sie erzeugen eine Stimmung, zum Beispiel unheimlich, fröhlich, spannend oder traurig. Ton hört man auf
+der Seite nicht; die Klänge stehen als Beschreibung da.
+
+## Gehört nicht dazu
+
+- Infografiken, Referate und Privatsphäre im Netz
+- Schnitt und Ton im Film
+- Falschmeldungen, Quellenangaben und Algorithmen
+
+Alle Seiten des Kapitels: [Scope des Kapitels](../../scope/)
