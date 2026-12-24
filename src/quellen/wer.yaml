@@ -42,7 +42,7 @@ blocks:
           geschrieben hat, und oft auch den Beruf. Sie steht oft über dem Text. Das **Impressum** steht oft ganz unten, oder unten führt ein Link dorthin.
       - type: definition
         term: Fachbezug
-        explanation: Jemand hat durch Beruf oder Aufgabe mit dem Thema zu tun.
+        explanation: Ein Name allein reicht nicht. Die Person muss durch Beruf oder Aufgabe mit dem Thema zu tun haben.
       - type: definition
         term: Impressum
         explanation: Die Angaben dazu, wer für eine Seite verantwortlich ist, mit Name und Anschrift.
@@ -51,10 +51,6 @@ blocks:
           In einem **Netzwerk** schreiben viele Menschen kurze **Beiträge**. Wer schreibt, steht beim **Profil**
           (seiner Visitenkarte). Das Impressum des Netzwerks nennt nur die Firma, die das Netzwerk betreibt. Eine
           Firma heißt oft GmbH.
-      - type: text
-        text: |
-          Ein Name allein reicht nicht. Frag auch: **Kennt sich die Person mit dem Thema aus?** Das nennen wir
-          **Fachbezug**: Sie hat durch ihren Beruf oder ihre Aufgabe damit zu tun.
       - type: table
         caption: Was bedeutet das, was du findest?
         header: [Du findest, Wer?]
