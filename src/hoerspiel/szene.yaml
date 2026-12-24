@@ -79,9 +79,9 @@ blocks:
           - text: Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist
             correct: true
             info: In der Stille fällt ein einzelnes Geräusch besonders auf.
-          - text: Damit die Szene kürzer wird
+          - text: Damit man erfährt, wo die Szene spielt, mehr nicht
             correct: false
-            info: Stille braucht Zeit. Kürzer wird nichts.
+            info: "Ein Tropfen verrät etwas vom Ort, soll aber vor allem gespannt machen."
           - text: Weil ein Hörspiel immer so anfangen muss
             correct: false
             info: Es gibt viele Anfänge. Hier soll es unheimlich beginnen.

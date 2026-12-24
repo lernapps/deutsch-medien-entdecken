@@ -11,6 +11,7 @@ const props = defineProps<{
     frage: string;
     woerter: string[];
     zuWeit: string;
+    zuEng: string;
     fuellwoerter: string[];
     nebenbei: string;
     treffer: {

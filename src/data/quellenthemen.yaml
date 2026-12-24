@@ -15,8 +15,10 @@
   beleg: "Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34"
   vage: "Fachleute sagen das."
   fachName: Dr. Mira Sonnfeld
+  fachName2: Dr. Ina Moser
   fachRolle: Tierärztin im Zoo Musterstadt
   ohneName: Dr. Eva Kurz
+  ohneName2: Dr. Lea Winter
   ohneRolle: Zahnärztin
   fachGrund: "Eine Tierärztin im Zoo kennt die Tiere dort."
   ohneGrund: "Zahnärzte kennen sich mit Zähnen aus, nicht mit dem Schlaf von Koalas."
@@ -35,8 +37,10 @@
   beleg: "Quelle: Museum für Naturkunde Musterstadt, Ausstellung „Spinnen“"
   vage: "Fachleute sagen das."
   fachName: Karl Feld
+  fachName2: Jonas Reich
   fachRolle: Biologe am Museum Musterstadt
   ohneName: Ben Roth
+  ohneName2: Max Adler
   ohneRolle: hat ein Spinnen-Poster
   fachGrund: "Ein Biologe im Museum erforscht Tiere."
   ohneGrund: "Ein Poster zeigt, dass man Spinnen mag, nicht, dass man sie erforscht."
@@ -55,8 +59,10 @@
   beleg: "Quelle: Zoo Musterstadt, Infotafel am Elefantengehege"
   vage: "Fachleute sagen das."
   fachName: Lena Ostrowski
+  fachName2: Aylin Kaya
   fachRolle: Tierpflegerin bei den Elefanten im Zoo Musterstadt
   ohneName: Petra Wirth
+  ohneName2: Julia Stein
   ohneRolle: Hundetrainerin
   fachGrund: "Eine Pflegerin bei den Elefanten sieht täglich, wie sie trinken."
   ohneGrund: "Eine Hundetrainerin kennt Hunde, nicht Elefanten."
@@ -75,8 +81,10 @@
   beleg: "Quelle: Aushang am Eingang des Zoos"
   vage: "Man sagt das so."
   fachName: Sara Demir
+  fachName2: Leon Horn
   fachRolle: arbeitet an der Zookasse
   ohneName: Tim Sauer
+  ohneName2: Emma Kurt
   ohneRolle: war einmal im Zoo
   fachGrund: "Wer an der Kasse arbeitet, kennt die Öffnungszeiten."
   ohneGrund: "Ein Besuch macht niemanden zur Stelle für Öffnungszeiten."
@@ -95,8 +103,10 @@
   beleg: "Quelle: Wiegeliste des Tierparks Musterstadt"
   vage: "Fachleute sagen das."
   fachName: Paul Brandt
+  fachName2: Omar Said
   fachRolle: Tierpfleger im Tierpark Musterstadt
   ohneName: Nina Alt
+  ohneName2: Clara Vogt
   ohneRolle: schreibt Pferdebücher
   fachGrund: "Ein Tierpfleger wiegt und versorgt die Tiere."
   ohneGrund: "Bücher über Pferde sagen nichts über das Gewicht eines Kaninchens."

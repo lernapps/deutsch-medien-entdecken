@@ -32,6 +32,8 @@ const props = defineProps<{
     ohneRolle: string;
     fachGrund: string;
     ohneGrund: string;
+    fachName2: string;
+    ohneName2: string;
   }[];
   quellentypen: {
     /** @verbatim */
@@ -64,6 +66,7 @@ const props = defineProps<{
   /** @verbatim */
   auswahl?: string;
   urteil?: boolean;
+  knapp?: boolean;
   /** @verbatim */
   modus?: "pruefen" | "vergleichen";
   /** @verbatim */

@@ -65,9 +65,9 @@ blocks:
           typen: seite,beitrag
         examples:
           accepted:
-            - { seed: 1, answer: { wer: { wert: unbekannt, stelle: autor }, wann: { wert: kein, stelle: datum } } }
-          rejected:
             - { seed: 1, answer: { wer: { wert: fach, stelle: autor }, wann: { wert: kein, stelle: datum } } }
+          rejected:
+            - { seed: 1, answer: { wer: { wert: ohne, stelle: autor }, wann: { wert: kein, stelle: datum } } }
   - type: section
     id: uebung
     title: Jetzt du

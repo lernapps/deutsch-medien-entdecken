@@ -25,9 +25,9 @@ blocks:
           - text: Der Zweck hängt davon ab, wozu jemand es nutzt.
             correct: true
             info: Mia informiert sich, Ole unterhält sich.
-          - text: Ein Tablet oder Video dient immer zum Spielen.
+          - text: Der Zweck ist Unterhalten, weil Videos dafür gemacht sind.
             correct: false
-            info: Mit beidem kann man auch nachschlagen oder lernen.
+            info: "Mia nutzt dasselbe Video für ihr Referat."
         explanation: Frag immer, wozu du etwas nutzt, nicht nur, was du nutzt.
   - type: section
     id: regel

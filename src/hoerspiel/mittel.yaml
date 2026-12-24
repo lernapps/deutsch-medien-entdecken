@@ -19,15 +19,15 @@ blocks:
         id: knarren
         text: "In einem Hörspiel hörst du Schritte auf knarrendem Holz und jemanden, der leise flüstert. Was macht das mit dir?"
         options:
-          - text: Es klingt vor allem lustig
+          - text: Es klingt gemütlich, wie ein Nachmittag zu Hause
             correct: false
-            info: Knarren und Flüstern klingen eher, als ob jemand heimlich unterwegs ist.
+            info: "Knarren und Flüstern lassen eher aufhorchen."
           - text: Es macht neugierig und etwas unheimlich
             correct: true
             info: Leises Flüstern und knarrendes Holz lassen dich lauschen.
-          - text: Es macht gar nichts, denn man sieht nichts
+          - text: Es macht traurig, wie bei einem Abschied
             correct: false
-            info: Gerade weil du nichts siehst, hörst du genauer hin.
+            info: "Nichts in den Geräuschen spricht von Trauer."
         explanation: Im Hörspiel erzählen auch die Klänge.
   - type: section
     id: regel

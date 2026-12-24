@@ -13,29 +13,29 @@ blocks:
     blocks:
       - type: single-choice
         id: ganzer-satz
-        text: "Du willst wissen: Wie lange hält ein Igel Winterschlaf? Was tippst du in die Suche?"
+        text: "Du willst wissen, wie viele Monate ein Igel die kalte Zeit verschläft. Was tippst du in die Suche?"
         options:
-          - text: Tiere
+          - text: Winterschlaf Tiere
             correct: false
-            info: Das findet alles über alle Tiere. Deine Antwort geht darin unter.
+            info: Das findet alle Tiere mit Winterschlaf. Der Igel geht darin unter.
           - text: Igel Winterschlaf Dauer
             correct: true
             info: Diese Wörter nennen das Tier und das, was du wissen willst.
-          - text: Ich möchte bitte wissen, wie lange er das macht
+          - text: Igel Garten Winter
             correct: false
-            info: Wer ist „er“, und was macht er? Die Suche kennt dein Gespräch nicht.
-        explanation: Gute Suchwörter nennen das Tier und das, was du wissen willst.
+            info: Das führt zu Gartentipps. Nach der Dauer fragt es nicht.
+        explanation: Gute Suchwörter nennen das Tier und das, was du wissen willst, oft mit anderen Wörtern als in deiner Frage.
   - type: section
     id: regel
     title: Aus der Frage werden Suchwörter
     blocks:
       - type: definition
         term: Suchwörter
-        explanation: Die wichtigen Wörter deiner Frage, die du in die Suche tippst.
+        explanation: Kurze Wörter, die nennen, was du wissen willst, und die du in die Suche tippst.
       - type: text
         text: |
-          **Suchwörter** sind die wichtigen Wörter deiner Frage. Lass Füllwörter weg (wie, ein, bitte). Nimm kein Wort,
-          das viel zu weit ist. Danach zeigt die Suche **Treffer**: Titel, Adresse und eine kurze Vorschau.
+          **Suchwörter** nennen das Wichtige an deiner Frage. Oft passt ein anderes Wort besser: Aus „Wie schnell?“ wird
+          „Geschwindigkeit“. Lass Füllwörter weg. Nimm kein Wort, das viel zu weit, zu eng oder nebensächlich ist. Danach zeigt die Suche **Treffer**: Titel, Adresse und eine kurze Vorschau.
       - type: table
         caption: Frage und Suchwörter
         header: [Deine Frage, Gute Suchwörter]
@@ -64,7 +64,7 @@ blocks:
           art: suchwoerter
         examples:
           accepted:
-            - { seed: 1, answer: { woerter: [Koala, schläft, Stunden] } }
+            - { seed: 1, answer: { woerter: [Koala, Schlaf, Stunden] } }
           rejected:
             - { seed: 1, answer: { woerter: [Koala, Tiere, Wie] } }
       - type: vue-component

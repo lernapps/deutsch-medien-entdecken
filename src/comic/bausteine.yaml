@@ -19,9 +19,9 @@ blocks:
           - text: Ein Geräusch, das du dir beim Lesen vorstellen sollst
             correct: true
             info: Die großen Buchstaben machen das Niesen hörbar.
-          - text: Den Namen des Kühlschranks
+          - text: Ein Wort, das Ben laut sagt
             correct: false
-            info: Namen stehen nicht so groß und schräg in der Luft. Lies das Wort laut.
+            info: "Dann stünde es in einer Sprechblase mit Spitze zu Ben."
           - text: Was eine Figur denkt
             correct: false
             info: Gedanken stehen in einer Blase. Hier steht das Wort frei im Bild.
@@ -100,9 +100,9 @@ blocks:
           - text: Mit Bewegungslinien neben dem Glas
             correct: true
             info: Striche zeigen, dass sich das Glas bewegt.
-          - text: Mit einem Blocktext „Tisch“
+          - text: Mit einem Blocktext „Kurz darauf“
             correct: false
-            info: Das nennt den Ort, aber keine Bewegung.
+            info: "Der Blocktext erzählt von der Zeit. Er zeigt keine Bewegung."
           - text: Mit einer Gedankenblase über dem Glas
             correct: false
             info: Ein Glas denkt normalerweise nicht, und Bewegung zeigt sie auch nicht.

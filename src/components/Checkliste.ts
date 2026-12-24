@@ -83,6 +83,7 @@ export function generate(seed: number, props: Props): Task {
     wozu: schlecht.has("wozu") ? einer(["unterhalten", "verkaufen", "ueberzeugen"] as const, next) : "informieren",
     belege: schlecht.has("belege") ? einer(["vage", "keine"] as const, next) : "genannt",
   };
+  plan.variante = Math.floor(next() * 6);
   const quelle = baue(plan, props.themen, props.quellentypen, props.meldungen);
   // „Passt der Treffer?“: nicht erfüllt, wenn die Suchfrage zu einem anderen Thema gehört.
   const suchfrage = schlecht.has("treffer")

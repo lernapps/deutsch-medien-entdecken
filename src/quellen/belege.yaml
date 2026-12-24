@@ -67,10 +67,10 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    wer: { wert: fach, stelle: autor },
+                    wer: { wert: ohne, stelle: autor },
                     wann: { wert: kein, stelle: datum },
-                    wozu: { wert: ueberzeugen, stelle: text },
-                    belege: { wert: vage, stelle: beleg },
+                    wozu: { wert: unterhalten, stelle: text },
+                    belege: { wert: keine, stelle: beleg },
                   },
               }
           rejected:
@@ -78,10 +78,10 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    wer: { wert: fach, stelle: autor },
+                    wer: { wert: ohne, stelle: autor },
                     wann: { wert: kein, stelle: datum },
                     wozu: { wert: informieren, stelle: text },
-                    belege: { wert: vage, stelle: beleg },
+                    belege: { wert: keine, stelle: beleg },
                   },
               }
   - type: section

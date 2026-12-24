@@ -59,9 +59,9 @@ blocks:
           stufe: mehrere
         examples:
           accepted:
-            - { seed: 1, answer: { wahl: B } }
-          rejected:
             - { seed: 1, answer: { wahl: A } }
+          rejected:
+            - { seed: 1, answer: { wahl: B } }
       - type: text
         text: Jetzt ist es schwerer. Nur bei **einer** der vier Fragen fällt die Antwort anders aus.
       - type: vue-component
@@ -79,9 +79,9 @@ blocks:
           stufe: eine
         examples:
           accepted:
-            - { seed: 1, answer: { wahl: A } }
-          rejected:
             - { seed: 1, answer: { wahl: B } }
+          rejected:
+            - { seed: 1, answer: { wahl: A } }
   - type: section
     id: uebung
     title: Deine eigene Quelle

@@ -34,6 +34,8 @@ export interface Props {
   auswahl?: string | undefined;
   /** Das Urteil ist verlangt. */
   urteil?: boolean | undefined;
+  /** Höchstens eine Frage fällt schlecht aus: An einem Merkmal hängt das Urteil. */
+  knapp?: boolean | undefined;
   /** @verbatim */
   modus?: "pruefen" | "vergleichen" | undefined;
   /** Bei `vergleichen`: unterscheiden sich die Quellen in einer oder in mehreren Antworten? @verbatim */
@@ -108,8 +110,9 @@ export function generate(seed: number, props: Props): Task {
   const thema = einer(themen, next);
   const aktiv = aktiveFragen(props);
   const modus = props.modus ?? "pruefen";
-  const bau = (k: Kombi, typ: string) =>
-    baue({ ...k, typ, thema: thema.id }, props.themen, props.quellentypen, props.meldungen);
+  const variante = Math.floor(next() * 6);
+  const bau = (k: Kombi & { variante?: number }, typ: string) =>
+    baue({ variante, ...k, typ, thema: thema.id }, props.themen, props.quellentypen, props.meldungen);
 
   if (modus === "vergleichen") {
     const stufe = props.stufe ?? "mehrere";
@@ -135,7 +138,7 @@ export function generate(seed: number, props: Props): Task {
             );
           });
     const schlecht = einer(kandidaten, next);
-    const paar = [bau(gut, typ), bau(schlecht, typ)];
+    const paar = [bau(gut, typ), bau({ ...schlecht, variante: variante + 1 }, typ)];
     const [a, b] = next() < 0.5 ? paar : [paar[1] as Quelle, paar[0] as Quelle];
     // Zwei Seiten haben zwei Adressen. Die zweite Stelle bekommt sie, damit die Adresse nichts verrät.
     const zweite = b!.adresse ? { ...b!, adresse: b!.adresse.replace(".example", "-portal.example") } : b!;
@@ -144,7 +147,20 @@ export function generate(seed: number, props: Props): Task {
 
   const typ = einer(typen, next).id;
   let kombi: Kombi;
-  if (props.urteil) {
+  if (props.urteil && props.knapp) {
+    const gute = { wer: "fach", wann: "passt", wozu: "informieren", belege: "genannt" };
+    const maengel = (k: Kombi) => {
+      const w = werteVon({ ...k, typ: "", thema: "" }, thema.zeitkritisch);
+      return FRAGEN.filter((f) => w[f] !== gute[f]);
+    };
+    const moeglich = KOMBIS.filter((k) => maengel(k).length <= 1);
+    // „Datum alt“ ist nur bei zeitkritischen Themen ein Mangel; erst die Frage ziehen, dann die Quelle.
+    const frage = next() < 0.4 ? undefined : einer(FRAGEN, next);
+    kombi = einer(
+      moeglich.filter((k) => maengel(k)[0] === frage),
+      next,
+    );
+  } else if (props.urteil) {
     // Erst das Urteil ziehen, damit „verlässlich“ nicht selten ist.
     const ziel = einer(URTEILE, next);
     kombi = einer(

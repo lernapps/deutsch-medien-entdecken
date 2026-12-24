@@ -69,9 +69,9 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    wer: { wert: fach, stelle: autor },
+                    wer: { wert: ohne, stelle: autor },
                     wann: { wert: kein, stelle: datum },
-                    wozu: { wert: ueberzeugen, stelle: text },
+                    wozu: { wert: unterhalten, stelle: text },
                   },
               }
           rejected:
@@ -79,7 +79,7 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    wer: { wert: fach, stelle: autor },
+                    wer: { wert: ohne, stelle: autor },
                     wann: { wert: kein, stelle: datum },
                     wozu: { wert: informieren, stelle: text },
                   },

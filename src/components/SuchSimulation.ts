@@ -24,6 +24,7 @@ export interface Suchthema {
   frage: string;
   woerter: string[];
   zuWeit: string;
+  zuEng: string;
   fuellwoerter: string[];
   nebenbei: string;
   treffer: {
@@ -69,7 +70,7 @@ export function generate(seed: number, props: Props): Task {
   next();
   const thema = props.themen[Math.floor(next() * props.themen.length)] as Suchthema;
   const art = props.art as Art;
-  const karten = anders([...thema.woerter, thema.zuWeit, thema.nebenbei, ...thema.fuellwoerter], next);
+  const karten = anders([...thema.woerter, thema.zuWeit, thema.zuEng, thema.nebenbei, ...thema.fuellwoerter], next);
   const treffer = anders<TrefferArt>(["passt", "anderes", "anzeige", "allgemein"], next);
   const buecher = anders<BuchArt>(["richtig", "geschichte", "allgemein"], next);
   const von = (b: BuchArt): number[] => [...new Set(zahlen(thema.buch[b]))].sort((x, y) => x - y);
@@ -109,6 +110,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     const fuell = w.find((x) => t.fuellwoerter.includes(x));
     if (fuell) return m("r.s.fuell", { wort: fuell });
     if (w.includes(t.zuWeit)) return m("r.s.weit", { wort: t.zuWeit });
+    if (w.includes(t.zuEng)) return m("r.s.eng", { wort: t.zuEng });
     if (w.includes(t.nebenbei)) return m("r.s.neben", { wort: t.nebenbei });
     return m("r.s.fehlt");
   }
@@ -165,9 +167,10 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
 export const about = {
   task: "Eine Suchfrage. Je nach Art: drei Suchwörter aus Wortkarten wählen, den passenden Treffer wählen oder Buch und Seite aus Inhaltsverzeichnis und Register wählen.",
   answer: "Die gewählten Wörter, der Treffer oder Buch und Seite.",
-  correct: "Genau die drei Wörter der Frage, der passende Treffer oder das Sachbuch mit der Seite aus dem Register.",
+  correct:
+    "Genau die drei Suchwörter, die das Gesuchte nennen (nicht wörtlich die Wörter der Frage), der passende Treffer oder das Sachbuch mit der Seite aus dem Register.",
   mistakes: [
-    "Füllwörter oder ein zu weites Wort in die Suche geschrieben.",
+    "Füllwörter, ein zu weites, zu enges oder nebensächliches Wort in die Suche geschrieben.",
     "Die Anzeige oder einen Treffer zu einer anderen Frage gewählt.",
     "Eine Geschichte statt eines Sachbuchs genommen.",
   ],

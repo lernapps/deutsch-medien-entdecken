@@ -56,6 +56,9 @@ export interface Thema {
   ohneRolle: string;
   fachGrund: string;
   ohneGrund: string;
+  /** Zweiter Name für dieselbe Rolle. */
+  fachName2: string;
+  ohneName2: string;
 }
 
 export interface Text {
@@ -71,6 +74,8 @@ export interface Bauplan {
   datum: Datum;
   wozu: Wozu;
   belege: Belege;
+  /** Wählt Name und Wortlaut, ändert nie einen Wert. */
+  variante?: number;
 }
 
 export interface Stelle {
@@ -134,19 +139,28 @@ export function baue(plan: Bauplan, themen: Thema[], typen: Quellentyp[], texte:
     verkaufen: thema.info,
     ueberzeugen: thema.meinung,
   }[plan.wozu];
+  const v = plan.variante ?? 0;
+  const zweit = v % 2 === 1;
+  const wortlaut = (id: string) => text(texte, v % 3 === 0 ? id : `${id}.${v % 3}`);
   const person =
     plan.wer === "fach"
-      ? { name: thema.fachName, rolle: thema.fachRolle }
+      ? { name: zweit ? thema.fachName2 : thema.fachName, rolle: thema.fachRolle }
       : plan.wer === "ohne"
-        ? { name: thema.ohneName, rolle: thema.ohneRolle }
+        ? { name: zweit ? thema.ohneName2 : thema.ohneName, rolle: thema.ohneRolle }
         : undefined;
   const inhalt: Record<Rolle, string> = {
     kopf: titel,
     autor: person ? `Von ${person.name}, ${person.rolle}` : typ.autorLeer,
-    datum:
-      plan.datum === "kein" ? text(texte, "fueller.datum") : `${typ.datumWort} ${text(texte, `datum.${plan.datum}`)}`,
+    datum: plan.datum === "kein" ? text(texte, "fueller.datum") : `${typ.datumWort} ${wortlaut(`datum.${plan.datum}`)}`,
     text: haupt,
-    beleg: plan.belege === "genannt" ? thema.beleg : plan.belege === "vage" ? thema.vage : text(texte, "fueller.beleg"),
+    beleg:
+      plan.belege === "genannt"
+        ? thema.beleg
+        : plan.belege === "vage"
+          ? v % 3 === 0
+            ? thema.vage
+            : text(texte, `vage.${v % 3}`)
+          : text(texte, "fueller.beleg"),
     rand: plan.wozu === "verkaufen" ? thema.werbung : text(texte, "fueller.rand"),
     fuss: typ.fussFest ?? (person ? `${typ.impressumWort} ${person.name}, Musterweg 4, Musterstadt` : typ.fussLeer),
   };

@@ -26,7 +26,9 @@ test("die Seite aus dem Register ist eine der angebotenen Seiten", () => {
   for (const t of basis.themen) {
     expect(t.buch.richtig.register).toContain(`${t.buch.stichwort} ${t.buch.seite}`);
     expect(t.woerter).toHaveLength(3);
-    for (const w of [...t.woerter, ...t.fuellwoerter]) expect(t.frage).toContain(w);
-    for (const w of [t.zuWeit, t.nebenbei]) expect(t.frage).not.toContain(w);
+    // Die Frage sagt es in eigenen Worten: Außer dem Tier steht kein Suchwort wörtlich darin.
+    for (const w of t.woerter.slice(1)) expect(t.frage).not.toContain(w);
+    for (const w of t.fuellwoerter) expect(t.frage).toContain(w);
+    for (const w of [t.zuWeit, t.zuEng, t.nebenbei]) expect(t.frage).not.toContain(w);
   }
 });

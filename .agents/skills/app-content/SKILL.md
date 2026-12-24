@@ -59,6 +59,11 @@ Impressum (Glossar), Fachbezug. Keine echten Seiten, Marken, Personen; Adressen 
   Runtime mischt die Optionen.
 - Rückmeldungen nennen die Lösung nicht. Bei mehreren richtigen Fächern nennt die Erklärung beide mit Grund.
 
+- Suchwörter stehen nicht wörtlich in der Frage (außer dem Tier); falsche Karten sind zu weit, zu eng oder ein
+  Nebenthema. `SuchSimulation.test.ts` prüft das.
+- Quellenaufgaben variieren Name und Wortlaut (`variante`); `knapp: true` in `QuellenCheck` macht höchstens eine Frage
+  schlecht, damit ein Merkmal entscheidet (Seite urteil).
+
 ## Figures
 
 Eigene Zeichnungen (SVG) oder Komponenten; Alt-Text und Bildunterschrift; nichts Fremdes.
@@ -67,7 +72,33 @@ Eigene Zeichnungen (SVG) oder Komponenten; Alt-Text und Bildunterschrift; nichts
 
 Ungeprüft an einer Textquelle: Begriffe Panel, Blocktext, Lautmalerei; die Tierangaben in Beispielen sind allgemein gehalten.
 
-Karte lernapps.net (Kartenseiten der Bausteine). Koala-Schlaf 18–22 h (Australian Koala Foundation, über Websuche).
+Karte lernapps.net (Kartenseiten der Bausteine).
+
+Sachangaben, geprüft am 24.12.2026. Neue Tatsachen nur mit Quelle; was nicht belegt ist, wird ersetzt.
+
+- Koala schläft meist 18 bis 22 Stunden, frisst Eukalyptus, der wenig Energie gibt:
+  https://www.edinburghzoo.org.uk/animals-and-experiences/animals/koala (Zoo Leipzig nennt 18 bis 20 mit Ruhen).
+- Spinnen haben acht Beine, Insekten sechs:
+  https://www.nabu.de/tiere-und-pflanzen/insekten-und-spinnen/spinnen/index.html
+- Elefanten saugen Wasser in den Rüssel und spritzen es ins Maul: Mitteilung des Zoo Basel,
+  https://www.deutscherpresseindex.de/?p=367864 ; sie werden sehr alt (Zoo-Angaben, etwa 50 Jahre und mehr):
+  https://stlzoo.org/news/three-elephants-turned-50
+- Strauß läuft bis zu 70 km/h: https://www.wissen.de/lexikon/strauss-zoologie
+- Igel halten Winterschlaf, fressen sich im Herbst Fett an:
+  https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/der-igel-im-portraet
+- Kaninchen-, Zoo- und Tierparkangaben sind erfunden (Tierpark Musterstadt), so auch alle Namen und Bücher.
+
+Comic-Begriffe:
+
+- Panel, Soundwords/Lautmalerei, Sprech- und Denkblasen, Speedlines/Bewegungslinien: Fachbegriffe zur Analyse von
+  Comics, Universität Oldenburg (nach Abel/Klein, Comics und Graphic Novels, 2016),
+  https://wp.uni-oldenburg.de/wp-content/uploads/sites/8459/2022/11/Fachbegriffe-zur-Analyse-von-Comics.pdf
+- Blocktext (Erzählertext im Textkasten), Denkblase mit wolkigem Rand: LISA Sachsen-Anhalt,
+  https://www.bildung-lsa.de/files/ac0727cb50fddde6a8f0bf3a800c3dd7/Merkmale_Comicstrip.pdf
+- Comicstrip und Graphic Novel: https://www.duden.de/rechtschreibung/Comicstrip und
+  https://www.duden.de/rechtschreibung/Graphic_Novel
+- „Comicheft“ ist Alltagssprache (Comic als Heft), ohne Fachquelle.
+
 Impressum: § 5 DDG (IHK-Merkblätter). Übrige Sachsätze sind allgemein bekannt oder erfunden (Musterstadt).
 
 ## Adding a chapter or round

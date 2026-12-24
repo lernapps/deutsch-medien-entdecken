@@ -1,10 +1,11 @@
 # Erfundene Suchfragen für die SuchSimulation. Adressen enden auf .example, Bücher und Verlage sind erfunden.
 - id: koala
-  frage: Wie viele Stunden schläft ein Koala?
-  woerter: [Koala, schläft, Stunden]
+  frage: Wie lange ruht ein Koala am Tag?
+  woerter: [Koala, Schlaf, Stunden]
   zuWeit: Tiere
-  fuellwoerter: [Wie, viele]
-  nebenbei: Zoo
+  zuEng: Mittagsschlaf
+  fuellwoerter: [Wie]
+  nebenbei: Futter
   treffer:
     passt:
       {
@@ -51,11 +52,12 @@
         register: ["Elefant 8", "Koala 42", "Tiger 24"],
       }
 - id: elefant
-  frage: Wie trinkt ein Elefant mit dem Rüssel?
-  woerter: [Elefant, trinkt, Rüssel]
+  frage: Auf welche Weise bekommt ein Elefant Wasser ins Maul?
+  woerter: [Elefant, Rüssel, trinken]
   zuWeit: Tiere
-  fuellwoerter: [Wie, mit]
-  nebenbei: Spielzeug
+  zuEng: Babyelefant
+  fuellwoerter: [Weise]
+  nebenbei: Stoßzähne
   treffer:
     passt:
       {
@@ -102,11 +104,12 @@
         register: ["Elefant 8", "Koala 42", "Tiger 24"],
       }
 - id: strauss
-  frage: Wie schnell läuft ein Strauß?
-  woerter: [Strauß, läuft, schnell]
+  frage: Welches Tempo erreicht ein Strauß zu Fuß?
+  woerter: [Strauß, Geschwindigkeit, laufen]
   zuWeit: Vögel
-  fuellwoerter: [Wie, ein]
-  nebenbei: Blumen
+  zuEng: Küken
+  fuellwoerter: [Welches]
+  nebenbei: Ei
   treffer:
     passt:
       {
@@ -118,7 +121,7 @@
       {
         titel: "Wie groß ist ein Straußenei?",
         adresse: vogelwarte.example/ei,
-        vorschau: "Das größte Ei der Vogelwelt.",
+        vorschau: "Maße, Farbe und Gewicht der Eier.",
       }
     anzeige:
       {
@@ -152,11 +155,12 @@
         register: ["Amsel 14", "Futter 26", "Meise 4"],
       }
 - id: kaninchen
-  frage: Welches Gewicht hat das größte Kaninchen?
-  woerter: [Kaninchen, Gewicht, größte]
+  frage: Wie viel bringt ein Riesenkaninchen auf die Waage?
+  woerter: [Riesenkaninchen, Gewicht, Kilogramm]
   zuWeit: Haustiere
-  fuellwoerter: [Welches, hat]
-  nebenbei: Käfig
+  zuEng: Zwergkaninchen
+  fuellwoerter: [Wie]
+  nebenbei: Stall
   treffer:
     passt:
       {

@@ -15,9 +15,9 @@ blocks:
         id: luecke-einstieg
         text: "Panel 1: Ein Kind steht vor einem Schrank mit geschlossener Tür. Panel 2: Das Kind hält ein großes Geschenk. Was ist passiert?"
         options:
-          - text: Nichts, es gibt ja kein Bild davon.
+          - text: Das Kind hat das Geschenk in den Schrank gelegt und die Tür geschlossen.
             correct: false
-            info: Du kannst es dir erschließen. Vergleich die beiden Bilder.
+            info: "Dann müsste dieses Bild zuletzt kommen."
           - text: Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt.
             correct: true
             info: Das passt zu beiden Bildern.
@@ -34,7 +34,7 @@ blocks:
           Ein Comic zeigt nur einzelne Augenblicke. Das Dazwischen denkst du dazu. Darum ist die **Reihenfolge**
           wichtig: Vertauschst du zwei Panels, erzählt die Seite etwas anderes.
       - type: text
-        text: Ein **Comicstreifen** ist eine kurze Reihe von wenigen Panels. Ein **Comicheft** ist dünn und erscheint oft in Folgen.
+        text: Ein **Comicstreifen** ist eine kurze Reihe von wenigen Panels. Ein **Comicheft** ist ein Comic als dünnes Heft.
       - type: definition
         term: Graphic Novel
         explanation: Eine längere, meist abgeschlossene Geschichte in Comicform, oft als Buch.
@@ -92,9 +92,9 @@ blocks:
           - text: Ja, denn die Geschichte ist lang und abgeschlossen.
             correct: true
             info: Das passt zur Beschreibung einer Graphic Novel.
-          - text: Nein, denn Bücher mit Bildern sind immer Bilderbücher.
+          - text: Nein, denn Graphic Novels haben keine Sprechblasen.
             correct: false
-            info: Eine Bildfolge mit Panels ist ein Comic, auch als Buch.
+            info: "Auch Graphic Novels arbeiten mit Sprechblasen."
         explanation: Lange, abgeschlossene Geschichten in Comicform nennt man oft Graphic Novel.
       - type: matching
         id: formen

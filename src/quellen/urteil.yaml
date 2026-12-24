@@ -66,9 +66,9 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    wer: { wert: unbekannt, stelle: autor },
-                    wann: { wert: kein, stelle: datum },
-                    wozu: { wert: ueberzeugen, stelle: text },
+                    wer: { wert: ohne, stelle: autor },
+                    wann: { wert: passt, stelle: datum },
+                    wozu: { wert: unterhalten, stelle: text },
                     belege: { wert: vage, stelle: beleg },
                     urteil: nicht,
                   },
@@ -78,11 +78,51 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    wer: { wert: unbekannt, stelle: autor },
-                    wann: { wert: kein, stelle: datum },
+                    wer: { wert: ohne, stelle: autor },
+                    wann: { wert: passt, stelle: datum },
                     wozu: { wert: informieren, stelle: text },
                     belege: { wert: vage, stelle: beleg },
                     urteil: nicht,
+                  },
+              }
+      - type: text
+        text: "Jetzt schau besonders genau hin: Hier kann eine einzige Antwort das Urteil ändern."
+      - type: vue-component
+        id: urteil-knapp
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 5
+          aktiv: "wer,wann,wozu,belege"
+          typen: seite,beitrag
+          urteil: true
+          knapp: true
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    wer: { wert: fach, stelle: autor },
+                    wann: { wert: kein, stelle: datum },
+                    wozu: { wert: informieren, stelle: text },
+                    belege: { wert: genannt, stelle: beleg },
+                    urteil: vorsicht,
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    wer: { wert: fach, stelle: autor },
+                    wann: { wert: kein, stelle: datum },
+                    wozu: { wert: unterhalten, stelle: text },
+                    belege: { wert: genannt, stelle: beleg },
+                    urteil: vorsicht,
                   },
               }
   - type: section
