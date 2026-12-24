@@ -1,0 +1,101 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Welche Quelle ist besser?
+description: "Zwei Quellen zur selben Frage: Vergleich sie und wähle die verlässlichere."
+competencies: [quellen-pruefen]
+scope: |
+  Die Seite zeigt das Vergleichen: dieselben vier Fragen an beide Quellen stellen und die Antworten nebeneinander
+  halten. Zuerst unterscheiden sich die Quellen in mehreren Antworten, dann nur in einer.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei für eine Frage
+    blocks:
+      - type: single-choice
+        id: welche-zuerst
+        text: "Zwei Seiten beantworten deine Frage. Seite 1 nennt eine Tierpflegerin, aber kein Datum. Seite 2 ist neu, nennt aber niemanden und keinen Beleg. Welche ist verlässlicher?"
+        options:
+          - text: Seite 2, weil sie neu ist
+            correct: false
+            info: Neu hilft nicht, wenn niemand bekannt ist und Belege fehlen. Seite 2 ist nicht verlässlich.
+          - text: Seite 1
+            correct: true
+            info: Fachbezug ist da, nur das Datum fehlt. Das gibt „mit Vorsicht“, besser als „nicht verlässlich“.
+          - text: Beide gleich, denn jede hat einen Mangel
+            correct: false
+            info: Die Mängel wiegen nicht gleich. Schau auf das Urteil.
+        explanation: Vergleich die Urteile, nicht die Zahl der Mängel.
+  - type: section
+    id: regel
+    title: So vergleichst du
+    blocks:
+      - type: text
+        text: |
+          Stell an **beide** Quellen dieselben vier Fragen. Notiere die Antworten nebeneinander. Die Quelle mit dem
+          besseren Urteil ist verlässlicher.
+      - type: table
+        caption: "Beispiel zur Frage „Wie trinkt ein Elefant?“"
+        header: [Frage, Quelle A, Quelle B]
+        rows:
+          - ["Wer?", "Tierpflegerin", "niemand"]
+          - ["Belege?", "Infotafel im Zoo", "keine"]
+  - type: section
+    id: pruefen
+    title: Vergleiche
+    blocks:
+      - type: text
+        text: Erst unterscheiden sich die Quellen in mehreren Antworten.
+      - type: vue-component
+        id: vergleich-mehr
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 5
+          aktiv: "wer,wann,wozu,belege"
+          typen: seite,beitrag
+          modus: vergleichen
+          stufe: mehrere
+        examples:
+          accepted:
+            - { seed: 1, answer: { wahl: B } }
+          rejected:
+            - { seed: 1, answer: { wahl: A } }
+      - type: text
+        text: Jetzt ist es schwerer. Sie unterscheiden sich nur in **einer** Antwort.
+      - type: vue-component
+        id: vergleich-eine
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 5
+          aktiv: "wer,wann,wozu,belege"
+          typen: seite,beitrag
+          modus: vergleichen
+          stufe: eine
+        examples:
+          accepted:
+            - { seed: 1, answer: { wahl: A } }
+          rejected:
+            - { seed: 1, answer: { wahl: B } }
+  - type: section
+    id: uebung
+    title: Deine eigene Quelle
+    blocks:
+      - type: open-task
+        id: eigene-quelle
+        task: "Schreib eine eigene erfundene Quelle zur Frage „Wie schnell läuft ein Strauß?“, die du „verlässlich“ nennen würdest: Überschrift, Autorzeile, Datum, ein Satz Text, Quellenangabe."
+        points:
+          - { text: Die Autorzeile nennt Name und Beruf mit Bezug zum Thema., source: /quellen/wer/#regel }
+          - {
+              text: "Ein Datum steht da, und der Text informiert ohne Werbung und Meinung.",
+              source: /quellen/wozu/#regel,
+            }
+          - { text: Die Quellenangabe nennt eine prüfbare Stelle., source: /quellen/belege/#regel }
+        solution: |
+          **Laufvögel: Wie schnell ist der Strauß?** Von Dr. Nele Hain, Biologin im Zoo Musterstadt. Stand: vor 2 Wochen.
+          Ein Strauß kann sehr schnell laufen. Quelle: Buch „Laufvögel“, Wolkenverlag, Seite 12.

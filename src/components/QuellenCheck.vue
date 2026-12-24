@@ -4,6 +4,7 @@ Modi pruefen und vergleichen. Die Checkliste (K-02) zeigt ChecklisteAnzeige. -->
 <script setup lang="ts">
 import { computed, ref, useId, watch } from "vue";
 import ChecklisteAnzeige from "./ChecklisteAnzeige.vue";
+import QuelleAnzeige from "./QuelleAnzeige.vue";
 import { generate, type Answer } from "./QuellenCheck.ts";
 import { WERTE, text, type FrageId, type Quelle, type Rolle } from "./Quellenbaukasten.ts";
 
@@ -143,31 +144,19 @@ const quellen = computed(() =>
       <ChecklisteAnzeige :fragen="checkfragen" :bis-kapitel="bisKapitel" :texte="meldungen" />
     </details>
 
-    <section
+    <QuelleAnzeige
       v-for="(e, n) in quellen"
       :key="`${seed}-${n}`"
-      class="qc-quelle"
-      :aria-label="`${e.name}: ${e.q.typName}`"
-    >
-      <p class="qc-typ">
-        <strong>{{ e.name }}</strong> · {{ e.q.typName }}
-        <span v-if="e.q.adresse" class="qc-adresse">{{ m("q.adresse") }} {{ e.q.adresse }}</span>
-      </p>
-      <component
-        :is="zeigt ? 'button' : 'div'"
-        v-for="s in e.q.stellen"
-        :key="s.rolle"
-        class="qc-stelle"
-        :class="{ 'qc-waehlbar': !!zeigt, 'qc-werbung': s.werbung }"
-        :type="zeigt ? 'button' : undefined"
-        @click="setze(s.rolle)"
-      >
-        <span class="qc-name">{{ s.name }}</span>
-        <span v-if="s.werbung" class="qc-anzeige">{{ m("q.werbung") }}</span>
-        <span :class="{ 'qc-titel': s.rolle === 'kopf' }">{{ s.text }}</span>
-        <span v-if="s.werbung" class="qc-kaufen">{{ m("q.kaufen") }}</span>
-      </component>
-    </section>
+      :name="e.name"
+      :typ="e.q.typName"
+      :adresse="e.q.adresse ?? ''"
+      :adresse-text="m('q.adresse')"
+      :stellen="e.q.stellen"
+      :werbung-text="m('q.werbung')"
+      :kaufen-text="m('q.kaufen')"
+      :waehlbar="!!zeigt"
+      @stelle="setze($event as Rolle)"
+    />
 
     <fieldset v-if="task.modus === 'vergleichen'" class="qc-frage">
       <legend>{{ m("q.vergleichFrage") }}</legend>
@@ -226,65 +215,6 @@ const quellen = computed(() =>
 }
 .qc-liste {
   margin-bottom: 0.75rem;
-}
-.qc-quelle {
-  border: 2px solid var(--page-border);
-  border-radius: 0.5rem;
-  padding: 0.5rem;
-  margin: 0.75rem 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-}
-.qc-typ {
-  margin: 0;
-}
-.qc-adresse {
-  display: block;
-  font-family: monospace;
-  font-size: 0.85rem;
-  color: var(--page-muted);
-  overflow-wrap: anywhere;
-}
-.qc-stelle {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.15rem;
-  width: 100%;
-  min-height: 2.75rem;
-  text-align: left;
-  font: inherit;
-  padding: 0.3rem 0.5rem;
-  border: 1px solid var(--page-border);
-  border-radius: 0.3rem;
-  background: var(--page-background);
-  color: var(--page-text);
-}
-.qc-waehlbar {
-  border: 2px dashed var(--page-accent);
-  cursor: pointer;
-}
-.qc-werbung {
-  background: var(--page-surface);
-}
-.qc-name {
-  font-size: 0.75rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  color: var(--page-muted);
-}
-.qc-titel {
-  font-size: 1.1rem;
-  font-weight: 700;
-}
-.qc-anzeige,
-.qc-kaufen {
-  border: 2px solid currentColor;
-  border-radius: 0.3rem;
-  padding: 0 0.4rem;
-  font-weight: 700;
-  font-size: 0.8rem;
 }
 .qc-frage {
   margin: 0.75rem 0;

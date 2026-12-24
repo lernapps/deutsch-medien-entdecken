@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wann ist das geschrieben?
+description: "Die zweite Frage an jede Seite: Ist sie für dein Thema aktuell genug?"
+competencies: [quellen-pruefen]
+scope: |
+  Die Seite zeigt, wie man das Datum findet und fragt, ob es für das Thema wichtig ist. Bei Themen, die sich ändern
+  (Öffnungszeiten, Rekorde), muss die Seite neu sein. Bei festen Tatsachen (eine Spinne hat acht Beine) ist ein altes
+  Datum kein Mangel. Ohne Datum kann man das nicht prüfen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Alt ist nicht gleich schlecht
+    blocks:
+      - type: single-choice
+        id: alt-oder-neu
+        text: "Du findest zwei Seiten, beide vor 6 Jahren geschrieben. Bei welcher Frage macht dir das Sorgen?"
+        options:
+          - text: Wie viele Beine hat eine Spinne?
+            correct: false
+            info: Spinnen haben seit jeher acht Beine. Daran ändert sich nichts.
+          - text: Wann hat der Zoo heute geöffnet?
+            correct: true
+            info: Öffnungszeiten ändern sich. Sechs Jahre sind dafür lang.
+          - text: Wie trinkt ein Elefant?
+            correct: false
+            info: Elefanten trinken heute wie damals mit dem Rüssel.
+        explanation: Ob alt schlimm ist, hängt davon ab, ob sich die Antwort mit der Zeit ändert.
+  - type: section
+    id: regel
+    title: Frag zweimal
+    blocks:
+      - type: text
+        text: |
+          Die zweite Frage heißt **Wann?** Such zuerst das Datum. Es steht oft in einer Datumszeile oben oder unten
+          („Stand: vor 2 Wochen“). Frag dann: **Ändert sich die Antwort mit der Zeit?**
+      - type: table
+        caption: Wann passt ein Datum?
+        header: [Deine Suchfrage, Datum, Wann?]
+        rows:
+          - [Öffnungszeiten, vor 6 Jahren, zu alt für das Thema]
+          - [Beine einer Spinne, vor 6 Jahren, passt zum Thema]
+          - [Irgendeine, keins, kein Datum]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Alt ist immer schlecht“ stimmt nicht. Und ohne Datum kannst du gar nicht prüfen, ob die Seite passt.
+  - type: section
+    id: pruefen
+    title: Wer und wann
+    blocks:
+      - type: text
+        text: Prüfe jetzt zwei Fragen. Zeig für jede die Stelle. Fehlt ein Datum, zeig, wo du es gesucht hast.
+      - type: vue-component
+        id: wann-check
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 3
+          aktiv: "wer,wann"
+          typen: seite,beitrag
+        examples:
+          accepted:
+            - { seed: 1, answer: { wer: { wert: unbekannt, stelle: autor }, wann: { wert: kein, stelle: datum } } }
+          rejected:
+            - { seed: 1, answer: { wer: { wert: fach, stelle: autor }, wann: { wert: kein, stelle: datum } } }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: true-false
+        id: ohne-datum
+        text: Eine Seite über Kaninchengewichte hat kein Datum. Sie passt trotzdem, wenn die Zahlen glaubwürdig klingen.
+        answer: false
+        explanation: Gewichtsrekorde ändern sich. Ohne Datum weißt du nicht, ob die Zahl noch gilt, auch wenn sie glaubwürdig klingt.
+      - type: multiple-choice
+        id: aendert-sich
+        text: Bei welchen Suchfragen ist das Datum wichtig?
+        options:
+          - text: Wie viele Tiger leben gerade im Zoo Musterstadt?
+            correct: true
+            info: Tiere kommen und gehen. Die Zahl ändert sich.
+          - text: Wie viele Flügel hat ein Vogel?
+            correct: false
+            info: Das bleibt gleich.
+          - text: Welches Tier ist der neueste Rekordhalter im Tierpark?
+            correct: true
+            info: Ein Rekord kann jederzeit gebrochen werden.
+          - text: Haben Fische Flossen?
+            correct: false
+            info: Das bleibt gleich.
+        explanation: Wichtig ist das Datum überall, wo sich die Antwort ändern kann.

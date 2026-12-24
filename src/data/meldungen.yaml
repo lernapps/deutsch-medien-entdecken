@@ -125,3 +125,17 @@
 - { id: g.unbekannt, text: "Es steht nirgends ein Name einer Person." }
 - { id: l.urteil, text: "Urteil" }
 - { id: l.stelle, text: "Stelle" }
+# Checkliste (K-02, Modus pruefen an einer simulierten Quelle)
+- { id: c.auftrag, text: "Geh deine Checkliste durch: Ist jede Frage bei dieser Quelle erfüllt?" }
+- { id: c.erfuellt, text: "erfüllt" }
+- { id: c.nicht, text: "nicht erfüllt" }
+- { id: c.zeigen, text: "Wo siehst du das?" }
+- { id: r.c.zuviel, text: "Frage {nr} ist erfüllt. Lies noch einmal genau, was dafür in der Quelle steht: {hinweis}" }
+- { id: r.c.uebersehen, text: "Frage {nr} ist nicht erfüllt. {hinweis}" }
+- { id: r.c.stelle, text: "Bei Frage {nr} stimmt das Urteil, die Stelle aber nicht. {hinweis}" }
+- {
+    id: r.c.unbeantwortet,
+    text: "Entscheide bei jeder Frage: erfüllt oder nicht erfüllt? Zeig bei „nicht erfüllt“ die Stelle.",
+  }
+- { id: c.loesungJa, text: "Frage {nr}: erfüllt." }
+- { id: c.loesungNein, text: "Frage {nr}: nicht erfüllt ({stelle})." }

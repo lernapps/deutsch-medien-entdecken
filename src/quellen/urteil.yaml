@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Dein Urteil
+description: "Aus vier Antworten folgt ein Urteil: verlässlich, mit Vorsicht oder nicht verlässlich."
+competencies: [quellen-pruefen]
+scope: |
+  Die Seite zeigt die Regel: verlässlich nur, wenn der Name Fachbezug hat, das Datum passt, der Zweck informieren ist
+  und Quellen genannt sind. Nicht verlässlich, wenn niemand bekannt ist und Belege fehlen, oder wenn die Seite
+  verkauft und Belege fehlen. Sonst mit Vorsicht. Auch eine Quelle mit Mängeln kann eine wahre Aussage enthalten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Vier Antworten, ein Urteil
+    blocks:
+      - type: single-choice
+        id: urteil-raten
+        text: "Eine Seite nennt eine Tierärztin und eine Quelle, ist neu, will aber vor allem verkaufen. Was tust du?"
+        options:
+          - text: Ihr ganz vertrauen, denn die Tierärztin kennt sich aus
+            correct: false
+            info: Verkaufen kann Angaben beschönigen. Ein Punkt fehlt.
+          - text: Sie nutzen, aber nachprüfen
+            correct: true
+            info: Ein Mangel bedeutet Vorsicht.
+          - text: Sie wegwerfen, weil Werbung darauf steht
+            correct: false
+            info: Sie nennt Belege und eine Fachperson. Nachsehen lohnt sich.
+        explanation: Ein einzelner Mangel heißt „mit Vorsicht“.
+  - type: section
+    id: regel
+    title: Die Regel
+    blocks:
+      - type: table
+        caption: Das Urteil
+        header: [Urteil, Wann?]
+        rows:
+          - ["✓ verlässlich", "Fachbezug, Datum passt, informiert, Quelle genannt: alle vier"]
+          - ["✗ nicht verlässlich", "niemand bekannt und kein Beleg, oder verkauft und kein Beleg"]
+          - ["! mit Vorsicht", "alles andere"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "„Mit Vorsicht“ heißt: Such eine zweite, bessere Quelle für dieselbe Angabe."
+  - type: section
+    id: pruefen
+    title: Prüfe und urteile
+    blocks:
+      - type: vue-component
+        id: urteil-check
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 5
+          aktiv: "wer,wann,wozu,belege"
+          typen: seite,beitrag
+          urteil: true
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    wer: { wert: unbekannt, stelle: autor },
+                    wann: { wert: kein, stelle: datum },
+                    wozu: { wert: ueberzeugen, stelle: text },
+                    belege: { wert: keine, stelle: beleg },
+                    urteil: nicht,
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    wer: { wert: unbekannt, stelle: autor },
+                    wann: { wert: kein, stelle: datum },
+                    wozu: { wert: informieren, stelle: text },
+                    belege: { wert: keine, stelle: beleg },
+                    urteil: nicht,
+                  },
+              }
+  - type: section
+    id: checkliste
+    title: Deine Checkliste als Werkzeug
+    blocks:
+      - type: text
+        text: Geh die fünf Fragen durch, auch die erste aus der Suche. Bei „nicht erfüllt“ zeigst du die Stelle.
+      - type: vue-component
+        id: quelle-checkliste
+        component: Checkliste
+        props:
+          fragen: { data: checkfragen }
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          bisKapitel: 5
+          typen: seite,beitrag
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    treffer: { urteil: nicht-erfuellt, stelle: kopf },
+                    wer: { urteil: erfuellt },
+                    wann: { urteil: nicht-erfuellt, stelle: datum },
+                    wozu: { urteil: nicht-erfuellt, stelle: rand },
+                    belege: { urteil: erfuellt },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    treffer: { urteil: erfuellt },
+                    wer: { urteil: erfuellt },
+                    wann: { urteil: nicht-erfuellt, stelle: datum },
+                    wozu: { urteil: nicht-erfuellt, stelle: rand },
+                    belege: { urteil: erfuellt },
+                  },
+              }
+  - type: section
+    id: uebung
+    title: Begründe
+    blocks:
+      - type: open-task
+        id: urteil-begruenden
+        task: "Für die Ausstellung findest du den Beitrag „Mein Kaninchen ist das schwerste der Welt!“ eines unbekannten Profils, ohne Datum und ohne Beleg. Schreib zwei bis drei Sätze: Wie urteilst du, warum, und was tust du als Nächstes?"
+        points:
+          - {
+              text: Urteil „nicht verlässlich“ mit Grund (niemand bekannt und kein Beleg).,
+              source: /quellen/urteil/#regel,
+            }
+          - {
+              text: "Du sagst, was du als Nächstes tust, z. B. eine bessere Quelle suchen.",
+              source: /quellen/urteil/#regel,
+            }
+          - { text: "Ganze Sätze mit „weil“ oder „denn“.", kind: form }
+        solution: |
+          Ich halte den Beitrag für nicht verlässlich, weil kein Name und keine Quelle dabeistehen und das Datum fehlt.
+          Für die Ausstellung frage ich im Tierpark nach der Wiegeliste und schreibe die Zahl erst dann auf.
