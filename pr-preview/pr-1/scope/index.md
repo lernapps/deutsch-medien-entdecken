@@ -54,6 +54,19 @@ verkauft und Belege fehlen. Sonst mit Vorsicht. Auch eine Quelle mit Mängeln ka
 Die Seite zeigt das Vergleichen: dieselben vier Fragen an beide Quellen stellen und die Antworten nebeneinander
 halten. Zuerst unterscheiden sich die Quellen in mehreren Antworten, dann nur in einer.
 
+## Deine Mediennutzung
+
+### Wozu nutzt du das?
+
+Die Seite zeigt fünf Zwecke, für die Kinder Medien nutzen: sich informieren, lernen, sich unterhalten, Kontakt
+halten, etwas gestalten. Das gleiche Gerät dient verschiedenen Zwecken, und eine Tätigkeit kann zwei Zwecke haben.
+
+### Dein Medientag
+
+Die Seite hilft, über die eigene Mediennutzung nachzudenken: Medium, Dauer, Zweck und Befinden. Es gibt kein
+Richtig oder Falsch beim eigenen Tag. Nichts wird gespeichert oder gesendet, und nach Namen, Plattformen oder
+Uhrzeiten wird nicht gefragt.
+
 ## Gehört nicht dazu
 
 - Infografiken, Referate und Privatsphäre im Netz

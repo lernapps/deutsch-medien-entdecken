@@ -58,6 +58,20 @@
       "competencies": [
         "quellen-pruefen"
       ]
+    },
+    {
+      "path": "mediennutzung/zwecke/",
+      "title": "Wozu nutzt du das?",
+      "competencies": [
+        "eigene-mediennutzung"
+      ]
+    },
+    {
+      "path": "mediennutzung/medientag/",
+      "title": "Dein Medientag",
+      "competencies": [
+        "eigene-mediennutzung"
+      ]
     }
   ]
 }
