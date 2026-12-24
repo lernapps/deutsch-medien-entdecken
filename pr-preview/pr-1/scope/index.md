@@ -90,6 +90,19 @@ Die Seite zeigt, dass ein Comic nur einzelne Augenblicke zeigt: Was dazwischen p
 Die Reihenfolge der Panels trägt die Handlung. Eine Graphic Novel ist eine längere, meist abgeschlossene Geschichte
 in Comicform.
 
+## Hörspiel
+
+### Die Mittel des Hörspiels
+
+Die Seite zeigt vier Mittel des Hörspiels: die Stimme (laut, leise, schnell, langsam, zitternd), Geräusche, Musik
+und Stille. Sie erzeugen eine Stimmung, zum Beispiel unheimlich, fröhlich, spannend oder traurig. Ton hört man auf
+der Seite nicht; die Klänge stehen als Beschreibung da.
+
+### Eine Szene einrichten
+
+Die Seite zeigt ein kurzes Hörspielskript mit Regieanweisungen in Klammern (Geräusche, Musik, wie gesprochen wird)
+und wie man eine Szene einrichtet: die Stimmung wählen und jedes Mittel damit begründen.
+
 ## Gehört nicht dazu
 
 - Infografiken, Referate und Privatsphäre im Netz

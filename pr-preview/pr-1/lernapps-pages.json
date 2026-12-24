@@ -98,6 +98,20 @@
       "competencies": [
         "comic-und-graphic-novel"
       ]
+    },
+    {
+      "path": "hoerspiel/mittel/",
+      "title": "Die Mittel des Hörspiels",
+      "competencies": [
+        "hoerspiel"
+      ]
+    },
+    {
+      "path": "hoerspiel/szene/",
+      "title": "Eine Szene einrichten",
+      "competencies": [
+        "hoerspiel"
+      ]
     }
   ]
 }
