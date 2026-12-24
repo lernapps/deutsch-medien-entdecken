@@ -9,6 +9,41 @@
       "competencies": [
         "quellen-pruefen"
       ]
+    },
+    {
+      "path": "quellen/wann/",
+      "title": "Wann ist das geschrieben?",
+      "competencies": [
+        "quellen-pruefen"
+      ]
+    },
+    {
+      "path": "quellen/wozu/",
+      "title": "Wozu ist das geschrieben?",
+      "competencies": [
+        "quellen-pruefen"
+      ]
+    },
+    {
+      "path": "quellen/belege/",
+      "title": "Woher weiß man das?",
+      "competencies": [
+        "quellen-pruefen"
+      ]
+    },
+    {
+      "path": "quellen/urteil/",
+      "title": "Dein Urteil",
+      "competencies": [
+        "quellen-pruefen"
+      ]
+    },
+    {
+      "path": "quellen/vergleichen/",
+      "title": "Welche Quelle ist besser?",
+      "competencies": [
+        "quellen-pruefen"
+      ]
     }
   ]
 }
