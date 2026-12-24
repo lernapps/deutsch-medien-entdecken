@@ -55,16 +55,13 @@ zu fragen: **Wer steht dahinter?** Danach weißt du, an welchen Stellen du die A
 Wer hinter einer Seite steckt, steht meist an zwei Stellen. Die **Autorzeile** nennt, wer den Text
 geschrieben hat, und oft auch den Beruf. Sie steht oft über dem Text. Das **Impressum** steht oft ganz unten, oder unten führt ein Link dorthin.
 
-- **Fachbezug**: Jemand hat durch Beruf oder Aufgabe mit dem Thema zu tun.
+- **Fachbezug**: Ein Name allein reicht nicht. Die Person muss durch Beruf oder Aufgabe mit dem Thema zu tun haben.
 
 - **Impressum**: Die Angaben dazu, wer für eine Seite verantwortlich ist, mit Name und Anschrift.
 
 In einem **Netzwerk** schreiben viele Menschen kurze **Beiträge**. Wer schreibt, steht beim **Profil**
 (seiner Visitenkarte). Das Impressum des Netzwerks nennt nur die Firma, die das Netzwerk betreibt. Eine
 Firma heißt oft GmbH.
-
-Ein Name allein reicht nicht. Frag auch: **Kennt sich die Person mit dem Thema aus?** Das nennen wir
-**Fachbezug**: Sie hat durch ihren Beruf oder ihre Aufgabe damit zu tun.
 
 Was bedeutet das, was du findest?:
 - Du findest | Wer?
