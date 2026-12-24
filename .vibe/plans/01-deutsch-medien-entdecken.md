@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -106,9 +106,10 @@ Drin: die fünf Bausteine, nur Deutsch. Nicht drin: Infografik, Referat, Privats
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: K-11 zuerst bauen, Typen als Daten; K-02 von E09 kopieren; Wann: kein Datum ist nie passend; Modus vergleichen mit Steigerung; Hörspiel nur als Skript ohne Ton, offene Aufgabe eigene Szene.
 
 ### Answers
 
@@ -134,17 +135,17 @@ Drin: die fünf Bausteine, nur Deutsch. Nicht drin: Infografik, Referat, Privats
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
@@ -153,6 +154,30 @@ Drin: die fünf Bausteine, nur Deutsch. Nicht drin: Infografik, Referat, Privats
 
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
+
+- Seiten: 1 Recherchieren: `suchen`, `bibliothek`. 2 Quellen prüfen: `wer`, `wann`, `wozu`, `belege`, `urteil`, `vergleichen`. 3 Mediennutzung: `zwecke`, `medientag`. 4 Comic: `das-brauchst-du` (recap handlung-erschliessen), `bausteine`, `bild-und-text`, `zwischen-den-bildern`. 5 Hörspiel: `mittel`, `szene`.
+- Komponenten: `QuellenCheck` + `Quellenbaukasten.ts` (K-11, neu; Quellentypen als Daten); `Checkliste`/`ChecklisteAnzeige` (Kopie E09, Prüfgegenstand simulierte Quelle); `SuchSimulation` (Suchwörter, Treffer, Bibliothek); `Sortieren` (Kopie E10, neu: eine Karte darf mehrere richtige Fächer haben); `Ordnen` (Kopie E10); `ComicStelle` (gezeichnete Seiten aus Daten); `Medientag` (eigene Einträge, nur im Browser, nicht gespeichert).
+- Daten in `src/data/`: Quellenwortlisten, Fragen, Suchfragen, Bücher, Zwecke, Stimmungen, Comicseiten, Meldungen.
+- Muster: Suchwörter/Treffer wählen (recherchieren; Komponente). Quelle prüfen mit Stelle (quellen-pruefen; Komponente). Zuordnen (Mediennutzung, Hörspiel). Stelle benennen (Comic). Reihenfolge (Comic). Dazu je Seite eine Frage der Runtime zum typischen Fehler und am Kapitelende eine offene Aufgabe (`open-task`, mit Punkten und Musterlösung).
+- Steigerung in Kapitel 2: erst eine Frage je Seite, dann alle vier und Urteil, dann Vergleich; beim Vergleich zuerst mehrere Unterschiede, dann nur einer.
+- Grenzen: Die App prüft keine freien Texte (offene Aufgaben mit Selbstkontrolle). Kein Ton: Hörspiel als Skript mit Regieanweisungen.
+- Neues Kapitel: Ordner mit `chapter.yaml`, Seiten, Daten in `src/data/`, Komponenten wiederverwenden.
+
+Seite für Seite (Einstieg → Wechsel → Ergebnis):
+- suchen: „Womit suchst du?“ → Regel Suchwörter, Treffer mit Anzeige → Suchwörter für die Ausstellung.
+- bibliothek: „Welches Buch?“ → Sachbuch/Lexikon, Inhalt, Register → Seitenzahl gefunden.
+- wer / wann / wozu / belege: erst eine Frage an eine Seite → Prinzip, Beispiel, Gegenbeispiel → QuellenCheck mit den bisher bekannten Fragen; die Checkliste wächst um eine.
+- urteil: alle Fragen → Regel fürs Urteil → eigener Check, Checkliste prüfen → offene Aufgabe.
+- vergleichen: zwei Seiten zum selben Thema → Unterschied benennen → offene Aufgabe: eigene Ausstellungsquelle beurteilen.
+- zwecke: Zwecke zuordnen → Geräte sind kein Zweck → Mias Woche lesen.
+- medientag: eigene Tabelle → Nachdenken (offene Aufgabe, ohne Bewertung).
+- das-brauchst-du: Ort, Zeit, Figuren, Handlungsschritte, Höhepunkt, kompakt.
+- bausteine: Panel, Sprechblase, Gedankenblase, Blocktext, Lautmalerei, Bewegungslinien an Stellen.
+- bild-und-text: Was steht nur im Bild? Bild und Text widersprechen sich.
+- zwischen-den-bildern: Lücke füllen, Reihenfolge, Comic oder Graphic Novel; offene Aufgabe: eigener Strip.
+- mittel: Stimme, Geräusch, Musik, Stille → passt zur Stimmung oder nicht.
+- szene: Skript lesen, Mittel und Wirkung, Szene einrichten; offene Aufgabe: eigene Szene mit Regieanweisungen.
+
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
@@ -175,12 +200,18 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite quellen/wer: QuellenCheck, Quellenbaukasten, ChecklisteAnzeige mit Daten; Seite vollständig (Prinzip, Beispiel, Übungen)
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 2: wann, wozu, belege, urteil, vergleichen; Checkliste mit simulierter Quelle
+- [ ] Kapitel 1: SuchSimulation, Seiten suchen und bibliothek
+- [ ] Kapitel 3: Sortieren (Kopie), Medientag, Seiten zwecke und medientag
+- [ ] Kapitel 4: Wiederholung, ComicStelle, Ordnen (Kopie), drei Seiten
+- [ ] Kapitel 5: Seiten mittel und szene
+<!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
