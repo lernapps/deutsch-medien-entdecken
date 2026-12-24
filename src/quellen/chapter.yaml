@@ -2,3 +2,13 @@
 title: Quellen prüfen
 summary: Vier Fragen an jede Seite, bevor du ihr glaubst.
 pages: [wer, wann, wozu, belege, urteil, vergleichen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /quellen/wer/#wer-check
+        - /quellen/wer/#netzwerk-impressum
+        - /quellen/belege/#belege-check
+    - exercises:
+        - /quellen/belege/#zwei-fachleute
+        - /quellen/urteil/#urteil-check
+        - /quellen/urteil/#urteil-check

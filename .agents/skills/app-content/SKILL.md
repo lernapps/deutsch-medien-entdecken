@@ -73,7 +73,8 @@ Impressum: § 5 DDG (IHK-Merkblätter). Übrige Sachsätze sind allgemein bekann
 ## Adding a chapter or round
 
 Ordner mit `chapter.yaml` und Seiten, in `src/app.yaml` eintragen, Wortlisten nur in `src/data/`, Komponenten
-wiederverwenden, `npx --no -- lernapps check`, Commit.
+wiederverwenden, 1 bis 3 ihrer Übungen in `selfAssessment` des `chapter.yaml` aufnehmen (Skill
+`lernapps-explainer-self-assessment`), `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 

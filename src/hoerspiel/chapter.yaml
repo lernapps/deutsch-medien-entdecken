@@ -2,3 +2,9 @@
 title: Hörspiel
 summary: Wie Stimmen, Geräusche, Musik und Stille eine Stimmung erzeugen.
 pages: [mittel, szene]
+selfAssessment:
+  pages:
+    - exercises:
+        - /hoerspiel/mittel/#stimmungen
+        - /hoerspiel/mittel/#stimmungen
+        - /hoerspiel/szene/#szene-ordnen

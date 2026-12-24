@@ -2,3 +2,10 @@
 title: Comic und Graphic Novel
 summary: Wie Bild und Text zusammen eine Geschichte erzählen.
 pages: [das-brauchst-du, bausteine, bild-und-text, zwischen-den-bildern]
+selfAssessment:
+  pages:
+    - exercises:
+        - /comic/bausteine/#begriffe
+        - /comic/bausteine/#begriffe
+        - /comic/bild-und-text/#zusammenspiel
+        - /comic/bild-und-text/#zusammenspiel

@@ -2,3 +2,9 @@
 title: Recherchieren
 summary: Mit Suchmaschine und Bibliothek gezielt finden, was du wissen willst.
 pages: [suchen, bibliothek]
+selfAssessment:
+  pages:
+    - exercises:
+        - /recherchieren/suchen/#woerter-wahl
+        - /recherchieren/suchen/#treffer-wahl
+        - /recherchieren/bibliothek/#buch-wahl
