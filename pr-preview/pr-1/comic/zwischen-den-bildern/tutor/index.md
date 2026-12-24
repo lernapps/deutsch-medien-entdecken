@@ -52,13 +52,13 @@ Was zwischen zwei Panels passiert, denkst du selbst dazu. Ordne Panels und erzä
 Ein Comic zeigt nur einzelne Augenblicke. Das Dazwischen denkst du dazu. Darum ist die **Reihenfolge**
 wichtig: Vertauschst du zwei Panels, erzählt die Seite etwas anderes.
 
-Ein **Comicstreifen** ist eine kurze Reihe von wenigen Panels. Ein **Comicheft** ist ein Comic als dünnes Heft.
+Ein **Comicstreifen** (Comicstrip) ist eine kurze Reihe von wenigen Panels. Ein **Comicheft** ist ein Comic als dünnes Heft.
 
-- **Graphic Novel**: Eine längere, meist abgeschlossene Geschichte in Comicform, oft als Buch.
+- **Graphic Novel**: Ein Comic als Buch, der eine abgeschlossene, vielschichtige Geschichte erzählt.
 
 **Merke: Typischer Fehler**
 
-„Graphic Novel heißt Comic für Erwachsene.“ Es geht vor allem um Länge und eine abgeschlossene Geschichte.
+„Graphic Novel heißt Comic für Erwachsene.“ Es geht um Buchform und eine abgeschlossene, vielschichtige Geschichte.
 
 ### Fülle und ordne
 
@@ -143,7 +143,8 @@ Ein **Comicstreifen** ist eine kurze Reihe von wenigen Panels. Ein **Comicheft**
   - Nr. 44: Was ist zwischen den beiden Panels passiert? Panel 1: Ein ganzer Kuchen steht auf dem Tisch, darunter sitzt ein Hund. Panel 2: Der Teller ist leer, der Hund hat Sahne an der Nase. - Jemand hat den Kuchen in den Kühlschrank gestellt. - Die Familie hat alles aufgegessen, der Hund bekam nichts. - Der Hund ist hochgesprungen und hat den Kuchen gefressen. - Der Hund hat nur kurz am Teller geschnuppert. → Lösung: Der Hund ist hochgesprungen und hat den Kuchen gefressen.
   - Nr. 45: Was ist zwischen den beiden Panels passiert? Panel 1: Ein ganzer Kuchen steht auf dem Tisch, darunter sitzt ein Hund. Panel 2: Der Teller ist leer, der Hund hat Sahne an der Nase. - Der Hund ist hochgesprungen und hat den Kuchen gefressen. - Die Familie hat alles aufgegessen, der Hund bekam nichts. - Jemand hat den Kuchen in den Kühlschrank gestellt. - Der Hund hat nur kurz am Teller geschnuppert. → Lösung: Der Hund ist hochgesprungen und hat den Kuchen gefressen.
   - Nr. 46: Was ist zwischen den beiden Panels passiert? Panel 1: Ein Kern fällt in einen Topf mit Erde. Panel 2: Aus dem Topf wächst eine hohe Sonnenblume, daneben steht eine Gießkanne. - Die Blume ist in wenigen Minuten gewachsen. - Wochen sind vergangen, und jemand hat gegossen. - Jemand hat die Blume gerade eben eingepflanzt. - Ein Vogel hat den Kern aus dem Topf geholt. → Lösung: Wochen sind vergangen, und jemand hat gegossen.
-- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 47: Was ist zwischen den beiden Panels passiert? Panel 1: Ein volles Glas steht am Rand des Tisches, eine Katze sitzt daneben. Panel 2: Auf dem Boden liegen Scherben in einer Pfütze, die Katze schaut hinunter. - Jemand hat das Glas ausgetrunken und weggestellt. - Jemand hat neues Wasser ins Glas gefüllt. - Die Katze hat das Glas angestoßen, und es ist gefallen. - Die Katze hat das Glas nur angeschaut und ist gegangen. → Lösung: Die Katze hat das Glas angestoßen, und es ist gefallen.
+- Hier stehen die Nummern 1 bis 47 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe panels-ordnen
 
@@ -199,19 +200,18 @@ Ein **Comicstreifen** ist eine kurze Reihe von wenigen Panels. Ein **Comicheft**
   - Nr. 43: Diese Geschichte ist durcheinander. - Ben läuft mit dem Drachen auf die Wiese. - Blocktext: „Am ersten Herbsttag.“ Ben baut einen Drachen. - „WUSCH!“ Ein Windstoß hebt den Drachen hoch. - Ben klettert auf den Zaun und holt den Drachen zurück. - Die Schnur reißt. Gedankenblase: „Oh nein!“ → Lösung: 1. Blocktext: „Am ersten Herbsttag.“ Ben baut einen Drachen. 2. Ben läuft mit dem Drachen auf die Wiese. 3. „WUSCH!“ Ein Windstoß hebt den Drachen hoch. 4. Die Schnur reißt. Gedankenblase: „Oh nein!“ 5. Ben klettert auf den Zaun und holt den Drachen zurück.
   - Nr. 44: Diese Geschichte ist durcheinander. - „WUSCH!“ Ein Windstoß hebt den Drachen hoch. - Die Schnur reißt. Gedankenblase: „Oh nein!“ - Ben läuft mit dem Drachen auf die Wiese. - Ben klettert auf den Zaun und holt den Drachen zurück. - Blocktext: „Am ersten Herbsttag.“ Ben baut einen Drachen. → Lösung: 1. Blocktext: „Am ersten Herbsttag.“ Ben baut einen Drachen. 2. Ben läuft mit dem Drachen auf die Wiese. 3. „WUSCH!“ Ein Windstoß hebt den Drachen hoch. 4. Die Schnur reißt. Gedankenblase: „Oh nein!“ 5. Ben klettert auf den Zaun und holt den Drachen zurück.
   - Nr. 45: Diese Geschichte ist durcheinander. - Die Schnur reißt. Gedankenblase: „Oh nein!“ - Ben läuft mit dem Drachen auf die Wiese. - Blocktext: „Am ersten Herbsttag.“ Ben baut einen Drachen. - Ben klettert auf den Zaun und holt den Drachen zurück. - „WUSCH!“ Ein Windstoß hebt den Drachen hoch. → Lösung: 1. Blocktext: „Am ersten Herbsttag.“ Ben baut einen Drachen. 2. Ben läuft mit dem Drachen auf die Wiese. 3. „WUSCH!“ Ein Windstoß hebt den Drachen hoch. 4. Die Schnur reißt. Gedankenblase: „Oh nein!“ 5. Ben klettert auf den Zaun und holt den Drachen zurück.
-  - Nr. 46: Diese Geschichte ist durcheinander. - Ben klettert auf den Zaun und holt den Drachen zurück. - Blocktext: „Am ersten Herbsttag.“ Ben baut einen Drachen. - Die Schnur reißt. Gedankenblase: „Oh nein!“ - „WUSCH!“ Ein Windstoß hebt den Drachen hoch. - Ben läuft mit dem Drachen auf die Wiese. → Lösung: 1. Blocktext: „Am ersten Herbsttag.“ Ben baut einen Drachen. 2. Ben läuft mit dem Drachen auf die Wiese. 3. „WUSCH!“ Ein Windstoß hebt den Drachen hoch. 4. Die Schnur reißt. Gedankenblase: „Oh nein!“ 5. Ben klettert auf den Zaun und holt den Drachen zurück.
-- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe welches-ist-gn
 
-- Aufgabe: Ein dickes Comicbuch für Kinder erzählt eine einzige Geschichte von Anfang bis Ende. Ist das eine Graphic Novel?
+- Aufgabe: Ein dickes Comicbuch für Kinder erzählt von einem Umzug, von Heimweh und neuen Freunden. Am Ende ist die Geschichte zu Ende. Ist das eine Graphic Novel?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nein, denn Graphic Novels sind nur für Erwachsene. – Es kommt auf Länge und abgeschlossene Geschichte an, nicht auf das Alter.
-  - ✓ Ja, denn die Geschichte ist lang und abgeschlossen. – Das passt zur Beschreibung einer Graphic Novel.
+  - ✗ Nein, denn Graphic Novels sind nur für Erwachsene. – Es kommt auf Buchform und Geschichte an, nicht auf das Alter.
+  - ✓ Ja, denn es ist ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte. – Das passt zur Beschreibung einer Graphic Novel.
   - ✗ Nein, denn Graphic Novels haben keine Sprechblasen. – Auch Graphic Novels arbeiten mit Sprechblasen.
-- Lösung: Ja, denn die Geschichte ist lang und abgeschlossen.
-- Erklärung: Lange, abgeschlossene Geschichten in Comicform nennt man oft Graphic Novel.
+- Lösung: Ja, denn es ist ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte.
+- Erklärung: Comics als Buch mit abgeschlossener, vielschichtiger Geschichte nennt man Graphic Novel.
 - Link: [../?via=tutor#welches-ist-gn](../?via=tutor#welches-ist-gn)
 
 ### Aufgabe formen
@@ -219,7 +219,7 @@ Ein **Comicstreifen** ist eine kurze Reihe von wenigen Panels. Ein **Comicheft**
 - Aufgabe: Was ist was?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Drei Panels nebeneinander mit einem Witz – Comicstreifen; Dünnes Heft, Fortsetzung folgt im nächsten – Comicheft; Dickes Buch, eine Geschichte bis zum Ende – Graphic Novel
-- Erklärung: Länge und Abschluss der Geschichte machen den Unterschied.
+- Erklärung: Form und Umfang der Geschichte unterscheiden die drei.
 - Link: [../?via=tutor#formen](../?via=tutor#formen)
 
 ### Aufgabe eigener-streifen

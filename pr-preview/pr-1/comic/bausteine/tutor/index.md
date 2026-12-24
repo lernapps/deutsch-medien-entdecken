@@ -57,7 +57,7 @@ Woran du sie erkennst:
 - Fachwort | Erkennen
 - Panel | ein Bildfeld mit Rahmen
 - Sprechblase | Blase mit Spitze zum Mund: gesprochen
-- Gedankenblase | Wolke mit kleinen Kreisen: gedacht
+- Gedankenblase | Wolke mit kleinen Kreisen: gedacht (auch Denkblase)
 - Blocktext | Kasten mit Erzähltext, z. B. „Später …“
 - Lautmalerei | Wörter, die wie Geräusche klingen
 - Bewegungslinien | Striche, die Bewegung zeigen

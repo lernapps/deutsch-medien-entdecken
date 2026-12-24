@@ -87,7 +87,7 @@ sie widersprechen sich. Widerspruch kann lustig oder überraschend wirken.
 ### Zwischen den Bildern
 
 Die Seite zeigt, dass ein Comic nur einzelne Augenblicke zeigt: Was dazwischen passiert, ergänzt man beim Lesen.
-Die Reihenfolge der Panels trägt die Handlung. Eine Graphic Novel ist eine längere, meist abgeschlossene Geschichte
+Die Reihenfolge der Panels trägt die Handlung. Eine Graphic Novel ist ein Comic als Buch mit einer abgeschlossenen, oft vielschichtigen Geschichte
 in Comicform.
 
 ## Hörspiel
