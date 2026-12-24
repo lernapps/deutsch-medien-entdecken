@@ -4,6 +4,19 @@ Die App übt: recherchieren mit Suchmaschine und Bibliothek, Quellen mit vier Fr
 Belege?), die eigene Mediennutzung beschreiben, Comic und Hörspiel untersuchen. Alle Quellen, Personen und Orte
 sind erfunden.
 
+## Recherchieren
+
+### Gezielt suchen
+
+Die Seite zeigt, wie man eine Frage in Suchwörter zerlegt (die wichtigen Wörter, ohne Füllwörter, nicht zu weit) und
+wie man aus einer Trefferliste den passenden Treffer wählt: Titel und Vorschau lesen, Anzeigen erkennen, Treffer zu
+einer anderen Frage übergehen.
+
+### In der Bibliothek
+
+Die Seite zeigt, wie man in der Bibliothek sucht: ein Sachbuch zum Thema wählen (keine Geschichte), im
+Inhaltsverzeichnis die Kapitel ansehen und im Register nach dem Stichwort schlagen, um die Seite zu finden.
+
 ## Quellen prüfen
 
 ### Wer steht dahinter?

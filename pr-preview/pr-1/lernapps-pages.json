@@ -4,6 +4,20 @@
   "recapSkip": true,
   "pages": [
     {
+      "path": "recherchieren/suchen/",
+      "title": "Gezielt suchen",
+      "competencies": [
+        "recherchieren"
+      ]
+    },
+    {
+      "path": "recherchieren/bibliothek/",
+      "title": "In der Bibliothek",
+      "competencies": [
+        "recherchieren"
+      ]
+    },
+    {
       "path": "quellen/wer/",
       "title": "Wer steht dahinter?",
       "competencies": [
