@@ -37,6 +37,7 @@
   impressumWort: "Verlag:"
   autorLeer: "Aus der Reihe „Tiere der Welt“"
   fussLeer: "Reihe 7, Band 2"
+  fussFest: "Verlag: Wolkenverlag, Beispielplatz 2, Musterstadt"
   stellen:
     - { rolle: kopf, name: Umschlag }
     - { rolle: autor, name: "Über die Person, die es geschrieben hat" }

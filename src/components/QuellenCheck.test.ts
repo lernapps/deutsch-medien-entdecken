@@ -99,6 +99,20 @@ for (const stufe of ["eine", "mehrere"] as const) {
   });
 }
 
+test("Impressum und Verlag: Nur die eigene Seite nennt die schreibende Person", () => {
+  for (const typ of basis.quellentypen) {
+    const props: Props = { ...basis, aktiv: "wer", typen: typ.id };
+    for (let seed = 1; seed <= 200; seed++) {
+      const task = generate(seed, props);
+      const q = task.quellen[0]!;
+      const fuss = q.stellen.find((s) => s.rolle === "fuss")!.text;
+      if (typ.id !== "seite") expect(fuss).toBe(typ.fussFest);
+      expect(q.plan.wozu).toBe("informieren");
+      expect(q.stellen.some((s) => s.werbung)).toBe(false);
+    }
+  }
+});
+
 test("Netzwerk und Seite: mit Name zählt nur die Autorzeile (dort steht der Beruf), ohne Name auch das Impressum", () => {
   const props: Props = { ...basis, aktiv: "wer", typen: "seite,beitrag" };
   for (let seed = 1; seed <= 200; seed++) {

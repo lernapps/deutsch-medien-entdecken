@@ -164,7 +164,9 @@ export function generate(seed: number, props: Props): Task {
           : thema.zeitkritisch
             ? "neu"
             : einer(["neu", "alt"] as Datum[], next);
-    kombi = { wer: einer(WER, next), datum, wozu: einer(WOZU, next), belege: einer(BELEGE, next) };
+    // Solange „Wozu“ nicht gefragt ist, gibt es keine Anzeigen, Witze oder Meinungssätze: Sie lenken nur ab.
+    const wozu = aktiv.includes("wozu") ? einer(WOZU, next) : "informieren";
+    kombi = { wer: einer(WER, next), datum, wozu, belege: einer(BELEGE, next) };
   }
   return { modus, aktiv, urteilVerlangt: props.urteil === true, quellen: [bau(kombi, typ)] };
 }

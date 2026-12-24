@@ -19,18 +19,18 @@ blocks:
         id: wem-zuerst
         text: Zwei Seiten passen zu deiner Frage, sagen aber Verschiedenes über Koalas. Was prüfst du jetzt?
         options:
-          - text: Welche Seite die schöneren Bilder hat
+          - text: Welche Seite mehr Zahlen nennt
             correct: false
-            info: Schöne Bilder sagen nichts darüber, wer etwas weiß.
+            info: Zahlen wirken genau. Sie können trotzdem falsch sein oder von jemandem stammen, der nichts weiß.
+          - text: Welche Seite neuer aussieht
+            correct: false
+            info: Ein neues Aussehen kann jede Person ihrer Seite geben.
           - text: Wer die Seiten gemacht hat
             correct: true
             info: Davon hängt ab, ob du ihr trauen kannst.
-          - text: Welche Seite zuerst in der Trefferliste steht
+          - text: Welche Seite deine Freundin empfohlen hat
             correct: false
-            info: Oben kann auch Werbung stehen.
-          - text: Welche Seite länger ist
-            correct: false
-            info: Ein langer Text kann trotzdem von jemandem stammen, der nichts weiß.
+            info: Deine Freundin meint es gut. Ob sie sich mit Koalas auskennt oder die Seite geprüft hat, weißt du damit nicht.
         explanation: Passt eine Seite zu deiner Frage, fragst du, wer dahintersteht.
   - type: section
     id: regel

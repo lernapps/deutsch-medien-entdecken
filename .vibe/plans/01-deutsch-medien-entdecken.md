@@ -205,8 +205,9 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Ja zum Muster; drei Korrekturen: Impressum im Netzwerk nennt den Betreiber (Test für alle Typen); stärkere Ablenker in der Einstiegsfrage; Runden der Seite Wer entscheiden nur über Wer, keine Anzeigen. Danach weiter.
 - [ ] Kapitel 2: wann, wozu, belege, urteil, vergleichen; Checkliste mit simulierter Quelle
 - [ ] Kapitel 1: SuchSimulation, Seiten suchen und bibliothek
 - [ ] Kapitel 3: Sortieren (Kopie), Medientag, Seiten zwecke und medientag
