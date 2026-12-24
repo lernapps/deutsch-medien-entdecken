@@ -189,7 +189,7 @@ siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Im Impressum – Es nennt, wer verantwortlich ist.
-  - ✗ In der Überschrift – Sie nennt, woher das Wissen stammt, nicht wer die Seite macht.
+  - ✗ In der Überschrift – Sie sagt, worum es geht, nicht wer die Seite macht.
   - ✗ In der Werbung am Rand – Werbung will etwas verkaufen.
 - Lösung: Im Impressum
 - Erklärung: Fehlt die Autorzeile, hilft das Impressum.
@@ -215,9 +215,9 @@ siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das „Dr“ im Profilnamen – Einen Profilnamen kann sich jeder aussuchen. Und ein Doktor kann ein Zahnarzt sein.
   - ✗ Die 5000 Freunde – Viele Freunde heißt nur, dass viele den Beitrag sehen.
-  - ✓ Nichts davon – Nichts davon zeigt, was jemand gelernt hat.
+  - ✓ Weder Name noch Freunde noch Liebe zu Koalas – Keine dieser Angaben zeigt, was jemand gelernt hat.
   - ✗ Dass die Person Koalas liebt – Lieben kann man Koalas auch, ohne viel über sie zu wissen.
-- Lösung: Nichts davon
+- Lösung: Weder Name noch Freunde noch Liebe zu Koalas
 - Erklärung: Fachbezug zeigt sich am Beruf oder an der Aufgabe, nicht an Profilname oder Beliebtheit.
 - Link: [../?via=tutor#dr-koala](../?via=tutor#dr-koala)
 

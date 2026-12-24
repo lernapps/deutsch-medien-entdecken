@@ -147,7 +147,7 @@ Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: D
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ (Schritte, die näher kommen) – Näherkommen erzeugt Erwartung.
   - ✗ (Ein Radio spielt ein Tanzlied.) – Das nimmt die Spannung.
-  - ✓ (Herzklopfen wird schneller) – Das hört man, wie aufgeregt das Kind ist.
+  - ✓ (Herzklopfen wird schneller) – Daran hört man, wie aufgeregt das Kind ist.
   - ✗ (Jemand erzählt gemütlich vom Frühstück.) – Das lenkt von der Tür weg.
 - Lösung: (Schritte, die näher kommen); (Herzklopfen wird schneller)
 - Erklärung: Passende Mittel verstärken die Stimmung.
