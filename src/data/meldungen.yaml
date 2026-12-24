@@ -105,7 +105,7 @@
   }
 - {
     id: r.urteil.zuStreng,
-    text: "Deine Antworten stimmen, das Urteil ist zu streng. „Nicht verlässlich“ ist eine Quelle nur, wenn niemand bekannt ist und Belege fehlen, oder wenn sie verkauft und Belege fehlen.",
+    text: "Deine Antworten stimmen, das Urteil ist zu streng. „Nicht verlässlich“ braucht mehr: drei schlechte Antworten, oder kein Beleg und dazu niemand bekannt oder ein Verkauf.",
   }
 - {
     id: r.urteil.mitte,
@@ -163,7 +163,7 @@
 - { id: r.s.anzeige, text: "Das ist eine Anzeige. Sie will dir etwas verkaufen." }
 - { id: r.s.allgemein, text: "Diese Seite ist zu allgemein. Ob sie deine Frage beantwortet, steht da nicht." }
 - { id: r.s.geschichte, text: "Eine Geschichte erzählt Erfundenes. Für deine Frage brauchst du ein Sachbuch." }
-- { id: r.s.keinStichwort, text: "Im Register dieses Buches steht nichts, das zu deiner Frage passt." }
+- { id: r.s.keinStichwort, text: "Hier steht im Register kein Wort für genau das, was du wissen willst." }
 - {
     id: r.s.falscheSeite,
     text: "Schau im Register nach, welches Wort zu deiner Frage passt, und nimm die Zahl dahinter.",

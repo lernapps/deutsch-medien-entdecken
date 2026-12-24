@@ -48,55 +48,6 @@ blocks:
           - type: text
             text: Viele Geräusche gleichzeitig machen eine Szene nicht spannender. Jedes Mittel soll zur Stimmung passen.
   - type: section
-    id: pruefen
-    title: Warum so?
-    blocks:
-      - type: single-choice
-        id: tropfen
-        text: Warum beginnt die Szene mit Stille und einem einzelnen Tropfen?
-        options:
-          - text: Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist
-            correct: true
-            info: In der Stille fällt ein einzelnes Geräusch besonders auf.
-          - text: Damit die Szene kürzer wird
-            correct: false
-            info: Stille braucht Zeit. Kürzer wird nichts.
-          - text: Weil ein Hörspiel immer so anfangen muss
-            correct: false
-            info: Es gibt viele Anfänge. Hier soll es unheimlich beginnen.
-        explanation: Stille schafft Erwartung.
-      - type: single-choice
-        id: aufloesung
-        text: "Stell dir vor, am Ende wird die fröhliche Flöte gestrichen. Nur der Schalter klickt, die tiefe Musik spielt weiter. Wie wirkt der Schluss?"
-        options:
-          - text: Noch immer unheimlich, obwohl Ben lacht.
-            correct: true
-            info: Die tiefe Musik hält die Stimmung fest und widerspricht dem Lachen.
-          - text: Genauso fröhlich wie vorher.
-            correct: false
-            info: Ohne den Wechsel der Musik fehlt die Entwarnung im Ohr.
-          - text: Ganz ohne Stimmung, weil es um ein Licht geht.
-            correct: false
-            info: Musik erzeugt immer eine Stimmung, auch beim Lichtschalten.
-        explanation: Wechselt die Musik nicht, wechselt auch die Stimmung kaum.
-      - type: multiple-choice
-        id: welche-regie
-        text: "Die Szene soll spannend werden: Ein Kind hört etwas hinter der Tür. Welche Anweisungen passen?"
-        options:
-          - text: "(Schritte, die näher kommen)"
-            correct: true
-            info: Näherkommen erzeugt Erwartung.
-          - text: "(fröhliches Pfeifen)"
-            correct: false
-            info: Das nimmt die Spannung.
-          - text: "(Herzklopfen wird schneller)"
-            correct: true
-            info: Das hört man, wie aufgeregt das Kind ist.
-          - text: "(Applaus)"
-            correct: false
-            info: Applaus passt zu einer Aufführung, nicht zu dieser Tür.
-        explanation: Passende Mittel verstärken die Stimmung.
-  - type: section
     id: bauen
     title: Bau die Szene
     blocks:
@@ -117,6 +68,55 @@ blocks:
             - { seed: 1, answer: [s1, s2, s3, s4] }
           rejected:
             - { seed: 1, answer: [s4, s3, s2, s1] }
+  - type: section
+    id: pruefen
+    title: Warum so?
+    blocks:
+      - type: single-choice
+        id: tropfen
+        text: Warum beginnt die Szene mit Stille und einem einzelnen Tropfen?
+        options:
+          - text: Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist
+            correct: true
+            info: In der Stille fällt ein einzelnes Geräusch besonders auf.
+          - text: Damit die Szene kürzer wird
+            correct: false
+            info: Stille braucht Zeit. Kürzer wird nichts.
+          - text: Weil ein Hörspiel immer so anfangen muss
+            correct: false
+            info: Es gibt viele Anfänge. Hier soll es unheimlich beginnen.
+        explanation: Stille schafft Erwartung.
+      - type: multiple-choice
+        id: welche-regie
+        text: "Die Szene soll spannend werden: Ein Kind hört etwas hinter der Tür. Welche Anweisungen passen?"
+        options:
+          - text: "(Schritte, die näher kommen)"
+            correct: true
+            info: Näherkommen erzeugt Erwartung.
+          - text: "(Ein Radio spielt ein Tanzlied.)"
+            correct: false
+            info: Das nimmt die Spannung.
+          - text: "(Herzklopfen wird schneller)"
+            correct: true
+            info: Das hört man, wie aufgeregt das Kind ist.
+          - text: "(Jemand erzählt gemütlich vom Frühstück.)"
+            correct: false
+            info: Das lenkt von der Tür weg.
+        explanation: Passende Mittel verstärken die Stimmung.
+      - type: single-choice
+        id: aufloesung
+        text: "Stell dir vor, am Ende wird die fröhliche Flöte gestrichen. Nur der Schalter klickt, die tiefe Musik spielt weiter. Wie wirkt der Schluss?"
+        options:
+          - text: Noch immer unheimlich, obwohl Ben lacht.
+            correct: true
+            info: Die tiefe Musik hält die Stimmung fest und widerspricht dem Lachen.
+          - text: Genauso fröhlich wie vorher.
+            correct: false
+            info: Ohne den Wechsel der Musik fehlt die Entwarnung im Ohr.
+          - text: Ganz ohne Stimmung, weil es um ein Licht geht.
+            correct: false
+            info: Musik erzeugt immer eine Stimmung, auch beim Lichtschalten.
+        explanation: Wechselt die Musik nicht, wechselt auch die Stimmung kaum.
   - type: section
     id: uebung
     title: Deine Szene

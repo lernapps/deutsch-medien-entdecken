@@ -46,7 +46,7 @@ blocks:
         title: Manchmal zwei
         blocks:
           - type: text
-            text: Eine Sache kann zwei Zwecke haben. Eine Doku sehen kann unterhalten und dir etwas beibringen.
+            text: "Informieren heißt: Du brauchst gerade eine Auskunft. Lernen heißt: Du willst etwas können oder verstehen. Eine Sache kann zwei Zwecke haben: Eine Doku kann unterhalten und dir etwas beibringen."
   - type: section
     id: pruefen
     title: Mias Medienwoche

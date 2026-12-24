@@ -152,3 +152,30 @@
         hinweis: "Was tut Stille mit dir, wenn du nicht weißt, was kommt?",
         grenzfall: "Beides passt, „unheimlich“ und „spannend“: Die Stille lässt dich warten und weckt Unbehagen.",
       }
+- id: mittel
+  auftrag: "Aus dem Skript: Welches Mittel ist das?"
+  faecher:
+    - { id: stimme, name: Stimme }
+    - { id: geraeusch, name: Geräusch }
+    - { id: musik, name: Musik }
+    - { id: stille, name: Stille }
+  karten:
+    - { id: m1, text: "MIA (flüstert)", fach: stimme, hinweis: "Wer macht hier etwas, und womit?" }
+    - { id: m2, text: "BEN (zittert)", fach: stimme, hinweis: "Die Anweisung sagt, wie jemand etwas tut." }
+    - {
+        id: m3,
+        text: "(Schritte auf dem Holzboden.)",
+        fach: geraeusch,
+        hinweis: "Hörst du eine Person reden oder etwas passieren?",
+      }
+    - { id: m4, text: "(Ein Schalter klickt.)", fach: geraeusch, hinweis: "Was verursacht diesen Klang?" }
+    - { id: m5, text: "(Eine fröhliche Flöte spielt.)", fach: musik, hinweis: "Womit entsteht dieser Klang?" }
+    - { id: m6, text: "(Die Trommel wird schneller.)", fach: musik, hinweis: "Ist es ein Instrument?" }
+    - { id: m7, text: "(Drei Sekunden lang ist nichts zu hören.)", fach: stille, hinweis: "Was hört man hier?" }
+    - {
+        id: m8,
+        text: "(Alles verstummt.)",
+        fach: stille,
+        hinweis: "Kommt ein Klang dazu oder fällt alles weg?",
+        grenzfall: "Auch Stille ist ein Mittel: Sie lässt dich warten.",
+      }

@@ -64,7 +64,7 @@ blocks:
         component: Ordnen
         props:
           runden: { data: ordnen }
-          auswahl: kuehlschrank,drachen
+          auswahl: drachen
           texte:
             frage: Bring die Panels mit den Pfeilen in die richtige Reihenfolge.
             hoch: Nach oben
@@ -94,6 +94,14 @@ blocks:
             correct: false
             info: Eine Bildfolge mit Panels ist ein Comic, auch als Buch.
         explanation: Lange, abgeschlossene Geschichten in Comicform nennt man oft Graphic Novel.
+      - type: matching
+        id: formen
+        text: Was ist was?
+        explanation: Länge und Abschluss der Geschichte machen den Unterschied.
+        pairs:
+          - { left: "Drei Panels nebeneinander mit einem Witz", right: Comicstreifen }
+          - { left: "Dünnes Heft, Fortsetzung folgt im nächsten", right: Comicheft }
+          - { left: "Dickes Buch, eine Geschichte bis zum Ende", right: Graphic Novel }
       - type: open-task
         id: eigener-streifen
         task: "Plane einen eigenen Comicstreifen (eine Reihe aus drei Panels) zum Thema „Ein Tier in unserer Ausstellung tut etwas Unerwartetes“. Schreibe für jedes Panel, was man sieht, und den Text in Blase oder Kasten."

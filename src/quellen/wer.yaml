@@ -13,8 +13,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Du suchst für die Ausstellung: Wie viele Stunden schläft ein Koala? Gleich lernst du, bei jeder Seite
-          zu fragen: **Wer steht dahinter?** Danach weißt du, an welchen Stellen du die Antwort findest.
+          Du suchst für die Ausstellung: Wie viele Stunden schläft ein Koala? Zwei Seiten sagen Verschiedenes.
       - type: single-choice
         id: wem-zuerst
         text: Zwei Seiten passen zu deiner Frage, sagen aber Verschiedenes über Koalas. Was prüfst du jetzt?
@@ -101,7 +100,7 @@ blocks:
           - text: Im Impressum
             correct: true
             info: Es nennt, wer verantwortlich ist.
-          - text: In der Quellenzeile
+          - text: In der Überschrift
             correct: false
             info: Sie nennt, woher das Wissen stammt, nicht wer die Seite macht.
           - text: In der Werbung am Rand

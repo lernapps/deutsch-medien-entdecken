@@ -156,7 +156,9 @@ const alt = computed(
         <template v-else-if="task.bild.id === 'vase'">
           <circle cx="70" cy="90" r="16" />
           <path d="M70 106 v46 M70 120 l24 20 M70 120 l-18 18 M70 152 l-14 40 M70 152 l14 40" />
-          <path d="M130 190 l20 -26 l10 24 z M165 195 l18 -10 l4 14 z M190 182 l14 14 l-16 4 z" />
+          <path d="M112 196 h118 M134 194 q-16 -20 0 -40 l8 -6 v-10 M150 140 v8 l6 6 l-6 8 l10 8 l-8 10 l10 8" />
+          <path d="M172 196 l12 -30 l16 12 q4 12 -6 18 M204 188 l18 -8 l4 14 z" />
+          <path d="M122 196 q-4 -16 -22 -18 M100 178 m-7 0 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0" />
         </template>
         <template v-else-if="task.bild.id === 'baby'">
           <path d="M110 140 h100 l-14 46 h-72 z M118 186 l-6 14 M192 186 l6 14" />
@@ -167,11 +169,12 @@ const alt = computed(
           <path d="M196 80 h10 l-10 12 h10" />
         </template>
         <template v-else-if="task.bild.id === 'zimmer'">
-          <path d="M20 190 h200 M30 190 l14 -34 h30 l14 34 M44 156 l-10 -16 M74 156 l12 -14" />
-          <circle cx="120" cy="178" r="12" />
-          <path
-            d="M108 178 h24 M145 188 h34 v-12 h-34 z M150 166 h30 v-12 h-30 z M190 190 l-6 -40 l26 8 z M100 150 q18 -20 30 0 M60 110 h40 l-6 24 h-28 z"
-          />
+          <path d="M20 196 h200" />
+          <path d="M26 196 v-60 M26 160 h70 v36 M26 150 h24 v10" />
+          <path d="M34 146 q16 -22 30 0 q14 -20 30 10 l6 26" />
+          <path d="M112 196 v-22 h16 v10 h16 v12 z M150 196 v-18 l-10 -4 l6 -12 h24 l6 12 l-10 4 v18 z" />
+          <path d="M196 196 m-14 -14 a14 14 0 1 0 28 0 a14 14 0 1 0 -28 0 M182 182 h28 M196 168 v28" />
+          <path d="M108 130 l40 -8 l6 18 l-40 8 z M168 140 v-24 h18 v24 z" />
         </template>
         <template v-else>
           <circle cx="166" cy="170" r="30" />

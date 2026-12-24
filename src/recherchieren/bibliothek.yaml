@@ -12,14 +12,14 @@ blocks:
     blocks:
       - type: single-choice
         id: welches-buch
-        text: "Du willst wissen, wie ein Elefant trinkt. Zwei Sachbücher: In „Tiere Afrikas“ steht im Register nur „Elefant 12“. In „Elefanten verstehen“ steht im Inhalt das Kapitel „Der Rüssel“. Welches nimmst du zuerst?"
+        text: "Du willst wissen, wie ein Pinguin seine Eier warm hält. Zwei Sachbücher: In „Vögel der Welt“ steht im Register nur „Pinguin 30“. In „Pinguine im Eis“ steht im Inhalt das Kapitel „Brüten“. Welches nimmst du zuerst?"
         options:
-          - text: "„Tiere Afrikas“, weil es mehr Tiere enthält"
+          - text: "„Vögel der Welt“, weil es mehr Vögel enthält"
             correct: false
-            info: Mehr Tiere heißt oft weniger über jedes einzelne.
-          - text: "„Elefanten verstehen“, weil ein Kapitel zu deiner Frage passt"
+            info: Mehr Vögel heißt oft weniger über jeden einzelnen.
+          - text: "„Pinguine im Eis“, weil ein Kapitel zu deiner Frage passt"
             correct: true
-            info: Das Inhaltsverzeichnis zeigt, dass dort über den Rüssel geschrieben wird.
+            info: Beim Brüten geht es um die Eier.
           - text: Egal, denn beide sind Sachbücher
             correct: false
             info: Schau ins Inhaltsverzeichnis und ins Register, ehe du wählst.
@@ -65,7 +65,7 @@ blocks:
           accepted:
             - { seed: 1, answer: { buch: richtig, seite: 34 } }
           rejected:
-            - { seed: 1, answer: { buch: allgemein, seite: 34 } }
+            - { seed: 1, answer: { buch: allgemein, seite: 8 } }
   - type: section
     id: uebung
     title: Jetzt du

@@ -51,6 +51,23 @@ blocks:
     title: Welche Stimmung?
     blocks:
       - type: vue-component
+        id: mittel-erkennen
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: mittel
+          anzahl: 5
+          texte:
+            karte: Wähle zu jeder Zeile das Mittel.
+            falsch: "Falsche Karten: {n}. Die erste: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Wähle zu jeder Karte ein Mittel. Dann kannst du prüfen.
+            grenzfall: Knifflig war
+        examples:
+          accepted:
+            - { seed: 1, answer: { m7: stille, m3: geraeusch, m2: stimme, m8: stille, m5: musik } }
+          rejected:
+            - { seed: 1, answer: { m7: geraeusch, m3: geraeusch, m2: stimme, m8: stille, m5: musik } }
+      - type: vue-component
         id: stimmungen
         component: Sortieren
         props:

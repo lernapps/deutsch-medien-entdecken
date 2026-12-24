@@ -108,6 +108,8 @@ export function urteilAus(w: Record<FrageId, string>): Urteil {
   if (w.wer === "fach" && w.belege === "genannt" && w.wozu === "informieren" && w.wann === "passt")
     return "verlaesslich";
   // „Fachleute sagen“ (vage) ist kein Beleg.
+  const maengel = [w.wer !== "fach", w.wann !== "passt", w.wozu !== "informieren", w.belege !== "genannt"];
+  if (maengel.filter(Boolean).length >= 3) return "nicht";
   if (w.belege !== "genannt" && (w.wer === "unbekannt" || w.wozu === "verkaufen")) return "nicht";
   return "vorsicht";
 }

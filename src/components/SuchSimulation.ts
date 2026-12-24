@@ -1,7 +1,7 @@
 // SuchSimulation (neu für E13, lernapps/apps#1488): Suchwörter wählen, Treffer wählen, im Buch nachschlagen.
 // Alles erfunden, nichts wird gesendet oder geladen.
 import { text, type Text } from "./Quellenbaukasten.ts";
-import { anders, fuellen, mischen, zufall } from "./Zufall.ts";
+import { anders, fuellen, zufall } from "./Zufall.ts";
 
 export type Art = "suchwoerter" | "treffer" | "bibliothek";
 export type TrefferArt = "passt" | "anderes" | "anzeige" | "allgemein";
@@ -56,8 +56,8 @@ export interface Task {
   /** treffer und bibliothek: gemischte Reihenfolge. */
   treffer: TrefferArt[];
   buecher: BuchArt[];
-  /** bibliothek: angebotene Seitenzahlen. */
-  seiten: number[];
+  /** bibliothek: angebotene Seitenzahlen je Buch, aus seinem Register. */
+  seiten: Record<BuchArt, number[]>;
 }
 
 export type Answer = { woerter?: string[]; treffer?: string; buch?: string; seite?: number | string };
@@ -72,8 +72,9 @@ export function generate(seed: number, props: Props): Task {
   const karten = anders([...thema.woerter, thema.zuWeit, thema.nebenbei, ...thema.fuellwoerter], next);
   const treffer = anders<TrefferArt>(["passt", "anderes", "anzeige", "allgemein"], next);
   const buecher = anders<BuchArt>(["richtig", "geschichte", "allgemein"], next);
-  const seiten = [...new Set([thema.buch.seite, ...zahlen(thema.buch.richtig)])];
-  return { art, thema, karten, treffer, buecher, seiten: mischen(seiten, next).sort((a, b) => a - b) };
+  const von = (b: BuchArt): number[] => [...new Set(zahlen(thema.buch[b]))].sort((x, y) => x - y);
+  const seiten = { richtig: von("richtig"), geschichte: von("geschichte"), allgemein: von("allgemein") };
+  return { art, thema, karten, treffer, buecher, seiten };
 }
 
 const gleich = (a: string[], b: string[]): boolean => a.length === b.length && b.every((x) => a.includes(x));
@@ -96,7 +97,7 @@ export function wrong(task: Task): Answer {
   const t = task.thema;
   if (task.art === "suchwoerter") return { woerter: [t.woerter[0] as string, t.zuWeit, t.fuellwoerter[0] as string] };
   if (task.art === "treffer") return { treffer: "anzeige" };
-  return { buch: "allgemein", seite: t.buch.seite };
+  return { buch: "allgemein", seite: task.seiten.allgemein[0] as number };
 }
 
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {

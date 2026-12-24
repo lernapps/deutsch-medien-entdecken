@@ -56,7 +56,7 @@
         hinweis: "Zurückholen muss man nur, was weg ist.",
       }
 - id: szene-fenster
-  auftrag: "Hörspiel: Aus ruhig wird unheimlich, dann lustig. Bring das Skript in die richtige Reihenfolge."
+  auftrag: "Hörspiel: Die Zeilen einer Szene sind durcheinander."
   saetze:
     - {
         id: s1,

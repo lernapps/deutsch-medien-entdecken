@@ -8,15 +8,15 @@ scope: |
 blocks:
   - type: section
     id: einstieg
-    title: Zimmer aufgeräumt?
+    title: Perfekt frisiert?
     blocks:
       - type: single-choice
         id: chaos
-        text: "Ein Panel zeigt ein Zimmer voller Sachen am Boden. Darunter steht: „Alles ist ordentlich.“ Warum ist das lustig?"
+        text: "Ein Panel zeigt ein Kind, dem die Haare wild nach allen Seiten stehen. Darunter steht: „Meine Frisur sitzt perfekt.“ Warum ist das lustig?"
         options:
           - text: Weil das Bild genau das zeigt, was im Text steht
             correct: false
-            info: Schau auf den Boden. Ist das ordentlich?
+            info: Schau auf die Haare. Sitzt da etwas?
           - text: Weil Text und Bild Gegenteiliges sagen
             correct: true
             info: Der Widerspruch macht die Stelle komisch.

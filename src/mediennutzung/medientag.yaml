@@ -4,7 +4,7 @@ description: "Denk über einen Tag mit Medien nach: was, wie lange, wozu und wie
 competencies: [eigene-mediennutzung]
 scope: |
   Die Seite hilft, über die eigene Mediennutzung nachzudenken: Medium, Dauer, Zweck und Befinden. Es gibt kein
-  Richtig oder Falsch beim eigenen Tag. Nichts wird gespeichert oder gesendet, und nach Namen, Plattformen oder
+  Richtig oder Falsch beim eigenen Tag. Nichts wird gesendet, der Bogen wird nicht gespeichert, und nach Namen, Plattformen oder
   Uhrzeiten wird nicht gefragt.
 blocks:
   - type: section
@@ -39,6 +39,45 @@ blocks:
           - type: text
             text: Lange ist nicht gleich schlecht und kurz nicht gleich gut. Ein Film mit der Familie kann lang sein und guttun.
   - type: section
+    id: beispieltag
+    title: Mias Tag (ausgedacht)
+    blocks:
+      - type: table
+        caption: Mia schreibt einen Tag auf
+        header: [Medium und Dauer, Wozu, Danach]
+        rows:
+          - ["Video, eine halbe Stunde", Plätzchen backen lernen, gut]
+          - ["Nachrichten, zehn Minuten", mit Oma reden, gut]
+          - ["Spiel, zwei Stunden bis spät", sich unterhalten, müde und gereizt]
+      - type: single-choice
+        id: mia-vorsatz
+        text: Welcher Vorsatz passt zu Mias Tag?
+        options:
+          - text: Nach dem Abendessen stelle ich beim Spielen einen Wecker.
+            correct: true
+            info: Er setzt genau dort an, wo es Mia nicht gut ging.
+          - text: Ich nutze ab morgen gar keine Medien mehr.
+            correct: false
+            info: Das Video und die Nachrichten haben Mia gutgetan.
+          - text: Ich schaue keine Backvideos mehr an.
+            correct: false
+            info: Damit war Mia danach zufrieden.
+        explanation: Nachdenken heißt, genau hinzusehen, was guttut und was nicht.
+      - type: single-choice
+        id: mia-satz
+        text: Welcher Satz beschreibt Mias Tag, ohne ihn nur zu bewerten?
+        options:
+          - text: Am Abend habe ich zwei Stunden gespielt und war danach gereizt.
+            correct: true
+            info: Dauer, Tätigkeit und Befinden stehen da.
+          - text: Mein Abend war total schlecht und völlig sinnlos.
+            correct: false
+            info: Das ist nur ein Urteil. Was Mia getan hat, fehlt.
+          - text: Spiele sind immer schlecht für alle Menschen auf der Welt.
+            correct: false
+            info: Das ist eine Behauptung über alle, nicht Mias Tag.
+        explanation: Erst beschreiben, dann überlegen, was du ändern willst.
+  - type: section
     id: pruefen
     title: Dein Tag
     blocks:
@@ -62,7 +101,7 @@ blocks:
         explanation: Die Dauer allein sagt das nicht. Frag dich, wozu du es genutzt hast und wie es dir danach ging.
       - type: open-task
         id: was-tut-gut
-        task: "Schreib drei Sätze zu deiner Mediennutzung: Was tut dir gut? Was möchtest du ändern? Was machst du stattdessen? Du musst niemandem zeigen, was du schreibst."
+        task: "Schreib drei Sätze zu deiner Mediennutzung: Was tut dir gut? Was möchtest du ändern? Was machst du stattdessen? Du musst niemandem zeigen, was du schreibst. Nichts wird gesendet. Dein Text bleibt nur auf diesem Gerät, bis du den Tab schließt."
         points:
           - { text: "Du nennst etwas, das dir guttut, und sagst, warum.", source: /mediennutzung/medientag/#regel }
           - {

@@ -5,7 +5,7 @@ title: Medien entdecken
 intro: |
   Die Klasse baut eine Ausstellung: **Rekorde der Tierwelt**. Dafür suchst du Informationen, prüfst, ob du ihnen
   trauen kannst, denkst über deine eigene Mediennutzung nach und schaust dir an, wie Comic und Hörspiel erzählen. Alle Seiten, Namen und Anbieter hier sind
-  ausgedacht. Die App fragt nichts über dich ab und sendet nichts.
+  ausgedacht. Die App will nicht wissen, wer du bist, und sendet nichts. Was du über dich notierst, bleibt bei dir.
 languages: [de]
 chapters: [recherchieren, quellen, mediennutzung, comic, hoerspiel]
 scope:

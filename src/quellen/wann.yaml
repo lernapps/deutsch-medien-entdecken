@@ -32,7 +32,7 @@ blocks:
       - type: text
         text: |
           Die zweite Frage heißt **Wann?** Such zuerst das Datum. Es steht oft in einer Datumszeile oben oder unten
-          („Stand: vor 2 Wochen“). Frag dann: **Ändert sich die Antwort mit der Zeit?**
+          („Stand: vor 2 Wochen“). Frag dann: **Ändert sich die Antwort mit der Zeit?** Fehlt das Datum, weißt du nicht, wie alt die Angabe ist: Dann bleib vorsichtig.
       - type: table
         caption: Wann passt ein Datum?
         header: [Deine Suchfrage, Datum, Wann?]

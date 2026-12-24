@@ -13,17 +13,17 @@ blocks:
     blocks:
       - type: single-choice
         id: ganzer-satz
-        text: "Du willst wissen: Wie viele Stunden schläft ein Koala? Was tippst du in die Suche?"
+        text: "Du willst wissen: Wie lange hält ein Igel Winterschlaf? Was tippst du in die Suche?"
         options:
           - text: Tiere
             correct: false
             info: Das findet alles über alle Tiere. Deine Antwort geht darin unter.
-          - text: Koala schläft Stunden
+          - text: Igel Winterschlaf Dauer
             correct: true
-            info: Die drei Wörter, die zu deiner Frage gehören.
-          - text: Ich möchte bitte wissen, wie lange er schläft
+            info: Diese Wörter nennen das Tier und das, was du wissen willst.
+          - text: Ich möchte bitte wissen, wie lange er das macht
             correct: false
-            info: Wer ist „er“? Die Suche kennt dein Gespräch nicht. Viele Wörter helfen nicht.
+            info: Wer ist „er“, und was macht er? Die Suche kennt dein Gespräch nicht.
         explanation: Gute Suchwörter nennen das Tier und das, was du wissen willst.
   - type: section
     id: regel

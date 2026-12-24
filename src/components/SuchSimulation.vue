@@ -69,7 +69,8 @@ function nimm(a: TrefferArt): void {
 function waehleBuch(b: BuchArt): void {
   buch.value = b;
   seite.value = undefined;
-  emit("answer", undefined);
+  // Ein Buch ohne Register hat keine Seite zu wählen: Die Wahl allein ist die Antwort.
+  emit("answer", task.value.seiten[b].length === 0 ? { buch: b } : undefined);
 }
 function waehleSeite(n: number): void {
   seite.value = n;
@@ -151,10 +152,10 @@ const gewaehlt = computed(() => (buch.value ? task.value.thema.buch[buch.value] 
           <li v-for="r in gewaehlt.register" :key="r">{{ r }}</li>
         </ul>
         <p v-else>{{ m("s.kein") }}</p>
-        <p>{{ m("s.seite") }}</p>
+        <p v-if="task.seiten[buch!].length">{{ m("s.seite") }}</p>
         <div class="su-zeile">
           <button
-            v-for="n in task.seiten"
+            v-for="n in task.seiten[buch!]"
             :key="`${seed}-${n}`"
             type="button"
             class="su-knopf"

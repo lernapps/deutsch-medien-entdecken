@@ -34,13 +34,16 @@ blocks:
         header: [Urteil, Wann?]
         rows:
           - ["✓ verlässlich", "Fachbezug, Datum passt, informiert, Quelle genannt: alle vier"]
-          - ["✗ nicht verlässlich", "niemand bekannt und kein Beleg, oder verkauft und kein Beleg"]
+          - [
+              "✗ nicht verlässlich",
+              "drei oder vier Fragen schlecht; oder niemand bekannt und kein Beleg; oder verkauft und kein Beleg",
+            ]
           - ["! mit Vorsicht", "alles andere"]
       - type: note
         title: Merke
         blocks:
           - type: text
-            text: "„Mit Vorsicht“ heißt: Such eine zweite, bessere Quelle für dieselbe Angabe."
+            text: "Auch „Fachleute sagen“ zählt nicht als Beleg. „Mit Vorsicht“ heißt: Such eine zweite, bessere Quelle."
   - type: section
     id: pruefen
     title: Prüfe und urteile
