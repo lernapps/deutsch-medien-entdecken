@@ -72,6 +72,32 @@
       "competencies": [
         "eigene-mediennutzung"
       ]
+    },
+    {
+      "path": "comic/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": "deutsch/handlung-erschliessen"
+    },
+    {
+      "path": "comic/bausteine/",
+      "title": "Die Bausteine eines Comics",
+      "competencies": [
+        "comic-und-graphic-novel"
+      ]
+    },
+    {
+      "path": "comic/bild-und-text/",
+      "title": "Bild und Text zusammen",
+      "competencies": [
+        "comic-und-graphic-novel"
+      ]
+    },
+    {
+      "path": "comic/zwischen-den-bildern/",
+      "title": "Zwischen den Bildern",
+      "competencies": [
+        "comic-und-graphic-novel"
+      ]
     }
   ]
 }
