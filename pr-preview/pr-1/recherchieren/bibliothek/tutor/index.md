@@ -78,13 +78,13 @@ Nimm das passende Buch, schau ins Register und wähle die Seite.
 
 ### Aufgabe welches-buch
 
-- Aufgabe: Du willst wissen, wie ein Elefant trinkt. Zwei Sachbücher: In „Tiere Afrikas“ steht im Register nur „Elefant 12“. In „Elefanten verstehen“ steht im Inhalt das Kapitel „Der Rüssel“. Welches nimmst du zuerst?
+- Aufgabe: Du willst wissen, wie ein Pinguin seine Eier warm hält. Zwei Sachbücher: In „Vögel der Welt“ steht im Register nur „Pinguin 30“. In „Pinguine im Eis“ steht im Inhalt das Kapitel „Brüten“. Welches nimmst du zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Tiere Afrikas“, weil es mehr Tiere enthält – Mehr Tiere heißt oft weniger über jedes einzelne.
-  - ✓ „Elefanten verstehen“, weil ein Kapitel zu deiner Frage passt – Das Inhaltsverzeichnis zeigt, dass dort über den Rüssel geschrieben wird.
+  - ✗ „Vögel der Welt“, weil es mehr Vögel enthält – Mehr Vögel heißt oft weniger über jeden einzelnen.
+  - ✓ „Pinguine im Eis“, weil ein Kapitel zu deiner Frage passt – Beim Brüten geht es um die Eier.
   - ✗ Egal, denn beide sind Sachbücher – Schau ins Inhaltsverzeichnis und ins Register, ehe du wählst.
-- Lösung: „Elefanten verstehen“, weil ein Kapitel zu deiner Frage passt
+- Lösung: „Pinguine im Eis“, weil ein Kapitel zu deiner Frage passt
 - Erklärung: Inhaltsverzeichnis und Register zeigen, welches Buch deine Frage beantwortet.
 - Link: [../?via=tutor#welches-buch](../?via=tutor#welches-buch)
 

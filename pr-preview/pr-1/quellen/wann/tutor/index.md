@@ -50,7 +50,7 @@ Die zweite Frage an jede Seite: Ist sie für dein Thema aktuell genug?
 ### Frag zweimal
 
 Die zweite Frage heißt **Wann?** Such zuerst das Datum. Es steht oft in einer Datumszeile oben oder unten
-(„Stand: vor 2 Wochen“). Frag dann: **Ändert sich die Antwort mit der Zeit?**
+(„Stand: vor 2 Wochen“). Frag dann: **Ändert sich die Antwort mit der Zeit?** Fehlt das Datum, weißt du nicht, wie alt die Angabe ist: Dann bleib vorsichtig.
 
 Wann passt ein Datum?:
 - Deine Suchfrage | Datum | Wann?

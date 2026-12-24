@@ -82,13 +82,13 @@ Erst die Wörter, dann die Treffer. Dafür gibt es später eine Checkliste. Ihre
 
 ### Aufgabe ganzer-satz
 
-- Aufgabe: Du willst wissen: Wie viele Stunden schläft ein Koala? Was tippst du in die Suche?
+- Aufgabe: Du willst wissen: Wie lange hält ein Igel Winterschlaf? Was tippst du in die Suche?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Tiere – Das findet alles über alle Tiere. Deine Antwort geht darin unter.
-  - ✓ Koala schläft Stunden – Die drei Wörter, die zu deiner Frage gehören.
-  - ✗ Ich möchte bitte wissen, wie lange er schläft – Wer ist „er“? Die Suche kennt dein Gespräch nicht. Viele Wörter helfen nicht.
-- Lösung: Koala schläft Stunden
+  - ✓ Igel Winterschlaf Dauer – Diese Wörter nennen das Tier und das, was du wissen willst.
+  - ✗ Ich möchte bitte wissen, wie lange er das macht – Wer ist „er“, und was macht er? Die Suche kennt dein Gespräch nicht.
+- Lösung: Igel Winterschlaf Dauer
 - Erklärung: Gute Suchwörter nennen das Tier und das, was du wissen willst.
 - Link: [../?via=tutor#ganzer-satz](../?via=tutor#ganzer-satz)
 

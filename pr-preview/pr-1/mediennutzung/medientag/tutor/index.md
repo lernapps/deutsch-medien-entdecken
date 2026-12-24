@@ -56,6 +56,18 @@ danach?** Daran merkst du, was dir guttut und was nicht.
 
 Lange ist nicht gleich schlecht und kurz nicht gleich gut. Ein Film mit der Familie kann lang sein und guttun.
 
+### Mias Tag (ausgedacht)
+
+Mia schreibt einen Tag auf:
+- Medium und Dauer | Wozu | Danach
+- Video, eine halbe Stunde | Plätzchen backen lernen | gut
+- Nachrichten, zehn Minuten | mit Oma reden | gut
+- Spiel, zwei Stunden bis spät | sich unterhalten | müde und gereizt
+
+- Aufgabe `mia-vorsatz` (unten)
+
+- Aufgabe `mia-satz` (unten)
+
 ### Dein Tag
 
 Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **Medium**, **Dauer** (kurz, mittel, lang), **Zweck** und **wie es dir danach ging** (gut, geht so, nicht so gut). Nichts wird gespeichert oder gesendet. Ohne JavaScript kannst du die vier Fragen auf Papier beantworten.
@@ -78,6 +90,30 @@ Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **
 - Erklärung: Eine genaue Beschreibung nennt Medium, Dauer und Zweck.
 - Link: [../?via=tutor#beschreibung](../?via=tutor#beschreibung)
 
+### Aufgabe mia-vorsatz
+
+- Aufgabe: Welcher Vorsatz passt zu Mias Tag?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Nach dem Abendessen stelle ich beim Spielen einen Wecker. – Er setzt genau dort an, wo es Mia nicht gut ging.
+  - ✗ Ich nutze ab morgen gar keine Medien mehr. – Das Video und die Nachrichten haben Mia gutgetan.
+  - ✗ Ich schaue keine Backvideos mehr an. – Damit war Mia danach zufrieden.
+- Lösung: Nach dem Abendessen stelle ich beim Spielen einen Wecker.
+- Erklärung: Nachdenken heißt, genau hinzusehen, was guttut und was nicht.
+- Link: [../?via=tutor#mia-vorsatz](../?via=tutor#mia-vorsatz)
+
+### Aufgabe mia-satz
+
+- Aufgabe: Welcher Satz beschreibt Mias Tag, ohne ihn nur zu bewerten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Am Abend habe ich zwei Stunden gespielt und war danach gereizt. – Dauer, Tätigkeit und Befinden stehen da.
+  - ✗ Mein Abend war total schlecht und völlig sinnlos. – Das ist nur ein Urteil. Was Mia getan hat, fehlt.
+  - ✗ Spiele sind immer schlecht für alle Menschen auf der Welt. – Das ist eine Behauptung über alle, nicht Mias Tag.
+- Lösung: Am Abend habe ich zwei Stunden gespielt und war danach gereizt.
+- Erklärung: Erst beschreiben, dann überlegen, was du ändern willst.
+- Link: [../?via=tutor#mia-satz](../?via=tutor#mia-satz)
+
 ### Aufgabe lang-schlecht
 
 - Aufgabe: Wenn du ein Medium lange nutzt, hat es dir sicher nicht gutgetan.
@@ -88,7 +124,7 @@ Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **
 
 ### Aufgabe was-tut-gut
 
-- Aufgabe: Schreib drei Sätze zu deiner Mediennutzung: Was tut dir gut? Was möchtest du ändern? Was machst du stattdessen? Du musst niemandem zeigen, was du schreibst.
+- Aufgabe: Schreib drei Sätze zu deiner Mediennutzung: Was tut dir gut? Was möchtest du ändern? Was machst du stattdessen? Du musst niemandem zeigen, was du schreibst. Nichts wird gesendet. Dein Text bleibt nur auf diesem Gerät, bis du den Tab schließt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Du nennst etwas, das dir guttut, und sagst, warum. Quelle: [/mediennutzung/medientag/#regel](../../../mediennutzung/medientag/#regel)

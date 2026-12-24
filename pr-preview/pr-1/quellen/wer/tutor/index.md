@@ -45,8 +45,7 @@ Die erste Frage an jede Seite: Wer hat sie gemacht, und kennt sich die Person mi
 
 ### Wem glaubst du?
 
-Du suchst für die Ausstellung: Wie viele Stunden schläft ein Koala? Gleich lernst du, bei jeder Seite
-zu fragen: **Wer steht dahinter?** Danach weißt du, an welchen Stellen du die Antwort findest.
+Du suchst für die Ausstellung: Wie viele Stunden schläft ein Koala? Zwei Seiten sagen Verschiedenes.
 
 - Aufgabe `wem-zuerst` (unten)
 
@@ -190,7 +189,7 @@ siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Im Impressum – Es nennt, wer verantwortlich ist.
-  - ✗ In der Quellenzeile – Sie nennt, woher das Wissen stammt, nicht wer die Seite macht.
+  - ✗ In der Überschrift – Sie nennt, woher das Wissen stammt, nicht wer die Seite macht.
   - ✗ In der Werbung am Rand – Werbung will etwas verkaufen.
 - Lösung: Im Impressum
 - Erklärung: Fehlt die Autorzeile, hilft das Impressum.

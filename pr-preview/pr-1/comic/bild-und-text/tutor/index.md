@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Bild und Text können dasselbe sagen, sich ergänzen oder sich widersprechen.
 
-### Zimmer aufgeräumt?
+### Perfekt frisiert?
 
 - Aufgabe `chaos` (unten)
 
@@ -71,10 +71,10 @@ Bild und Text:
 
 ### Aufgabe chaos
 
-- Aufgabe: Ein Panel zeigt ein Zimmer voller Sachen am Boden. Darunter steht: „Alles ist ordentlich.“ Warum ist das lustig?
+- Aufgabe: Ein Panel zeigt ein Kind, dem die Haare wild nach allen Seiten stehen. Darunter steht: „Meine Frisur sitzt perfekt.“ Warum ist das lustig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil das Bild genau das zeigt, was im Text steht – Schau auf den Boden. Ist das ordentlich?
+  - ✗ Weil das Bild genau das zeigt, was im Text steht – Schau auf die Haare. Sitzt da etwas?
   - ✓ Weil Text und Bild Gegenteiliges sagen – Der Widerspruch macht die Stelle komisch.
   - ✗ Weil der Text sehr kurz ist – Kurze Texte sind nicht von selbst lustig.
 - Lösung: Weil Text und Bild Gegenteiliges sagen

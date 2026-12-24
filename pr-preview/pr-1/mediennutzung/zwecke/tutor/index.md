@@ -63,7 +63,7 @@ Wozu Medien?:
 
 **Merke: Manchmal zwei**
 
-Eine Sache kann zwei Zwecke haben. Eine Doku sehen kann unterhalten und dir etwas beibringen.
+Informieren heißt: Du brauchst gerade eine Auskunft. Lernen heißt: Du willst etwas können oder verstehen. Eine Sache kann zwei Zwecke haben: Eine Doku kann unterhalten und dir etwas beibringen.
 
 ### Mias Medienwoche
 
