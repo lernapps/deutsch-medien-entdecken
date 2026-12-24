@@ -70,6 +70,8 @@ Womit ein Hörspiel arbeitet:
 
 - Aufgabe `gleicher-satz` (unten)
 
+- Aufgabe `was-erzaehlt` (unten)
+
 ### Aufgabe knarren
 
 - Aufgabe: In einem Hörspiel hörst du Schritte auf knarrendem Holz und jemanden, der leise flüstert. Was macht das mit dir?
@@ -152,8 +154,7 @@ Womit ein Hörspiel arbeitet:
   - Nr. 59: Hörspiel: Welche Stimmung erzeugt das Mittel? unheimlich · fröhlich · spannend · traurig - Völlige Stille, dann ein einzelnes Tropfen. - Ein Herz klopft immer schneller, dazu ein tiefer Ton, der anschwillt. - Eine langsame Geige, dazu leises Schluchzen. - Regen am Fenster, eine zitternde Stimme sagt: „Er kommt nicht wieder.“ - Vögel zwitschern, eine helle Stimme ruft: „Guten Morgen!“ → Lösung: - Völlige Stille, dann ein einzelnes Tropfen. → unheimlich / spannend - Ein Herz klopft immer schneller, dazu ein tiefer Ton, der anschwillt. → spannend / unheimlich - Eine langsame Geige, dazu leises Schluchzen. → traurig - Regen am Fenster, eine zitternde Stimme sagt: „Er kommt nicht wieder.“ → traurig - Vögel zwitschern, eine helle Stimme ruft: „Guten Morgen!“ → fröhlich
   - Nr. 60: Hörspiel: Welche Stimmung erzeugt das Mittel? unheimlich · fröhlich · spannend · traurig - Eine langsame Geige, dazu leises Schluchzen. - Regen am Fenster, eine zitternde Stimme sagt: „Er kommt nicht wieder.“ - Schnelle Flöten und Klatschen, Kinder lachen. - Eine Uhr tickt laut, die Stimme wird schneller: „Gleich ist es zu spät!“ - Eine Tür knarrt langsam, irgendwo heult der Wind. → Lösung: - Eine langsame Geige, dazu leises Schluchzen. → traurig - Regen am Fenster, eine zitternde Stimme sagt: „Er kommt nicht wieder.“ → traurig - Schnelle Flöten und Klatschen, Kinder lachen. → fröhlich - Eine Uhr tickt laut, die Stimme wird schneller: „Gleich ist es zu spät!“ → spannend - Eine Tür knarrt langsam, irgendwo heult der Wind. → unheimlich / spannend
   - Nr. 61: Hörspiel: Welche Stimmung erzeugt das Mittel? unheimlich · fröhlich · spannend · traurig - Schnelle Flöten und Klatschen, Kinder lachen. - Völlige Stille, dann ein einzelnes Tropfen. - Regen am Fenster, eine zitternde Stimme sagt: „Er kommt nicht wieder.“ - Vögel zwitschern, eine helle Stimme ruft: „Guten Morgen!“ - Ein Herz klopft immer schneller, dazu ein tiefer Ton, der anschwillt. → Lösung: - Schnelle Flöten und Klatschen, Kinder lachen. → fröhlich - Völlige Stille, dann ein einzelnes Tropfen. → unheimlich / spannend - Regen am Fenster, eine zitternde Stimme sagt: „Er kommt nicht wieder.“ → traurig - Vögel zwitschern, eine helle Stimme ruft: „Guten Morgen!“ → fröhlich - Ein Herz klopft immer schneller, dazu ein tiefer Ton, der anschwillt. → spannend / unheimlich
-  - Nr. 62: Hörspiel: Welche Stimmung erzeugt das Mittel? unheimlich · fröhlich · spannend · traurig - Vögel zwitschern, eine helle Stimme ruft: „Guten Morgen!“ - Eine langsame Geige, dazu leises Schluchzen. - Eine Uhr tickt laut, die Stimme wird schneller: „Gleich ist es zu spät!“ - Ein Herz klopft immer schneller, dazu ein tiefer Ton, der anschwillt. - Eine Tür knarrt langsam, irgendwo heult der Wind. → Lösung: - Vögel zwitschern, eine helle Stimme ruft: „Guten Morgen!“ → fröhlich - Eine langsame Geige, dazu leises Schluchzen. → traurig - Eine Uhr tickt laut, die Stimme wird schneller: „Gleich ist es zu spät!“ → spannend - Ein Herz klopft immer schneller, dazu ein tiefer Ton, der anschwillt. → spannend / unheimlich - Eine Tür knarrt langsam, irgendwo heult der Wind. → unheimlich / spannend
-- Hier stehen die Nummern 1 bis 62 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 61 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe mittel-arten
 
@@ -179,3 +180,11 @@ Womit ein Hörspiel arbeitet:
 - Lösung: Schnell, hoch und mit kurzem Luftholen
 - Erklärung: Die Stimme macht den Satz zu einem Gefühl.
 - Link: [../?via=tutor#gleicher-satz](../?via=tutor#gleicher-satz)
+
+### Aufgabe was-erzaehlt
+
+- Aufgabe: Was erzählt dir das Gehörte, ohne dass jemand es sagt?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Schulgong, dann viele Schritte und Rufe – eine Pause beginnt; Grillen zirpen, eine Eule ruft – es ist Nacht; Hallende Schritte und Tropfen – eine Höhle oder ein großer leerer Raum; Eine Stimme bricht ab und schluckt – jemand ist traurig
+- Erklärung: Geräusche und Stimmen verraten Ort, Zeit und Gefühl.
+- Link: [../?via=tutor#was-erzaehlt](../?via=tutor#was-erzaehlt)

@@ -42,7 +42,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧recherchieren/suchen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-medien-entdecken","page":{"id":"suchen","title":"Gezielt suchen","exercises":[{"id":"ganzer-satz","section":"einstieg","numbered":false},{"id":"woerter-wahl","section":"pruefen","numbered":true},{"id":"treffer-wahl","section":"pruefen","numbered":true},{"id":"erster-treffer","section":"uebung","numbered":false},{"id":"frage-woerter","section":"uebung","numbered":false}],"sections":["einstieg","regel","pruefen","uebung"]},"tutor":"recherchieren/suchen/tutor/","markdown":"recherchieren/suchen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧recherchieren/suchen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-medien-entdecken","page":{"id":"suchen","title":"Gezielt suchen","exercises":[{"id":"ganzer-satz","section":"einstieg","numbered":false},{"id":"woerter-wahl","section":"pruefen","numbered":true},{"id":"treffer-wahl","section":"pruefen","numbered":true},{"id":"erster-treffer","section":"uebung","numbered":false},{"id":"frage-woerter","section":"uebung","numbered":false},{"id":"anzeige-zeichen","section":"uebung","numbered":false}],"sections":["einstieg","regel","pruefen","uebung"]},"tutor":"recherchieren/suchen/tutor/","markdown":"recherchieren/suchen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 <details class="explainer-intro-box" open><summary>Worum geht es?</summary><div class="explainer-intro"><p>Die Klasse baut eine Ausstellung: <strong>Rekorde der Tierwelt</strong>. Dafür suchst du Informationen, prüfst, ob du ihnen
@@ -223,6 +223,43 @@ Deine Frage: Wie viele Stunden schläft ein Koala?</p>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"frage-woerter","text":"Du suchst „Igel“ und bekommst sehr viele Seiten. Du willst wissen, wo ein Igel den Winter verbringt. Welche Suche hilft am meisten?","explanation":"Füge das Wort hinzu, das zu deiner Frage gehört.","links":[],"type":"single-choice","options":[{"text":"Igel Tier Natur","correct":false,"info":"Diese Wörter sagen nichts über den Winter. Die Suche bleibt weit."},{"text":"Igel Winterschlaf Nest","correct":true,"info":"Die Wörter nennen genau, was du wissen willst."},{"text":"Igel Winter Geschenk","correct":false,"info":"Mit „Geschenk“ findest du eher Dinge zum Kaufen."}]},"rendered":{}}</script>
 </div>
 </div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="b9fd8b8e" data-block-type="multiple-choice" data-block-order="11">
+<div class="explainer-exercise explainer-question" id="anzeige-zeichen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-anzeige-zeichen" data-id="anzeige-zeichen" data-type="multiple-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Du siehst einen Treffer. Was spricht dafür, dass er dir etwas verkaufen will?</legend>
+<label class="question-option"><input type="checkbox" name="frage-anzeige-zeichen" value="3"> <span>Die Adresse endet auf „.example“.</span></label>
+<label class="question-option"><input type="checkbox" name="frage-anzeige-zeichen" value="2"> <span>Der Titel enthält dein Suchwort.</span></label>
+<label class="question-option"><input type="checkbox" name="frage-anzeige-zeichen" value="1"> <span>In der Vorschau steht ein Preis.</span></label>
+<label class="question-option"><input type="checkbox" name="frage-anzeige-zeichen" value="0"> <span>Über dem Titel steht „Anzeige“.</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Die Adresse endet auf „.example“.</strong></p><p>Alle Adressen hier sind erfunden. Sie sagen nichts über den Zweck.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Der Titel enthält dein Suchwort.</strong></p><p>Das tun auch Seiten, die nichts verkaufen.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>In der Vorschau steht ein Preis.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ein Preis zeigt, dass es etwas zu kaufen gibt.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Über dem Titel steht „Anzeige“.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Dafür hat jemand bezahlt, damit du es zuerst siehst.</p></li>
+</ul>
+<p class="question-explanation">Achte auf das Wort „Anzeige“ und auf Preise.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Die Adresse endet auf „.example“.</strong></p><p>Alle Adressen hier sind erfunden. Sie sagen nichts über den Zweck.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Der Titel enthält dein Suchwort.</strong></p><p>Das tun auch Seiten, die nichts verkaufen.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>In der Vorschau steht ein Preis.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ein Preis zeigt, dass es etwas zu kaufen gibt.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Über dem Titel steht „Anzeige“.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Dafür hat jemand bezahlt, damit du es zuerst siehst.</p></li>
+</ul>
+<p class="question-explanation">Achte auf das Wort „Anzeige“ und auf Preise.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"anzeige-zeichen","text":"Du siehst einen Treffer. Was spricht dafür, dass er dir etwas verkaufen will?","explanation":"Achte auf das Wort „Anzeige“ und auf Preise.","links":[],"type":"multiple-choice","options":[{"text":"Über dem Titel steht „Anzeige“.","correct":true,"info":"Dafür hat jemand bezahlt, damit du es zuerst siehst."},{"text":"In der Vorschau steht ein Preis.","correct":true,"info":"Ein Preis zeigt, dass es etwas zu kaufen gibt."},{"text":"Der Titel enthält dein Suchwort.","correct":false,"info":"Das tun auch Seiten, die nichts verkaufen."},{"text":"Die Adresse endet auf „.example“.","correct":false,"info":"Alle Adressen hier sind erfunden. Sie sagen nichts über den Zweck."}]},"rendered":{}}</script>
+</div>
+</div>
 </section>
 <p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Medien entdecken“ geben</button></p>
 </main>
@@ -265,7 +302,7 @@ Deine Frage: Wie viele Stunden schläft ein Koala?</p>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-medien-entdecken","app":"Medien entdecken","root":"../../","repository":"lernapps/deutsch-medien-entdecken","revision":"5a27380","page":{"title":"Gezielt suchen","order":0}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-medien-entdecken","app":"Medien entdecken","root":"../../","repository":"lernapps/deutsch-medien-entdecken","revision":"476bfdd","page":{"title":"Gezielt suchen","order":0}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

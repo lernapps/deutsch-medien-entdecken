@@ -76,6 +76,8 @@ Erst die Wörter, dann die Treffer. Deine Checkliste beginnt mit der Frage „Pa
 
 - Aufgabe `frage-woerter` (unten)
 
+- Aufgabe `anzeige-zeichen` (unten)
+
 ### Aufgabe ganzer-satz
 
 - Aufgabe: Du willst wissen: Wie viele Stunden schläft ein Koala? Was tippst du in die Suche?
@@ -157,7 +159,9 @@ Erst die Wörter, dann die Treffer. Deine Checkliste beginnt mit der Frage „Pa
   - Nr. 56: Wähle genau drei Suchwörter. Deine Frage: Wie trinkt ein Elefant mit dem Rüssel? - mit - Elefant - Tiere - Spielzeug - Rüssel - trinkt - Wie → Lösung: Passende Suchwörter: Elefant, trinkt, Rüssel.
   - Nr. 57: Wähle genau drei Suchwörter. Deine Frage: Wie viele Stunden schläft ein Koala? - Wie - schläft - viele - Zoo - Stunden - Tiere - Koala → Lösung: Passende Suchwörter: Koala, schläft, Stunden.
   - Nr. 58: Wähle genau drei Suchwörter. Deine Frage: Wie schnell läuft ein Strauß? - Wie - schnell - Vögel - läuft - ein - Strauß - Blumen → Lösung: Passende Suchwörter: Strauß, läuft, schnell.
-- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 59: Wähle genau drei Suchwörter. Deine Frage: Wie schnell läuft ein Strauß? - ein - Vögel - Blumen - schnell - Wie - Strauß - läuft → Lösung: Passende Suchwörter: Strauß, läuft, schnell.
+  - Nr. 60: Wähle genau drei Suchwörter. Deine Frage: Wie viele Stunden schläft ein Koala? - Koala - viele - Stunden - Zoo - Wie - Tiere - schläft → Lösung: Passende Suchwörter: Koala, schläft, Stunden.
+- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe treffer-wahl
 
@@ -226,9 +230,7 @@ Erst die Wörter, dann die Treffer. Deine Checkliste beginnt mit der Frage „Pa
   - Nr. 54: Die Suche hat vier Treffer. Welcher beantwortet deine Frage? Deine Frage: Wie schnell läuft ein Strauß? - Anzeige: Blumenstrauß schnell geliefert (blumen-bote.example): Heute bestellt, morgen da. Ab 12 €. - Laufvogel Strauß: So schnell ist er (vogelwarte.example/strauss): Eine Biologin beschreibt, wie schnell der Strauß läuft. - Wie groß ist ein Straußenei? (vogelwarte.example/ei): Das größte Ei der Vogelwelt. - Vögel im Garten (garten-voegel.example): Amsel, Meise und Fink erkennen. → Lösung: Der passende Treffer ist „Laufvogel Strauß: So schnell ist er“.
   - Nr. 55: Die Suche hat vier Treffer. Welcher beantwortet deine Frage? Deine Frage: Welches Gewicht hat das größte Kaninchen? - Haustiere von A bis Z (haustier-abc.example): Hund, Katze, Hamster und mehr. - Was darf ein Kaninchen fressen? (tierpark-musterstadt.example/futter): Heu, Kräuter und frisches Gemüse. - Riesenkaninchen: So viel wiegen die größten (tierpark-musterstadt.example/riesen): Die Wiegeliste des Tierparks zeigt die Gewichte. - Anzeige: XXL-Kaninchenstall im Angebot (stall-markt.example): Platz auch für große Kaninchen. Jetzt 89 €. → Lösung: Der passende Treffer ist „Riesenkaninchen: So viel wiegen die größten“.
   - Nr. 56: Die Suche hat vier Treffer. Welcher beantwortet deine Frage? Deine Frage: Wie trinkt ein Elefant mit dem Rüssel? - Anzeige: Elefanten-Trinkhalm – jetzt nur 4,50 € (halm-shop.example): So trinkst du wie ein Elefant! - So trinkt der Elefant mit dem Rüssel (zoo-musterstadt.example/elefant): Eine Tierpflegerin erklärt, wie das Wasser ins Maul kommt. - Wie alt wird ein Elefant? (zoo-musterstadt.example/elefant-alter): Elefanten werden sehr alt. - Die schönsten Tierfotos (foto-tiere.example): Bilder von Tieren aus aller Welt. → Lösung: Der passende Treffer ist „So trinkt der Elefant mit dem Rüssel“.
-  - Nr. 57: Die Suche hat vier Treffer. Welcher beantwortet deine Frage? Deine Frage: Wie viele Stunden schläft ein Koala? - Koala: So lange schläft er am Tag (zoo-musterstadt.example/koala): Unsere Tierpflegerin erklärt, wie viele Stunden ein Koala schläft. - Anzeige: Schlafen wie ein Koala – Kissen jetzt kaufen (kissen-laden.example): Nur heute 9,99 €. Wie viele Stunden schläfst du? - Tiere aus aller Welt (tier-allerlei.example): Fotos und Spiele zu vielen Tieren. - Was frisst ein Koala? (zoo-musterstadt.example/koala-futter): Alles über die Blätter, die Koalas am liebsten haben. → Lösung: Der passende Treffer ist „Koala: So lange schläft er am Tag“.
-  - Nr. 58: Die Suche hat vier Treffer. Welcher beantwortet deine Frage? Deine Frage: Wie schnell läuft ein Strauß? - Laufvogel Strauß: So schnell ist er (vogelwarte.example/strauss): Eine Biologin beschreibt, wie schnell der Strauß läuft. - Anzeige: Blumenstrauß schnell geliefert (blumen-bote.example): Heute bestellt, morgen da. Ab 12 €. - Wie groß ist ein Straußenei? (vogelwarte.example/ei): Das größte Ei der Vogelwelt. - Vögel im Garten (garten-voegel.example): Amsel, Meise und Fink erkennen. → Lösung: Der passende Treffer ist „Laufvogel Strauß: So schnell ist er“.
-- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe erster-treffer
 
@@ -253,3 +255,16 @@ Erst die Wörter, dann die Treffer. Deine Checkliste beginnt mit der Frage „Pa
 - Lösung: Igel Winterschlaf Nest
 - Erklärung: Füge das Wort hinzu, das zu deiner Frage gehört.
 - Link: [../?via=tutor#frage-woerter](../?via=tutor#frage-woerter)
+
+### Aufgabe anzeige-zeichen
+
+- Aufgabe: Du siehst einen Treffer. Was spricht dafür, dass er dir etwas verkaufen will?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Über dem Titel steht „Anzeige“. – Dafür hat jemand bezahlt, damit du es zuerst siehst.
+  - ✓ In der Vorschau steht ein Preis. – Ein Preis zeigt, dass es etwas zu kaufen gibt.
+  - ✗ Der Titel enthält dein Suchwort. – Das tun auch Seiten, die nichts verkaufen.
+  - ✗ Die Adresse endet auf „.example“. – Alle Adressen hier sind erfunden. Sie sagen nichts über den Zweck.
+- Lösung: Über dem Titel steht „Anzeige“.; In der Vorschau steht ein Preis.
+- Erklärung: Achte auf das Wort „Anzeige“ und auf Preise.
+- Link: [../?via=tutor#anzeige-zeichen](../?via=tutor#anzeige-zeichen)
