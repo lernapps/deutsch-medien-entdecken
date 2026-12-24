@@ -104,12 +104,12 @@ blocks:
           - text: Igel Tier Natur
             correct: false
             info: Diese Wörter sagen nichts über den Winter. Die Suche bleibt weit.
-          - text: Igel Winterschlaf Nest
+          - text: Igel Winterschlaf Quartier
             correct: true
             info: Die Wörter nennen genau, was du wissen willst.
-          - text: Igel Winter Geschenk
+          - text: Igel Winter Futter
             correct: false
-            info: Mit „Geschenk“ findest du eher Dinge zum Kaufen.
+            info: Mit „Futter“ findest du, was Igel fressen, nicht wo sie den Winter verbringen.
         explanation: Füge das Wort hinzu, das zu deiner Frage gehört.
       - type: multiple-choice
         id: anzeige-zeichen
@@ -124,7 +124,7 @@ blocks:
           - text: Der Titel enthält dein Suchwort.
             correct: false
             info: Das tun auch Seiten, die nichts verkaufen.
-          - text: Die Adresse endet auf „.example“.
+          - text: Die Seite zeigt viele Bilder.
             correct: false
-            info: Alle Adressen hier sind erfunden. Sie sagen nichts über den Zweck.
+            info: Bilder haben auch Seiten, die nichts verkaufen.
         explanation: Achte auf das Wort „Anzeige“ und auf Preise.

@@ -54,7 +54,7 @@ Impressum (Glossar), Fachbezug. Keine echten Seiten, Marken, Personen; Adressen 
 ## Exercise patterns
 
 - Quellen-Check: aktive Fragen je Seite wachsen (`aktiv`, `bisKapitel`), dazu `urteil` und `modus: vergleichen`.
-- Suchsimulation: Suchwörter stehen in der Frage; Füllwörter und zu weite Wörter sind die Fehler.
+- Suchsimulation: Die Fehler sind Füllwörter und zu weite, zu enge oder nebensächliche Wörter.
 - Fragen der Runtime: je Seite mindestens zwei, gleich viele Optionen, plausible Ablenker aus demselben Thema. Die
   Runtime mischt die Optionen.
 - Rückmeldungen nennen die Lösung nicht. Bei mehreren richtigen Fächern nennt die Erklärung beide mit Grund.
@@ -69,8 +69,6 @@ Impressum (Glossar), Fachbezug. Keine echten Seiten, Marken, Personen; Adressen 
 Eigene Zeichnungen (SVG) oder Komponenten; Alt-Text und Bildunterschrift; nichts Fremdes.
 
 ## Sources
-
-Ungeprüft an einer Textquelle: Begriffe Panel, Blocktext, Lautmalerei; die Tierangaben in Beispielen sind allgemein gehalten.
 
 Karte lernapps.net (Kartenseiten der Bausteine).
 
@@ -97,6 +95,8 @@ Comic-Begriffe:
   https://www.bildung-lsa.de/files/ac0727cb50fddde6a8f0bf3a800c3dd7/Merkmale_Comicstrip.pdf
 - Comicstrip und Graphic Novel: https://www.duden.de/rechtschreibung/Comicstrip und
   https://www.duden.de/rechtschreibung/Graphic_Novel
+- „Gedankenblase“ heißt in den Quellen „Denkblase“; die App nennt beide. Nachtgeräusche (Grillen, Eule) sind
+  Allgemeinwissen.
 - „Comicheft“ ist Alltagssprache (Comic als Heft), ohne Fachquelle.
 
 Impressum: § 5 DDG (IHK-Merkblätter). Übrige Sachsätze sind allgemein bekannt oder erfunden (Musterstadt).

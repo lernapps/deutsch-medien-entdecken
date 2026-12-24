@@ -4,7 +4,7 @@ description: "Was zwischen zwei Panels passiert, denkst du selbst dazu. Ordne Pa
 competencies: [comic-und-graphic-novel]
 scope: |
   Die Seite zeigt, dass ein Comic nur einzelne Augenblicke zeigt: Was dazwischen passiert, ergänzt man beim Lesen.
-  Die Reihenfolge der Panels trägt die Handlung. Eine Graphic Novel ist eine längere, meist abgeschlossene Geschichte
+  Die Reihenfolge der Panels trägt die Handlung. Eine Graphic Novel ist ein Comic als Buch mit einer abgeschlossenen, oft vielschichtigen Geschichte
   in Comicform.
 blocks:
   - type: section
@@ -34,15 +34,15 @@ blocks:
           Ein Comic zeigt nur einzelne Augenblicke. Das Dazwischen denkst du dazu. Darum ist die **Reihenfolge**
           wichtig: Vertauschst du zwei Panels, erzählt die Seite etwas anderes.
       - type: text
-        text: Ein **Comicstreifen** ist eine kurze Reihe von wenigen Panels. Ein **Comicheft** ist ein Comic als dünnes Heft.
+        text: Ein **Comicstreifen** (Comicstrip) ist eine kurze Reihe von wenigen Panels. Ein **Comicheft** ist ein Comic als dünnes Heft.
       - type: definition
         term: Graphic Novel
-        explanation: Eine längere, meist abgeschlossene Geschichte in Comicform, oft als Buch.
+        explanation: Ein Comic als Buch, der eine abgeschlossene, vielschichtige Geschichte erzählt.
       - type: note
         title: Typischer Fehler
         blocks:
           - type: text
-            text: „Graphic Novel heißt Comic für Erwachsene.“ Es geht vor allem um Länge und eine abgeschlossene Geschichte.
+            text: „Graphic Novel heißt Comic für Erwachsene.“ Es geht um Buchform und eine abgeschlossene, vielschichtige Geschichte.
   - type: section
     id: pruefen
     title: Fülle und ordne
@@ -84,22 +84,22 @@ blocks:
     blocks:
       - type: single-choice
         id: welches-ist-gn
-        text: "Ein dickes Comicbuch für Kinder erzählt eine einzige Geschichte von Anfang bis Ende. Ist das eine Graphic Novel?"
+        text: "Ein dickes Comicbuch für Kinder erzählt von einem Umzug, von Heimweh und neuen Freunden. Am Ende ist die Geschichte zu Ende. Ist das eine Graphic Novel?"
         options:
           - text: Nein, denn Graphic Novels sind nur für Erwachsene.
             correct: false
-            info: Es kommt auf Länge und abgeschlossene Geschichte an, nicht auf das Alter.
-          - text: Ja, denn die Geschichte ist lang und abgeschlossen.
+            info: Es kommt auf Buchform und Geschichte an, nicht auf das Alter.
+          - text: Ja, denn es ist ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte.
             correct: true
             info: Das passt zur Beschreibung einer Graphic Novel.
           - text: Nein, denn Graphic Novels haben keine Sprechblasen.
             correct: false
             info: "Auch Graphic Novels arbeiten mit Sprechblasen."
-        explanation: Lange, abgeschlossene Geschichten in Comicform nennt man oft Graphic Novel.
+        explanation: Comics als Buch mit abgeschlossener, vielschichtiger Geschichte nennt man Graphic Novel.
       - type: matching
         id: formen
         text: Was ist was?
-        explanation: Länge und Abschluss der Geschichte machen den Unterschied.
+        explanation: Form und Umfang der Geschichte unterscheiden die drei.
         pairs:
           - { left: "Drei Panels nebeneinander mit einem Witz", right: Comicstreifen }
           - { left: "Dünnes Heft, Fortsetzung folgt im nächsten", right: Comicheft }

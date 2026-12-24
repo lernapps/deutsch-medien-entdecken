@@ -74,7 +74,7 @@ blocks:
     blocks:
       - type: true-false
         id: ohne-datum
-        text: Eine Seite über Kaninchengewichte hat kein Datum. Sie passt trotzdem, wenn die Zahlen glaubwürdig klingen.
+        text: Eine Seite über das schwerste Kaninchen hat kein Datum. Sie passt trotzdem, wenn die Zahlen glaubwürdig klingen.
         answer: false
         explanation: Gewichtsrekorde ändern sich. Ohne Datum weißt du nicht, ob die Zahl noch gilt, auch wenn sie glaubwürdig klingt.
       - type: multiple-choice

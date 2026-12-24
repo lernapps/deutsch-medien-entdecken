@@ -46,12 +46,12 @@
 - { id: datum.neu.2, text: "letzten Monat" }
 - { id: datum.alt.1, text: "vor 9 Jahren" }
 - { id: datum.alt.2, text: "vor 4 Jahren" }
-- { id: vage.1, text: "Das weiß man aus Studien." }
-- { id: vage.2, text: "Viele Experten sind sich einig." }
+- { id: vage.1, text: "Das hört man oft." }
+- { id: vage.2, text: "Das sagen viele." }
 # Rückmeldungen: nennen, was nicht passt und wo man nachschaut, nie die Lösung.
 - {
     id: r.wer.fach,
-    text: "Wer? Du sagst: Name mit Fachbezug. Schau bei „{sAutor}“ nach, bei einer Internetseite auch im Impressum: Steht dort ein Name? Und was arbeitet die Person – hat das mit der Frage zu tun?",
+    text: "Wer? Du sagst: Name mit Fachbezug. Schau bei „{sAutor}“ nach: Steht dort ein Name? Und was arbeitet die Person – hat das mit der Frage zu tun?",
   }
 - {
     id: r.wer.ohne,
@@ -123,7 +123,7 @@
   }
 - {
     id: r.vergleich.mehr,
-    text: "Vergleich die Quellen Frage für Frage: Wer schreibt, wann, wozu, mit welchen Belegen?",
+    text: "Vergleich die Quellen Frage für Frage. Besonders schwer wiegt es, wenn Belege fehlen und dazu niemand bekannt ist oder die Seite verkauft.",
   }
 - { id: r.unbeantwortet, text: "Beantworte jede Frage, zeig die Stelle und urteile." }
 - { id: r.unbeantwortetOhne, text: "Beantworte jede Frage und zeig die Stelle." }

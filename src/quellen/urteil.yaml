@@ -107,10 +107,10 @@ blocks:
                 answer:
                   {
                     wer: { wert: fach, stelle: autor },
-                    wann: { wert: kein, stelle: datum },
-                    wozu: { wert: informieren, stelle: text },
-                    belege: { wert: genannt, stelle: beleg },
-                    urteil: vorsicht,
+                    wann: { wert: passt, stelle: datum },
+                    wozu: { wert: verkaufen, stelle: rand },
+                    belege: { wert: vage, stelle: beleg },
+                    urteil: nicht,
                   },
               }
           rejected:
@@ -119,10 +119,10 @@ blocks:
                 answer:
                   {
                     wer: { wert: fach, stelle: autor },
-                    wann: { wert: kein, stelle: datum },
-                    wozu: { wert: unterhalten, stelle: text },
-                    belege: { wert: genannt, stelle: beleg },
-                    urteil: vorsicht,
+                    wann: { wert: passt, stelle: datum },
+                    wozu: { wert: informieren, stelle: rand },
+                    belege: { wert: vage, stelle: beleg },
+                    urteil: nicht,
                   },
               }
   - type: section

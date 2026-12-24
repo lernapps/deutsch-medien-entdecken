@@ -52,11 +52,11 @@
         register: ["Elefant 8", "Koala 42", "Tiger 24"],
       }
 - id: elefant
-  frage: Auf welche Weise bekommt ein Elefant Wasser ins Maul?
+  frage: Wie bekommt ein Elefant Wasser ins Maul?
   woerter: [Elefant, Rüssel, trinken]
   zuWeit: Tiere
   zuEng: Babyelefant
-  fuellwoerter: [Weise]
+  fuellwoerter: [Wie]
   nebenbei: Stoßzähne
   treffer:
     passt:
@@ -158,7 +158,7 @@
   frage: Wie viel bringt ein Riesenkaninchen auf die Waage?
   woerter: [Riesenkaninchen, Gewicht, Kilogramm]
   zuWeit: Haustiere
-  zuEng: Zwergkaninchen
+  zuEng: Geburtsgewicht
   fuellwoerter: [Wie]
   nebenbei: Stall
   treffer:
@@ -172,7 +172,7 @@
       {
         titel: "Was darf ein Kaninchen fressen?",
         adresse: tierpark-musterstadt.example/futter,
-        vorschau: "Heu, Kräuter und frisches Gemüse.",
+        vorschau: "Tipps zum richtigen Futter.",
       }
     anzeige:
       {

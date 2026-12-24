@@ -34,7 +34,7 @@ export interface Props {
   auswahl?: string | undefined;
   /** Das Urteil ist verlangt. */
   urteil?: boolean | undefined;
-  /** Höchstens eine Frage fällt schlecht aus: An einem Merkmal hängt das Urteil. */
+  /** An einem Merkmal hängt das Urteil: Ändert man es, ändert sich das Urteil. */
   knapp?: boolean | undefined;
   /** @verbatim */
   modus?: "pruefen" | "vergleichen" | undefined;
@@ -94,6 +94,9 @@ function themenUndTypen(props: Props): { themen: Thema[]; typen: Quellentyp[] } 
 
 const aktiveFragen = (props: Props) => FRAGEN.filter((f) => liste(props.aktiv).includes(f));
 
+const maengelZahl = (w: Record<FrageId, string>): number =>
+  [w.wer !== "fach", w.wann !== "passt", w.wozu !== "informieren", w.belege !== "genannt"].filter(Boolean).length;
+
 /** Kombinationen, die sich von `k` in genau einer Frage unterscheiden und ein anderes Urteil ergeben. */
 function nachbarn(k: Kombi, zeit: boolean): Kombi[] {
   return KOMBIS.filter((n) => {
@@ -134,6 +137,8 @@ export function generate(seed: number, props: Props): Task {
             const b = werteVon({ ...n, typ: "", thema: "" }, thema.zeitkritisch);
             return (
               FRAGEN.filter((f) => a[f] !== b[f]).length >= 2 &&
+              // Die schlechtere Quelle hat auch mehr Mängel: kein Gleichstand, den nur die Sonderregel auflöst.
+              maengelZahl(b) > maengelZahl(a) &&
               RANG[urteilKombi(n, thema.zeitkritisch)] < RANG[urteilKombi(gut, thema.zeitkritisch)]
             );
           });
@@ -153,9 +158,12 @@ export function generate(seed: number, props: Props): Task {
       const w = werteVon({ ...k, typ: "", thema: "" }, thema.zeitkritisch);
       return FRAGEN.filter((f) => w[f] !== gute[f]);
     };
-    const moeglich = KOMBIS.filter((k) => maengel(k).length <= 1);
-    // „Datum alt“ ist nur bei zeitkritischen Themen ein Mangel; erst die Frage ziehen, dann die Quelle.
-    const frage = next() < 0.4 ? undefined : einer(FRAGEN, next);
+    const ziel = einer(URTEILE, next);
+    const passend = KOMBIS.filter((k) => urteilKombi(k, thema.zeitkritisch) === ziel);
+    // „nicht verlässlich“ knapp: zwei Mängel, und wird einer behoben, heißt es „mit Vorsicht“.
+    const moeglich = passend.filter((k) => maengel(k).length === { verlaesslich: 0, vorsicht: 1, nicht: 2 }[ziel]);
+    // Erst die Frage ziehen, damit jede gleich oft entscheidet („Datum alt“ zählt nur bei zeitkritischen Themen).
+    const frage = einer([...new Set(moeglich.map((k) => maengel(k)[0]))], next);
     kombi = einer(
       moeglich.filter((k) => maengel(k)[0] === frage),
       next,

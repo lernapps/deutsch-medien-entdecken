@@ -12,8 +12,4 @@
   }
 - { id: block, name: Blocktext, falsch: "Der Blocktext steht in einem Kasten und erzählt, zum Beispiel wann oder wo." }
 - { id: laut, name: Lautmalerei, falsch: "Lautmalerei sind Wörter, die wie ein Geräusch klingen." }
-- {
-    id: linien,
-    name: Bewegungslinien,
-    falsch: "Bewegungslinien sind Striche, die zeigen, dass sich etwas schnell bewegt.",
-  }
+- { id: linien, name: Bewegungslinien, falsch: "Bewegungslinien sind Striche, die zeigen, dass sich etwas bewegt." }

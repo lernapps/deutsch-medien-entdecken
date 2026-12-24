@@ -101,13 +101,13 @@ blocks:
         id: grenzfall
         text: "Eine Zoo-Seite erklärt, wie Elefanten trinken. Am Rand steht eine Anzeige: „Zoo-Karte mit Rabatt – jetzt kaufen!“ Der Text selbst ist sachlich. Was stimmt?"
         options:
-          - text: Die Anzeige zeigt, dass die Seite auch etwas verkaufen will. Du prüfst den Inhalt besonders genau.
+          - text: Jemand will auch Geld verdienen. Du prüfst genau.
             correct: true
             info: Anzeigen sind kein Beweis für Fehler, aber ein Grund, genauer hinzusehen.
           - text: Wegen der Anzeige ist jeder Satz auf der Seite falsch.
             correct: false
             info: Werbung macht Sätze nicht falsch.
-          - text: Anzeigen haben nichts mit dem Zweck zu tun.
+          - text: Die Anzeige hat mit dem Zweck nichts zu tun.
             correct: false
             info: Sie zeigen, dass jemand mit der Seite Geld verdienen will.
         explanation: Anzeigen verraten einen zweiten Zweck. Du liest dann genauer.
