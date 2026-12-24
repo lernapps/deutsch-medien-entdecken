@@ -55,7 +55,7 @@ blocks:
           anzahl: 5
           texte:
             karte: Wähle zu jeder Beschreibung eine Stimmung.
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
             unbeantwortet: Wähle zu jeder Karte eine Stimmung. Dann kannst du prüfen.
             grenzfall: Knifflig war
         examples:
@@ -67,15 +67,20 @@ blocks:
     id: uebung
     title: Jetzt du
     blocks:
-      - type: matching
+      - type: single-choice
         id: mittel-arten
-        text: Welches Mittel ist das?
-        explanation: Stimme, Geräusch, Musik und Stille arbeiten zusammen.
-        pairs:
-          - { left: "Jemand flüstert zitternd.", right: Stimme }
-          - { left: "Eine Scheibe klirrt.", right: Geräusch }
-          - { left: "Eine Trommel wird immer schneller.", right: Musik }
-          - { left: "Drei Sekunden hört man nichts.", right: Stille }
+        text: "In einer Szene ist plötzlich alles still, nur eine Uhr tickt. Statt der Stille spielt jetzt laute, fröhliche Musik. Was passiert mit der Spannung?"
+        options:
+          - text: Sie sinkt, weil die Musik Entwarnung klingen lässt.
+            correct: true
+            info: Fröhliche Musik passt nicht zu Gefahr. Das Warten ist vorbei.
+          - text: Sie steigt, weil mehr zu hören ist.
+            correct: false
+            info: Mehr Klang ist nicht mehr Spannung. Es kommt auf die Stimmung an.
+          - text: Sie bleibt gleich, weil die Wörter dieselben sind.
+            correct: false
+            info: Musik und Stille wirken auch ohne neue Wörter.
+        explanation: Stille und Musik ändern die Stimmung, ohne dass ein Wort fällt.
       - type: single-choice
         id: gleicher-satz
         text: "Der Satz „Du bist wieder da!“ soll erschrocken klingen. Wie spricht man ihn am besten?"

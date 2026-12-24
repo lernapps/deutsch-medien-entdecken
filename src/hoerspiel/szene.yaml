@@ -67,18 +67,18 @@ blocks:
         explanation: Stille schafft Erwartung.
       - type: single-choice
         id: aufloesung
-        text: Welche Änderung macht die Auflösung am Ende hörbar?
+        text: "Stell dir vor, am Ende wird die fröhliche Flöte gestrichen. Nur der Schalter klickt, die tiefe Musik spielt weiter. Wie wirkt der Schluss?"
         options:
-          - text: Die tiefe Musik wird noch lauter
-            correct: false
-            info: Dann klänge es noch bedrohlicher.
-          - text: Nach dem Klick spielt eine fröhliche Flöte und Ben lacht
+          - text: Noch immer unheimlich, obwohl Ben lacht.
             correct: true
-            info: Die Stimmung wechselt von unheimlich zu fröhlich.
-          - text: Mia flüstert weiter wie vorher
+            info: Die tiefe Musik hält die Stimmung fest und widerspricht dem Lachen.
+          - text: Genauso fröhlich wie vorher.
             correct: false
-            info: Dann bleibt die Stimmung wie sie war.
-        explanation: Wechselt die Stimmung, wechseln die Mittel.
+            info: Ohne den Wechsel der Musik fehlt die Entwarnung im Ohr.
+          - text: Ganz ohne Stimmung, weil es um ein Licht geht.
+            correct: false
+            info: Musik erzeugt immer eine Stimmung, auch beim Lichtschalten.
+        explanation: Wechselt die Musik nicht, wechselt auch die Stimmung kaum.
       - type: multiple-choice
         id: welche-regie
         text: "Die Szene soll spannend werden: Ein Kind hört etwas hinter der Tür. Welche Anweisungen passen?"
@@ -110,7 +110,7 @@ blocks:
             frage: Bring die Zeilen mit den Pfeilen in die richtige Reihenfolge.
             hoch: Nach oben
             runter: Nach unten
-            falsch: "„{karte}“ steht zu früh. {hinweis}"
+            falsch: "Zu früh steht: {karte}. {hinweis}"
             unbeantwortet: Verschieb die Zeilen, bis die Reihenfolge stimmt. Dann kannst du prüfen.
         examples:
           accepted:

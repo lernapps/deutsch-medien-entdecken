@@ -58,7 +58,7 @@ blocks:
           accepted:
             - { seed: 1, answer: { wahl: Der Ball hat die Scheibe getroffen. } }
           rejected:
-            - { seed: 1, answer: { wahl: Der Ball ist in der Luft stehen geblieben. } }
+            - { seed: 1, answer: { wahl: Das Kind hat vorher das Fenster geöffnet. } }
       - type: vue-component
         id: panels-ordnen
         component: Ordnen
@@ -69,7 +69,7 @@ blocks:
             frage: Bring die Panels mit den Pfeilen in die richtige Reihenfolge.
             hoch: Nach oben
             runter: Nach unten
-            falsch: "„{karte}“ steht zu früh. {hinweis}"
+            falsch: "Zu früh steht: {karte}. {hinweis}"
             unbeantwortet: Verschieb die Panels, bis die Reihenfolge stimmt. Dann kannst du prüfen.
         examples:
           accepted:
@@ -82,18 +82,18 @@ blocks:
     blocks:
       - type: single-choice
         id: welches-ist-gn
-        text: Welches Buch ist eher eine Graphic Novel?
+        text: "Ein dickes Comicbuch für Kinder erzählt eine einzige Geschichte von Anfang bis Ende. Ist das eine Graphic Novel?"
         options:
-          - text: "Ein Heft mit zehn kurzen Witz-Streifen, jeder für sich"
+          - text: Nein, denn Graphic Novels sind nur für Erwachsene.
             correct: false
-            info: Das sind viele kleine Comics, keine lange Geschichte.
-          - text: "Ein dickes Buch, das eine Geschichte von Anfang bis Ende in Bildern erzählt"
+            info: Es kommt auf Länge und abgeschlossene Geschichte an, nicht auf das Alter.
+          - text: Ja, denn die Geschichte ist lang und abgeschlossen.
             correct: true
-            info: Lang und abgeschlossen, in Comicform.
-          - text: "Ein Roman mit drei Zeichnungen"
+            info: Das passt zur Beschreibung einer Graphic Novel.
+          - text: Nein, denn Bücher mit Bildern sind immer Bilderbücher.
             correct: false
-            info: Dort erzählt der Text, nicht die Bildfolge.
-        explanation: Lange, abgeschlossene Bildgeschichten nennt man oft Graphic Novel.
+            info: Eine Bildfolge mit Panels ist ein Comic, auch als Buch.
+        explanation: Lange, abgeschlossene Geschichten in Comicform nennt man oft Graphic Novel.
       - type: open-task
         id: eigener-streifen
         task: "Plane einen eigenen Streifen mit drei Panels zum Thema „Ein Tier in unserer Ausstellung tut etwas Unerwartetes“. Schreibe für jedes Panel, was man sieht, und den Text in Blase oder Kasten."

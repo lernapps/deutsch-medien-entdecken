@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: single-choice
         id: welche-zuerst
-        text: "Zwei Seiten beantworten deine Frage. Seite 1 nennt eine Tierpflegerin, aber kein Datum. Seite 2 ist neu, nennt aber niemanden und keinen Beleg. Welche ist verlässlicher?"
+        text: "Wie trinkt ein Elefant? Seite 1: eine Pflegerin der Elefanten, sachlich, mit Quelle, ohne Datum. Seite 2: neu, sachlich, ohne Namen und ohne Quelle. Welche ist verlässlicher?"
         options:
           - text: Seite 2, weil sie neu ist
             correct: false

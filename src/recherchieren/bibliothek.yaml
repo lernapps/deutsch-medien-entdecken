@@ -4,7 +4,7 @@ description: "Mit dem richtigen Buch, dem Inhaltsverzeichnis und dem Register fi
 competencies: [recherchieren]
 scope: |
   Die Seite zeigt, wie man in der Bibliothek sucht: ein Sachbuch zum Thema wählen (keine Geschichte), im
-  Inhaltsverzeichnis die Kapitel ansehen und im Register nach dem Stichwort schlagen, um die Seite zu finden.
+  Inhaltsverzeichnis die Kapitel ansehen und im Register nach dem Stichwort nachschlagen, um die Seite zu finden.
 blocks:
   - type: section
     id: einstieg
@@ -12,18 +12,18 @@ blocks:
     blocks:
       - type: single-choice
         id: welches-buch
-        text: "Du willst wissen, wie ein Elefant trinkt. Drei Bücher stehen im Regal. Welches nimmst du zuerst?"
+        text: "Du willst wissen, wie ein Elefant trinkt. Zwei Sachbücher: In „Tiere Afrikas“ steht im Register nur „Elefant 12“. In „Elefanten verstehen“ steht im Inhalt das Kapitel „Der Rüssel“. Welches nimmst du zuerst?"
         options:
-          - text: "„Ella, die freche Elefantin“ (Geschichte)"
+          - text: "„Tiere Afrikas“, weil es mehr Tiere enthält"
             correct: false
-            info: Geschichten erzählen Erfundenes. Sie sind nicht dafür gemacht, dir Tatsachen zu erklären.
-          - text: "„Elefanten verstehen“ (Sachbuch)"
+            info: Mehr Tiere heißt oft weniger über jedes einzelne.
+          - text: "„Elefanten verstehen“, weil ein Kapitel zu deiner Frage passt"
             correct: true
-            info: Ein Sachbuch zum Thema erklärt Tatsachen.
-          - text: "„Reisen mit dem Zug“ (Sachbuch)"
+            info: Das Inhaltsverzeichnis zeigt, dass dort über den Rüssel geschrieben wird.
+          - text: Egal, denn beide sind Sachbücher
             correct: false
-            info: Ein Sachbuch, aber zu einem anderen Thema.
-        explanation: Nimm ein Sachbuch zu deinem Thema.
+            info: Schau ins Inhaltsverzeichnis und ins Register, ehe du wählst.
+        explanation: Inhaltsverzeichnis und Register zeigen, welches Buch deine Frage beantwortet.
   - type: section
     id: regel
     title: Inhalt und Register

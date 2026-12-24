@@ -107,7 +107,8 @@ export function wannWert(datum: Datum, zeitkritisch: boolean): "passt" | "alt" |
 export function urteilAus(w: Record<FrageId, string>): Urteil {
   if (w.wer === "fach" && w.belege === "genannt" && w.wozu === "informieren" && w.wann === "passt")
     return "verlaesslich";
-  if (w.belege === "keine" && (w.wer === "unbekannt" || w.wozu === "verkaufen")) return "nicht";
+  // „Fachleute sagen“ (vage) ist kein Beleg.
+  if (w.belege !== "genannt" && (w.wer === "unbekannt" || w.wozu === "verkaufen")) return "nicht";
   return "vorsicht";
 }
 

@@ -39,7 +39,7 @@ blocks:
       - type: text
         text: |
           Wer hinter einer Seite steckt, steht meist an zwei Stellen. Die **Autorzeile** nennt, wer den Text
-          geschrieben hat, und oft auch den Beruf. Sie steht oft über dem Text. Das **Impressum** steht oft ganz unten.
+          geschrieben hat, und oft auch den Beruf. Sie steht oft über dem Text. Das **Impressum** steht oft ganz unten, oder unten führt ein Link dorthin.
       - type: definition
         term: Impressum
         explanation: Die Angaben dazu, wer für eine Seite verantwortlich ist, mit Name und Anschrift.

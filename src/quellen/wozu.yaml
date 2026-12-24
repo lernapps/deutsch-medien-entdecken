@@ -90,13 +90,13 @@ blocks:
     blocks:
       - type: matching
         id: zweck-saetze
-        text: Welcher Satz verrät welchen Zweck?
-        explanation: Meinung und Befehl überzeugen, Preis und Aufforderung verkaufen.
+        text: Welcher Satz verrät welchen Zweck? Achte darauf, was der Satz von dir will.
+        explanation: Auch ein Satz, der nach Wissen klingt, kann verkaufen.
         pairs:
-          - { left: "„Ein Elefant saugt Wasser in den Rüssel.“", right: informieren }
-          - { left: "„Strohhalm vergessen? Der Elefant hat ihn angewachsen.“", right: unterhalten }
-          - { left: "„Jetzt nur 4,50 € – bestell deinen Riesentrinkhalm!“", right: verkaufen }
-          - { left: "„Alle müssen Elefanten schützen, das ist doch klar!“", right: überzeugen }
+          - { left: "„Forscher staunen: Mit unserem Halm trinkst du wie ein Elefant, nur 4,50 €.“", right: verkaufen }
+          - { left: "„Ein Elefant beim Friseur: Rüssel schneiden oder nur föhnen?“", right: unterhalten }
+          - { left: "„Der Elefant saugt Wasser in den Rüssel und spritzt es dann ins Maul.“", right: informieren }
+          - { left: "„Wer Tiere mag, kann gar nicht anders, als Elefanten zu schützen.“", right: überzeugen }
       - type: single-choice
         id: grenzfall
         text: "Eine Zoo-Seite erklärt, wie Elefanten trinken. Am Rand steht eine Anzeige: „Zoo-Karte mit Rabatt – jetzt kaufen!“ Der Text selbst ist sachlich. Was stimmt?"

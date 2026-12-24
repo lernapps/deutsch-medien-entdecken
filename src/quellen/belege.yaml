@@ -21,7 +21,7 @@ blocks:
           - text: "„Das steht überall im Internet.“"
             correct: false
             info: Vieles steht oft im Netz und ist trotzdem falsch. Du hast keine Stelle.
-          - text: "„Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34“"
+          - text: "„Quelle: Buch ‚Beuteltiere‘, Wolkenverlag, Seite 34“"
             correct: true
             info: Du kannst das Buch holen und Seite 34 lesen.
           - text: "„Alle wissen das.“"
@@ -90,21 +90,21 @@ blocks:
     blocks:
       - type: multiple-choice
         id: welche-belege
-        text: Welche Angaben sind Belege?
+        text: Welche Angaben kannst du nachprüfen?
         options:
-          - text: "„Wiegeliste des Tierparks Musterstadt“"
+          - text: "„Wiegeliste des Tierparks Musterstadt, März“"
             correct: true
-            info: Man kann im Tierpark nach der Liste fragen.
-          - text: "„Experten zufolge“"
+            info: Man kann im Tierpark nach dieser Liste fragen.
+          - text: "„Laut einem Buch“"
             correct: false
-            info: Keine Person und keine Stelle zum Nachsehen.
+            info: Welches Buch, welche Seite? So kannst du nicht nachsehen.
           - text: "„Infotafel am Elefantengehege, Zoo Musterstadt“"
             correct: true
             info: Die Tafel kann man selbst ansehen.
-          - text: "„Ich bin mir ganz sicher.“"
+          - text: "„Quelle: Internet“"
             correct: false
-            info: Sicherheit ist kein Beleg.
-        explanation: Belege nennen eine prüfbare Stelle.
+            info: Das Internet ist keine Stelle. Welche Seite ist gemeint?
+        explanation: Ein Beleg nennt eine Stelle, die man finden kann.
       - type: single-choice
         id: zwei-fachleute
         text: "Eine Tierärztin schreibt auf ihrer Seite über Koalas, nennt aber keine Quelle. Wie ist das bei „Belege?“"

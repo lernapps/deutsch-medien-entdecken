@@ -74,11 +74,20 @@ blocks:
           - { left: "Ben ruft: „Komm her!“", right: Sprechblase }
           - { left: "Ben überlegt: Ob sie noch wartet?", right: Gedankenblase }
           - { left: "Eine Tür fällt zu: RUMMS!", right: Lautmalerei }
-      - type: true-false
+      - type: single-choice
         id: nur-laut
-        text: Alles, was in einer Gedankenblase steht, hören auch die anderen Figuren.
-        answer: false
-        explanation: Gedanken hört niemand außer der Leserin oder dem Leser.
+        text: "In einem Panel steht über Ben eine Gedankenblase: „Ich mag dich.“ Lea antwortet darauf: „Ich dich auch!“ Was stimmt daran nicht?"
+        options:
+          - text: Lea kann Bens Gedanken gar nicht hören.
+            correct: true
+            info: Gedanken hört nur, wer liest. Dafür müsste Ben es aussprechen.
+          - text: Lea müsste auch in einer Gedankenblase antworten.
+            correct: false
+            info: Sie darf sprechen. Das Problem ist, dass sie Bens Gedanken nicht kennen kann.
+          - text: Eine Gedankenblase darf keinen Satz enthalten.
+            correct: false
+            info: In Gedankenblasen stehen oft ganze Sätze.
+        explanation: Die anderen Figuren hören nur, was in Sprechblasen steht.
       - type: single-choice
         id: fallen
         text: "Du willst zeigen, dass ein Glas vom Tisch kippt. Womit machst du die Bewegung sichtbar?"

@@ -12,18 +12,18 @@ blocks:
     blocks:
       - type: single-choice
         id: tablet
-        text: Mia hat heute drei Dinge am Tablet gemacht. Was stimmt?
+        text: "Mia und Ole schauen dasselbe Video über Biber. Mia braucht es für ein Referat, Ole findet Biber einfach lustig. Was stimmt?"
         options:
-          - text: Alles am Tablet ist Spielen.
+          - text: Ein Video hat für alle denselben Zweck.
             correct: false
-            info: Am Tablet kann man auch nachschlagen, lernen oder mit der Oma sprechen.
-          - text: Ein Gerät kann viele verschiedene Zwecke haben.
+            info: Mia und Ole wollen verschiedene Dinge von demselben Video.
+          - text: Der Zweck hängt davon ab, wozu jemand es nutzt.
             correct: true
-            info: Entscheidend ist, wozu du es gerade nutzt.
-          - text: Ein Gerät hat immer genau einen Zweck.
+            info: Mia informiert sich, Ole unterhält sich.
+          - text: Ein Tablet oder Video dient immer zum Spielen.
             correct: false
-            info: Dasselbe Tablet dient für Wetter, Vokabeln und Spiele.
-        explanation: Frag immer nach dem Zweck, nicht nach dem Gerät.
+            info: Mit beidem kann man auch nachschlagen oder lernen.
+        explanation: Frag immer, wozu du etwas nutzt, nicht nur, was du nutzt.
   - type: section
     id: regel
     title: Fünf Zwecke
@@ -57,7 +57,7 @@ blocks:
           anzahl: 7
           texte:
             karte: Wähle zu jeder Karte den Zweck.
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
             unbeantwortet: Wähle zu jeder Karte einen Zweck. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Karten
         examples:

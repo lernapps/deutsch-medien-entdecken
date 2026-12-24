@@ -1,13 +1,13 @@
 # Zwei Panels und was dazwischen passiert sein muss. Die erste Antwort ist richtig, die Komponente mischt.
 - id: glas
-  vorher: "Panel 1: Ein volles Glas steht am Rand des Tisches."
-  nachher: "Panel 2: Auf dem Boden liegen Scherben in einer Pfütze."
+  vorher: "Panel 1: Ein volles Glas steht am Rand des Tisches, eine Katze sitzt daneben."
+  nachher: "Panel 2: Auf dem Boden liegen Scherben in einer Pfütze, die Katze schaut hinunter."
   antworten:
     [
-      "Das Glas ist vom Tisch gefallen.",
-      "Jemand hat das Glas ausgetrunken und in den Schrank gestellt.",
-      "Das Glas wurde größer.",
-      "Es hat geschneit.",
+      "Die Katze hat das Glas angestoßen, und es ist gefallen.",
+      "Jemand hat das Glas ausgetrunken und weggestellt.",
+      "Die Katze hat das Glas nur angeschaut und ist gegangen.",
+      "Jemand hat neues Wasser ins Glas gefüllt.",
     ]
 - id: ball
   vorher: "Panel 1: Ein Kind schießt einen Ball in Richtung eines Fensters."
@@ -15,27 +15,27 @@
   antworten:
     [
       "Der Ball hat die Scheibe getroffen.",
-      "Das Kind hat das Fenster geputzt.",
-      "Der Ball ist in der Luft stehen geblieben.",
-      "Jemand hat den Ball gekauft.",
+      "Der Ball ist knapp am Fenster vorbeigeflogen.",
+      "Das Kind hat vorher das Fenster geöffnet.",
+      "Der Wind hat das Fenster zugeschlagen, der Ball lag still.",
     ]
 - id: kuchen
   vorher: "Panel 1: Ein ganzer Kuchen steht auf dem Tisch, darunter sitzt ein Hund."
   nachher: "Panel 2: Der Teller ist leer, der Hund hat Sahne an der Nase."
   antworten:
     [
-      "Der Hund hat den Kuchen gefressen.",
-      "Der Hund hat den Kuchen gebacken.",
-      "Der Kuchen wurde in den Ofen gestellt.",
-      "Der Hund ist eingeschlafen.",
+      "Der Hund ist hochgesprungen und hat den Kuchen gefressen.",
+      "Jemand hat den Kuchen in den Kühlschrank gestellt.",
+      "Die Familie hat alles aufgegessen, der Hund bekam nichts.",
+      "Der Hund hat nur kurz am Teller geschnuppert.",
     ]
 - id: pflanze
-  vorher: "Panel 1: Ein Kind sät einen Kern in einen Topf."
-  nachher: "Panel 2: Aus dem Topf wächst eine hohe Sonnenblume."
+  vorher: "Panel 1: Ein Kind steckt einen Kern in einen Topf mit Erde."
+  nachher: "Panel 2: Aus dem Topf wächst eine hohe Sonnenblume, das Kind hält eine Gießkanne."
   antworten:
     [
-      "Viel Zeit ist vergangen, und die Pflanze ist gewachsen.",
-      "Das Kind hat die Blume gemalt.",
-      "Der Kern ist verschwunden, weil ihn ein Vogel holte.",
-      "Der Topf wurde kleiner.",
+      "Wochen sind vergangen, das Kind hat gegossen.",
+      "Das Kind hat die Blume gerade eben eingepflanzt.",
+      "Ein Vogel hat den Kern aus dem Topf geholt.",
+      "Die Blume ist in wenigen Minuten gewachsen.",
     ]

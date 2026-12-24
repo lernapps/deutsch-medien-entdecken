@@ -69,10 +69,10 @@ const frage = computed(() =>
 const ORT: Record<string, [number, number]> = {
   panel: [14, 14],
   block: [144, 48],
-  gedanke: [306, 18],
+  gedanke: [272, 80],
   laut: [18, 204],
   linien: [132, 244],
-  sprech: [304, 176],
+  sprech: [288, 218],
 };
 const alt = computed(
   () => `Comic-Seite mit vier Bildern. ${task.value.stellen.map((s, i) => `Nr. ${i + 1}: ${STELLEN[s]}`).join("; ")}.`,
@@ -99,7 +99,7 @@ const alt = computed(
       <!-- Bild 2: Gedanke -->
       <g class="co-strich">
         <path
-          d="M186 20 h112 a14 14 0 0 1 14 14 v18 a14 14 0 0 1 -14 14 h-112 a14 14 0 0 1 -14 -14 v-18 a14 14 0 0 1 14 -14 z"
+          d="M192 66 c-22 2 -26 -20 -12 -26 c-6 -18 16 -28 30 -20 c8 -12 34 -12 42 0 c14 -12 40 -4 38 12 c18 2 20 28 2 32 c-2 14 -26 18 -36 8 c-10 10 -34 8 -40 -2 c-8 6 -20 4 -24 -4 z"
         />
         <circle cx="222" cy="74" r="5" />
         <circle cx="214" cy="86" r="3" />

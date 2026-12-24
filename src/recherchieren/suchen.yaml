@@ -38,7 +38,7 @@ blocks:
         header: [Deine Frage, Gute Suchwörter]
         rows:
           - [Wie alt wird eine Schildkröte?, "Schildkröte Alter"]
-          - [Was frisst ein Igel im Winter?, "Igel Winter Futter"]
+          - [Was frisst ein Igel im Herbst?, "Igel Herbst Futter"]
       - type: note
         title: Typischer Fehler
         blocks:
@@ -80,17 +80,31 @@ blocks:
     id: uebung
     title: Jetzt du
     blocks:
-      - type: true-false
+      - type: single-choice
         id: erster-treffer
-        text: Der oberste Treffer beantwortet deine Frage am besten, weil er oben steht.
-        answer: false
-        explanation: Die Reihenfolge sagt nicht, ob eine Seite passt. Anzeigen stehen oft oben.
-      - type: matching
+        text: "Tom will wissen, was ein Igel im Herbst frisst. Er klickt sofort auf den obersten Treffer: „Anzeige: Igel-Häuschen, jetzt kaufen“. Was war sein Fehler?"
+        options:
+          - text: Er hat nicht gelesen, dass es eine Anzeige ist
+            correct: true
+            info: Die Anzeige verkauft etwas. Seine Frage beantwortet sie nicht.
+          - text: Er hätte den untersten Treffer nehmen müssen
+            correct: false
+            info: Auch der unterste Platz sagt nichts darüber, ob eine Seite passt.
+          - text: Er hätte mehr Wörter eintippen müssen
+            correct: false
+            info: Entscheidend ist hier, dass er Titel und Anzeige nicht gelesen hat.
+        explanation: Lies Titel und Vorschau, und achte auf das Wort „Anzeige“.
+      - type: single-choice
         id: frage-woerter
-        text: Welche Suchwörter passen zu welcher Frage?
-        explanation: Gute Suchwörter nennen das Tier und genau das, was du wissen willst.
-        pairs:
-          - { left: Wie alt wird ein Igel?, right: "Igel Alter" }
-          - { left: Was frisst ein Igel?, right: "Igel Futter" }
-          - { left: Wo schläft ein Igel im Winter?, right: "Igel Winterschlaf Nest" }
-          - { left: Wie schwer ist ein Igel?, right: "Igel Gewicht" }
+        text: "Du suchst „Igel“ und bekommst sehr viele Seiten. Du willst wissen, wo ein Igel den Winter verbringt. Welche Suche hilft am meisten?"
+        options:
+          - text: Igel Tier Natur
+            correct: false
+            info: Diese Wörter sagen nichts über den Winter. Die Suche bleibt weit.
+          - text: Igel Winterschlaf Nest
+            correct: true
+            info: Die Wörter nennen genau, was du wissen willst.
+          - text: Igel Winter Geschenk
+            correct: false
+            info: Mit „Geschenk“ findest du eher Dinge zum Kaufen.
+        explanation: Füge das Wort hinzu, das zu deiner Frage gehört.

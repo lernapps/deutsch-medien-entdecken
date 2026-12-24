@@ -43,6 +43,8 @@ export interface Task {
   suchfrage: string;
   /** Je Frage, die nicht erfüllt ist: die Stellen, an denen man den Mangel sieht. */
   maengel: Record<string, Rolle[]>;
+  /** Fragen, bei denen beide Urteile gelten: Passt der Treffer nicht, ist offen, ob „Fachbezug“ zur Suchfrage zählt. */
+  offen: string[];
 }
 
 export type Urteil = { urteil: "erfuellt" | "nicht-erfuellt"; stelle?: Rolle | undefined };
@@ -92,7 +94,8 @@ export function generate(seed: number, props: Props): Task {
   const maengel: Record<string, Rolle[]> = {};
   if (schlecht.has("treffer")) maengel["treffer"] = ["kopf", "text"];
   for (const f of FRAGEN as FrageId[]) if (schlecht.has(f)) maengel[f] = quelle.orte[f];
-  return { fragen, quelle, suchfrage, maengel };
+  const offen = schlecht.has("treffer") && !schlecht.has("wer") ? ["wer"] : [];
+  return { fragen, quelle, suchfrage, maengel, offen };
 }
 
 const gueltig = (task: Task, answer: Answer | undefined): answer is Answer =>
@@ -108,6 +111,7 @@ export function check(task: Task, answer: Answer | undefined): boolean {
   return task.fragen.every((f) => {
     const orte = task.maengel[f.id];
     const u = answer[f.id] as Urteil;
+    if (task.offen.includes(f.id)) return true;
     return orte ? u.urteil === "nicht-erfuellt" && orte.includes(u.stelle as Rolle) : u.urteil === "erfuellt";
   });
 }
@@ -133,6 +137,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   for (const f of task.fragen) {
     const orte = task.maengel[f.id];
     const u = answer[f.id] as Urteil;
+    if (task.offen.includes(f.id)) continue;
     const werte = { nr: f.nr, hinweis: f.hinweis };
     const id = !orte
       ? u.urteil === "nicht-erfuellt"

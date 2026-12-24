@@ -19,7 +19,7 @@ test("Regel: verlässlich nur mit allen vier, ohne Datum nie", () => {
   expect(urteilAus({ wer: "fach", wann: "kein", wozu: "informieren", belege: "genannt" })).toBe("vorsicht");
   expect(urteilAus({ wer: "unbekannt", wann: "passt", wozu: "informieren", belege: "keine" })).toBe("nicht");
   expect(urteilAus({ wer: "fach", wann: "passt", wozu: "verkaufen", belege: "keine" })).toBe("nicht");
-  expect(urteilAus({ wer: "unbekannt", wann: "passt", wozu: "informieren", belege: "vage" })).toBe("vorsicht");
+  expect(urteilAus({ wer: "unbekannt", wann: "passt", wozu: "informieren", belege: "vage" })).toBe("nicht");
   expect(wannWert("alt", false)).toBe("passt");
   expect(wannWert("alt", true)).toBe("alt");
 });

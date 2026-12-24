@@ -51,9 +51,9 @@
         id: u3,
         text: "Ole schaut einen Film über Pinguine, weil er ihn spannend findet, und erfährt dabei viel Neues.",
         fach: unterhalten,
-        auch: lernen,
+        auch: "lernen,informieren",
         hinweis: "Warum schaut Ole? Und was nimmt er mit?",
-        grenzfall: "Beides passt, „sich unterhalten“ und „lernen“: Ole schaut aus Spaß und erfährt zugleich Neues.",
+        grenzfall: "Es passen „sich unterhalten“, „lernen“ und „sich informieren“: Ole schaut aus Spaß und erfährt zugleich Neues.",
       }
     - {
         id: k1,
@@ -94,13 +94,17 @@
         id: h1,
         text: "Eine Tür knarrt langsam, irgendwo heult der Wind.",
         fach: unheimlich,
+        auch: spannend,
         hinweis: "Würdest du hier allein weitergehen?",
+        grenzfall: "Beides passt: Das Knarren ist unheimlich und macht zugleich gespannt, wer da kommt.",
       }
     - {
         id: h2,
         text: "Eine Stimme flüstert ganz leise deinen Namen, niemand ist zu sehen.",
         fach: unheimlich,
+        auch: spannend,
         hinweis: "Wie fühlt sich eine Stimme an, deren Herkunft keiner kennt?",
+        grenzfall: "Beides passt: Die unsichtbare Stimme ist unheimlich, und man will wissen, wer flüstert.",
       }
     - {
         id: h3,
@@ -118,7 +122,9 @@
         id: h5,
         text: "Ein Herz klopft immer schneller, dazu ein tiefer Ton, der anschwillt.",
         fach: spannend,
+        auch: unheimlich,
         hinweis: "Was erwartest du als Nächstes? Passiert gleich etwas?",
+        grenzfall: "Beides passt: Das Herzklopfen macht gespannt und kann auch unheimlich wirken.",
       }
     - {
         id: h6,
