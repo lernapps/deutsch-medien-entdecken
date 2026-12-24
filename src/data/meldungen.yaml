@@ -3,7 +3,7 @@
 - { id: chk.neu, text: "neu" }
 - { id: chk.hinweis, text: "Woran erkenne ich das?" }
 - { id: q.suchfrage, text: "Deine Suchfrage:" }
-- { id: q.aufgabe, text: "Prüfe die Quelle. Wähle je Frage eine Antwort und zeig die Stelle." }
+- { id: q.aufgabe, text: "Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle." }
 - { id: q.vergleich, text: "Zwei Quellen zur selben Frage. Welche ist verlässlicher?" }
 - { id: q.vergleichFrage, text: "Verlässlicher ist:" }
 - { id: q.zeigen, text: "Stelle zeigen" }
@@ -45,35 +45,35 @@
 # Rückmeldungen: nennen, was nicht passt und wo man nachschaut, nie die Lösung.
 - {
     id: r.wer.fach,
-    text: "Wer? Du sagst: Name mit Fachbezug. Schau auf {sAutor} und {sFuss}: Steht dort ein Name? Und was arbeitet die Person – hat das mit der Frage zu tun?",
+    text: "Wer? Du sagst: Name mit Fachbezug. Schau bei „{sAutor}“ und „{sFuss}“ nach: Steht dort ein Name? Und was arbeitet die Person – hat das mit der Frage zu tun?",
   }
 - {
     id: r.wer.ohne,
-    text: "Wer? Du sagst: Name ohne Fachbezug. Schau auf {sAutor}: Steht dort wirklich ein Name? Und hat der Beruf vielleicht doch mit der Frage zu tun?",
+    text: "Wer? Du sagst: Name ohne Fachbezug. Schau bei „{sAutor}“ nach: Steht dort wirklich ein Name? Und hat der Beruf vielleicht doch mit der Frage zu tun?",
   }
 - {
     id: r.wer.unbekannt,
-    text: "Wer? Du sagst: unbekannt. Schau auf {sAutor} und {sFuss}: Steht dort wirklich nirgends ein Name?",
+    text: "Wer? Du sagst: unbekannt. Schau bei „{sAutor}“ und „{sFuss}“ nach: Steht dort wirklich nirgends ein Name?",
   }
 - {
     id: r.wann.passt,
-    text: "Wann? Du sagst: passt. Such zuerst das Datum ({sDatum}). Ist es da? Und ändert sich die Antwort auf die Frage mit der Zeit?",
+    text: "Wann? Du sagst: passt. Such zuerst das Datum bei „{sDatum}“. Ist es da? Und ändert sich die Antwort auf die Frage mit der Zeit?",
   }
 - {
     id: r.wann.alt,
-    text: "Wann? Du sagst: zu alt. Such das Datum ({sDatum}). Frag dich: Kann sich die Antwort auf die Frage in dieser Zeit geändert haben?",
+    text: "Wann? Du sagst: zu alt. Such das Datum bei „{sDatum}“. Frag dich: Kann sich die Antwort auf die Frage in dieser Zeit geändert haben?",
   }
 - {
     id: r.wann.kein,
-    text: "Wann? Du sagst: kein Datum. Schau bei {sDatum} und am Anfang und Ende der Quelle noch einmal nach.",
+    text: "Wann? Du sagst: kein Datum. Schau bei „{sDatum}“ und am Anfang und Ende der Quelle noch einmal nach.",
   }
 - {
     id: r.wozu.informieren,
-    text: "Wozu? Du sagst: informieren. Lies {sText} und {sRand} noch einmal. Gibt es Kaufknöpfe, Witze oder Sätze wie „Jeder muss …“?",
+    text: "Wozu? Du sagst: informieren. Lies „{sText}“ und „{sRand}“ noch einmal. Gibt es Kaufknöpfe, Witze oder Sätze wie „Jeder muss …“?",
   }
 - {
     id: r.wozu.unterhalten,
-    text: "Wozu? Du sagst: unterhalten. Ist das wirklich ein Witz oder Spaß? Achte auf {sRand} und auf Meinungssätze.",
+    text: "Wozu? Du sagst: unterhalten. Ist das wirklich ein Witz oder Spaß? Achte auf „{sRand}“ und auf Meinungssätze.",
   }
 - {
     id: r.wozu.verkaufen,
@@ -85,15 +85,15 @@
   }
 - {
     id: r.belege.genannt,
-    text: "Belege? Du sagst: Quellen genannt. Schau auf {sBeleg}: Steht dort, woher das Wissen kommt – ein Buch, ein Museum, eine Liste?",
+    text: "Belege? Du sagst: Quellen genannt. Schau bei „{sBeleg}“ nach: Steht dort, woher das Wissen kommt – ein Buch, ein Museum, eine Liste?",
   }
 - {
     id: r.belege.vage,
-    text: "Belege? Du sagst: nur „Fachleute sagen“. Schau auf {sBeleg}: Wird dort eine genaue Quelle genannt, oder gar keine?",
+    text: "Belege? Du sagst: nur „Fachleute sagen“. Schau bei „{sBeleg}“ nach: Wird dort eine genaue Quelle genannt, oder gar keine?",
   }
 - {
     id: r.belege.keine,
-    text: "Belege? Du sagst: keine. Schau auf {sBeleg}: Steht dort wirklich nichts darüber, woher das Wissen kommt?",
+    text: "Belege? Du sagst: keine. Schau bei „{sBeleg}“ nach: Steht dort wirklich nichts darüber, woher das Wissen kommt?",
   }
 - {
     id: r.stelle,
@@ -122,5 +122,6 @@
 - { id: r.unbeantwortet, text: "Beantworte jede Frage, zeig die Stelle und urteile." }
 - { id: r.unbeantwortetOhne, text: "Beantworte jede Frage und zeig die Stelle." }
 - { id: r.unbeantwortetVergleich, text: "Wähle Quelle A oder Quelle B." }
+- { id: g.unbekannt, text: "Es steht nirgends ein Name einer Person." }
 - { id: l.urteil, text: "Urteil" }
 - { id: l.stelle, text: "Stelle" }

@@ -9,15 +9,17 @@
   titelVerkauf: Koala-Kissen für dein Bett
   titelMeinung: Koalas sind die besten Tiere!
   info: "Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie."
-  spass: "Aufstehen, Koala! Nein, danke. 18 bis 22 Stunden Schlaf am Tag sind sein Rekord im Dösen."
+  spass: "Aufstehen, Koala! Nein, danke. 18 bis 22 Stunden Schlaf am Tag machen ihn zum Meister im Dösen."
   meinung: "Ich finde, niemand schläft so schön wie ein Koala: 18 bis 22 Stunden am Tag. Alle sollten Koalas am liebsten haben!"
   werbung: "Schlaf wie ein Koala! Das Koala-Kissen jetzt für 9,99 €."
   beleg: "Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34"
   vage: "Fachleute sagen das."
   fachName: Dr. Mira Sonnfeld
   fachRolle: Tierärztin im Zoo Musterstadt
-  ohneName: Herr Kunze
-  ohneRolle: verkauft Autos
+  ohneName: Dr. Eva Kurz
+  ohneRolle: Zahnärztin
+  fachGrund: "Eine Tierärztin im Zoo kennt die Tiere dort."
+  ohneGrund: "Zahnärzte kennen sich mit Zähnen aus, nicht mit dem Schlaf von Koalas."
 - id: spinne
   frage: Wie viele Beine hat eine Spinne?
   zeitkritisch: false
@@ -34,8 +36,10 @@
   vage: "Fachleute sagen das."
   fachName: Jonas Feld
   fachRolle: Biologe am Museum Musterstadt
-  ohneName: Ben
-  ohneRolle: Schüler, mag Fußball
+  ohneName: Ben Roth
+  ohneRolle: hat ein Spinnen-Poster
+  fachGrund: "Ein Biologe im Museum erforscht Tiere."
+  ohneGrund: "Ein Poster zeigt, dass man Spinnen mag, nicht, dass man sie erforscht."
 - id: elefant
   frage: Wie trinkt ein Elefant?
   zeitkritisch: false
@@ -52,8 +56,10 @@
   vage: "Fachleute sagen das."
   fachName: Lena Ostrowski
   fachRolle: Tierpflegerin bei den Elefanten im Zoo Musterstadt
-  ohneName: Frau Wirth
-  ohneRolle: Friseurin
+  ohneName: Petra Wirth
+  ohneRolle: Hundetrainerin
+  fachGrund: "Eine Pflegerin bei den Elefanten sieht täglich, wie sie trinken."
+  ohneGrund: "Eine Hundetrainerin kennt Hunde, nicht Elefanten."
 - id: oeffnung
   frage: Wann hat der Zoo Musterstadt heute geöffnet?
   zeitkritisch: true
@@ -70,8 +76,10 @@
   vage: "Man sagt das so."
   fachName: Sara Demir
   fachRolle: arbeitet an der Zookasse
-  ohneName: Tim
+  ohneName: Tim Sauer
   ohneRolle: war einmal im Zoo
+  fachGrund: "Wer an der Kasse arbeitet, kennt die Öffnungszeiten."
+  ohneGrund: "Ein Besuch macht niemanden zur Stelle für Öffnungszeiten."
 - id: kaninchen
   frage: Wie schwer ist das schwerste Kaninchen im Tierpark Musterstadt?
   zeitkritisch: true
@@ -88,5 +96,7 @@
   vage: "Fachleute sagen das."
   fachName: Paul Brandt
   fachRolle: Tierpfleger im Tierpark Musterstadt
-  ohneName: Nina
-  ohneRolle: sammelt Sticker
+  ohneName: Nina Alt
+  ohneRolle: schreibt Pferdebücher
+  fachGrund: "Ein Tierpfleger wiegt und versorgt die Tiere."
+  ohneGrund: "Bücher über Pferde sagen nichts über das Gewicht eines Kaninchens."

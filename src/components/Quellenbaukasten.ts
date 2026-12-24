@@ -28,6 +28,8 @@ export interface Quellentyp {
   impressumWort: string;
   autorLeer: string;
   fussLeer: string;
+  /** Das Impressum gehört dem Betreiber, nie der Person, die schreibt (Netzwerk). */
+  fussFest?: string;
   stellen: { rolle: string; name: string }[];
 }
 
@@ -52,6 +54,8 @@ export interface Thema {
   fachRolle: string;
   ohneName: string;
   ohneRolle: string;
+  fachGrund: string;
+  ohneGrund: string;
 }
 
 export interface Text {
@@ -84,6 +88,8 @@ export interface Quelle {
   adresse?: string;
   stellen: Stelle[];
   werte: Record<FrageId, string>;
+  /** Warum die Antwort auf „Wer?“ so lautet. */
+  grund: string;
   /** Je Frage die Stellen, an denen der Wert zu sehen ist (die erste ist die Lösung). */
   orte: Record<FrageId, Rolle[]>;
   urteil: Urteil;
@@ -139,7 +145,7 @@ export function baue(plan: Bauplan, themen: Thema[], typen: Quellentyp[], texte:
     text: haupt,
     beleg: plan.belege === "genannt" ? thema.beleg : plan.belege === "vage" ? thema.vage : text(texte, "fueller.beleg"),
     rand: plan.wozu === "verkaufen" ? thema.werbung : text(texte, "fueller.rand"),
-    fuss: person ? `${typ.impressumWort} ${person.name}, Musterweg 4, Musterstadt` : typ.fussLeer,
+    fuss: typ.fussFest ?? (person ? `${typ.impressumWort} ${person.name}, Musterweg 4, Musterstadt` : typ.fussLeer),
   };
   const stellen = typ.stellen.map((s): Stelle => {
     const rolle = s.rolle as Rolle;
@@ -151,6 +157,7 @@ export function baue(plan: Bauplan, themen: Thema[], typen: Quellentyp[], texte:
     };
   });
   const werte = werteVon(plan, thema.zeitkritisch);
+  const grund = person ? (plan.wer === "fach" ? thema.fachGrund : thema.ohneGrund) : text(texte, "g.unbekannt");
   return {
     plan,
     frage: thema.frage,
@@ -159,8 +166,10 @@ export function baue(plan: Bauplan, themen: Thema[], typen: Quellentyp[], texte:
     ...(typ.adresse ? { adresse: thema.adresse } : {}),
     stellen,
     werte,
+    grund,
     orte: {
-      wer: ["autor", "fuss"],
+      // Den Beruf nennt nur die Autorzeile; das Impressum zählt, wenn man dort nach einem Namen sucht und keinen findet.
+      wer: person ? ["autor"] : ["autor", "fuss"],
       wann: ["datum"],
       wozu: plan.wozu === "verkaufen" ? ["rand", "kopf"] : ["text", "kopf"],
       belege: ["beleg"],

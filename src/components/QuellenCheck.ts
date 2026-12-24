@@ -274,7 +274,7 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
   const q = task.quellen[0] as Quelle;
   const zeilen = task.aktiv.map(
     (f) =>
-      `- ${m(`frage.${f}`)} ${m(`wert.${f}.${q.werte[f]}`)} (${m("l.stelle")}: ${stellenName(q, q.orte[f][0] as Rolle)})`,
+      `- ${m(`frage.${f}`)} ${m(`wert.${f}.${q.werte[f]}`)} (${m("l.stelle")}: ${stellenName(q, q.orte[f][0] as Rolle)})${f === "wer" ? ` – ${q.grund}` : ""}`,
   );
   if (task.urteilVerlangt) zeilen.push(`- ${m("l.urteil")}: ${m(`urteil.${q.urteil}`)}`);
   return {
@@ -284,7 +284,7 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
 }
 
 export const about = {
-  task: "Eine erfundene Quelle zu einer Suchfrage. Das Kind wählt je Frage (Wer, Wann, Wozu, Belege) eine Antwort, zeigt die Stelle in der Quelle und urteilt. Oder es wählt von zwei Quellen die verlässlichere.",
+  task: "Eine erfundene Quelle zu einer Suchfrage. Das Kind wählt je Frage, die auf der Seite dran ist (Wer, später auch Wann, Wozu, Belege), eine Antwort und zeigt die Stelle in der Quelle; später urteilt es auch oder vergleicht zwei Quellen.",
   answer: "Je Frage ein Wert und eine Stelle, dazu ein Urteil; beim Vergleich Quelle A oder B. Dann „Prüfen“.",
   correct: "Jeder Wert stimmt, die Stelle zeigt ihn, und das Urteil folgt aus den vier Antworten.",
   mistakes: ["Datum ohne Blick auf das Thema bewertet.", "„Fachleute sagen“ als Beleg gezählt.", "Werbung übersehen."],

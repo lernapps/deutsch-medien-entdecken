@@ -4,7 +4,7 @@
   adresse: true
   datumWort: "Stand:"
   impressumWort: "Impressum:"
-  autorLeer: "Rubrik: Tiere"
+  autorLeer: "Thema: Tiere"
   fussLeer: "Datenschutz · Kontaktformular"
   stellen:
     - { rolle: kopf, name: Überschrift }
@@ -19,8 +19,9 @@
   adresse: false
   datumWort: "Gepostet"
   impressumWort: "Impressum:"
-  autorLeer: "Profil: tierfan_77 · 12 Freunde"
+  autorLeer: "tierfan_77 · 12 Freunde"
   fussLeer: "Regeln · Hilfe"
+  fussFest: "Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt"
   stellen:
     - { rolle: kopf, name: Überschrift }
     - { rolle: autor, name: Profil }

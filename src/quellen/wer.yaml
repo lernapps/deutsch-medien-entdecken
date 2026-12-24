@@ -14,35 +14,40 @@ blocks:
       - type: text
         text: |
           Du suchst für die Ausstellung: Wie viele Stunden schläft ein Koala? Gleich lernst du, bei jeder Seite
-          zuerst zu fragen: **Wer steht dahinter?** Nach dieser Seite findest du die Antwort an zwei festen Stellen.
+          zu fragen: **Wer steht dahinter?** Danach weißt du, an welchen Stellen du die Antwort findest.
       - type: single-choice
         id: wem-zuerst
-        text: Zwei Seiten sagen Verschiedenes über Koalas. Was prüfst du zuerst?
+        text: Zwei Seiten passen zu deiner Frage, sagen aber Verschiedenes über Koalas. Was prüfst du jetzt?
         options:
           - text: Welche Seite die schöneren Bilder hat
             correct: false
-            info: Schöne Bilder kann jede Person auf ihre Seite stellen. Sie sagen nichts darüber, wer etwas weiß.
+            info: Schöne Bilder sagen nichts darüber, wer etwas weiß.
           - text: Wer die Seiten gemacht hat
             correct: true
-            info: Wer hinter einer Seite steht, entscheidet mit darüber, ob du ihr trauen kannst.
+            info: Davon hängt ab, ob du ihr trauen kannst.
           - text: Welche Seite zuerst in der Trefferliste steht
             correct: false
-            info: Die Reihenfolge sagt nicht, wer sich auskennt. Oben kann auch Werbung stehen.
+            info: Oben kann auch Werbung stehen.
           - text: Welche Seite länger ist
             correct: false
             info: Ein langer Text kann trotzdem von jemandem stammen, der nichts weiß.
-        explanation: Zuerst fragst du, wer dahintersteht. Danach folgen weitere Fragen.
+        explanation: Passt eine Seite zu deiner Frage, fragst du, wer dahintersteht.
   - type: section
     id: regel
     title: Zwei Stellen, eine Frage
     blocks:
       - type: text
         text: |
-          Wer eine Seite gemacht hat, steht meist an zwei Stellen. Die **Autorzeile** nennt, wer den Text
-          geschrieben hat. Sie steht oft über dem Text. Das **Impressum** steht oft ganz unten.
+          Wer hinter einer Seite steckt, steht meist an zwei Stellen. Die **Autorzeile** nennt, wer den Text
+          geschrieben hat, und oft auch den Beruf. Sie steht oft über dem Text. Das **Impressum** steht oft ganz unten.
       - type: definition
         term: Impressum
         explanation: Die Angaben dazu, wer für eine Seite verantwortlich ist, mit Name und Anschrift.
+      - type: text
+        text: |
+          In einem **Netzwerk** schreiben viele Menschen kurze **Beiträge**. Wer schreibt, steht beim **Profil**
+          (seiner Visitenkarte). Das Impressum des Netzwerks nennt nur die Firma, die das Netzwerk betreibt. Eine
+          Firma heißt oft GmbH.
       - type: text
         text: |
           Ein Name allein reicht nicht. Frag auch: **Kennt sich die Person mit dem Thema aus?** Das nennen wir
@@ -51,16 +56,17 @@ blocks:
         caption: Was bedeutet das, was du findest?
         header: [Du findest, Wer?]
         rows:
-          - ["„Von Dr. Mira Sonnfeld, Tierärztin im Zoo“", Name mit Fachbezug]
-          - ["„Von Herrn Kunze, verkauft Autos“", Name ohne Fachbezug]
-          - ["„Rubrik: Tiere“, kein Impressum", unbekannt]
+          - ["„Von Dr. Lea Brück, Tierärztin im Zoo“", Name mit Fachbezug]
+          - ["„Von Herrn Ott, verkauft Autos“", Name ohne Fachbezug]
+          - ["„Thema: Tiere“, unten nur „Datenschutz“, kein Impressum", unbekannt]
+          - ["Beitrag: nur das Profil „tierfan_77“", unbekannt]
       - type: note
         title: Typischer Fehler
         blocks:
           - type: text
             text: |
               Ein Profilname wie „tierfan_77“ ist **kein** Name. Und ein Doktortitel hilft nur, wenn er zum
-              Thema passt: Ein Arzt für Zähne kennt sich nicht automatisch mit Koalas aus.
+              Thema passt: Ein Arzt für Augen kennt sich nicht automatisch mit Koalas aus.
   - type: section
     id: pruefen
     title: Prüfe die Seite
@@ -91,37 +97,63 @@ blocks:
     blocks:
       - type: single-choice
         id: stelle-suchen
-        text: Du findest keine Autorzeile. Wo suchst du als Nächstes nach einem Namen?
+        text: Auf einer Internetseite findest du keine Autorzeile. Wo suchst du als Nächstes nach einem Namen?
         options:
           - text: Im Impressum
             correct: true
-            info: Das Impressum nennt, wer für die Seite verantwortlich ist. Oft steht es ganz unten.
-          - text: In der Überschrift
+            info: Es nennt, wer verantwortlich ist.
+          - text: In der Quellenzeile
             correct: false
-            info: Die Überschrift nennt das Thema, selten eine verantwortliche Person.
+            info: Sie nennt, woher das Wissen stammt, nicht wer die Seite macht.
           - text: In der Werbung am Rand
             correct: false
-            info: Werbung will etwas verkaufen. Sie sagt nicht, wer die Seite gemacht hat.
+            info: Werbung will etwas verkaufen.
         explanation: Fehlt die Autorzeile, hilft das Impressum.
       - type: multiple-choice
         id: fachbezug
-        text: Die Suchfrage heißt „Wie trinkt ein Elefant?“. Wer hat dazu einen Fachbezug?
+        text: Jonas Feld ist Biologe im Museum und forscht über Spinnen. Für welche Suchfragen hat er Fachbezug?
         options:
-          - text: Eine Tierpflegerin, die Elefanten im Zoo versorgt
+          - text: Wie spinnt eine Spinne ihr Netz?
             correct: true
-            info: Sie erlebt jeden Tag, wie Elefanten trinken.
-          - text: Ein Zahnarzt, der gern Zoos besucht
-            correct: false
-            info: Er besucht Zoos gern. Sein Beruf hat aber mit Elefanten nichts zu tun.
-          - text: Ein Biologe, der im Museum über große Tiere forscht
+            info: Das gehört zu seinem Beruf, er forscht über Spinnen.
+          - text: Wie viele Augen haben Spinnen?
             correct: true
-            info: Er beschäftigt sich beruflich mit Tieren wie dem Elefanten.
-          - text: Eine Friseurin mit einem Elefanten als Lieblingstier
+            info: Das gehört zu seinem Beruf, er forscht über Spinnen.
+          - text: Wann hat der Zoo heute geöffnet?
             correct: false
-            info: Ein Lieblingstier macht noch nicht fachkundig.
-        explanation: Fachbezug hat, wer durch Beruf oder Aufgabe mit dem Thema zu tun hat.
-      - type: true-false
-        id: profilname
-        text: "Ein Beitrag steht unter dem Profil „koalafreund99“. Damit weißt du, wer ihn geschrieben hat."
-        answer: false
-        explanation: Ein erfundener Profilname verrät nicht, wer die Person ist und ob sie sich auskennt.
+            info: Öffnungszeiten haben mit seiner Forschung nichts zu tun. Dafür fragst du den Zoo.
+          - text: Wie pflegt man ein krankes Pferd?
+            correct: false
+            info: Er ist Biologe, aber für Spinnen. Ein Beruf passt nicht zu jedem Tier.
+        explanation: Fachbezug hängt am Thema der Frage, nicht nur an einem Beruf.
+      - type: single-choice
+        id: dr-koala
+        text: "Ein Beitrag steht unter dem Profil „Dr_Koala“, das 5000 Freunde hat. Darunter steht: „Ich liebe Koalas!“ Was davon zeigt, dass sich die Person mit Koalas auskennt?"
+        options:
+          - text: Das „Dr“ im Profilnamen
+            correct: false
+            info: Einen Profilnamen kann sich jeder aussuchen. Und ein Doktor kann ein Zahnarzt sein.
+          - text: Die 5000 Freunde
+            correct: false
+            info: Viele Freunde heißt nur, dass viele den Beitrag sehen.
+          - text: Nichts davon
+            correct: true
+            info: Nichts davon zeigt, was jemand gelernt hat.
+          - text: Dass die Person Koalas liebt
+            correct: false
+            info: Lieben kann man Koalas auch, ohne viel über sie zu wissen.
+        explanation: Fachbezug zeigt sich am Beruf oder an der Aufgabe, nicht an Profilname oder Beliebtheit.
+      - type: single-choice
+        id: netzwerk-impressum
+        text: "Mia liest im Netzwerk einen Beitrag. Ganz unten steht: „Impressum: Tierfreunde GmbH“. Mia sagt: „Dann hat die GmbH den Beitrag geschrieben.“ Was stimmt?"
+        options:
+          - text: Die GmbH betreibt das Netzwerk. Wer den Beitrag schrieb, steht beim Profil.
+            correct: true
+            info: Es nennt den Betreiber, nicht die Person, die schreibt.
+          - text: Die GmbH hat den Beitrag geschrieben, denn ihr Name steht unter ihm.
+            correct: false
+            info: Es steht unter allen Beiträgen, egal wer schreibt.
+          - text: Die GmbH hat den Beitrag geprüft, also stimmt, was darin steht.
+            correct: false
+            info: Ein Impressum sagt nicht, dass der Betreiber einen Beitrag geprüft hat.
+        explanation: Bei Beiträgen suchst du zuerst beim Profil, wer schreibt.

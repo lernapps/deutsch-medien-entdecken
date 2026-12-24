@@ -98,3 +98,13 @@ for (const stufe of ["eine", "mehrere"] as const) {
     expect(zahl["B"]).toBeGreaterThan(150);
   });
 }
+
+test("Netzwerk und Seite: mit Name zählt nur die Autorzeile (dort steht der Beruf), ohne Name auch das Impressum", () => {
+  const props: Props = { ...basis, aktiv: "wer", typen: "seite,beitrag" };
+  for (let seed = 1; seed <= 200; seed++) {
+    const q = generate(seed, props).quellen[0]!;
+    if (q.plan.typ === "beitrag") expect(q.stellen.find((s) => s.rolle === "fuss")!.text).toContain("Tierfreunde GmbH");
+    expect(q.orte.wer).toEqual(q.werte.wer === "unbekannt" ? ["autor", "fuss"] : ["autor"]);
+    expect(q.grund.length).toBeGreaterThan(10);
+  }
+});

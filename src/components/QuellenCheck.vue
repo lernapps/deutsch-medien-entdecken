@@ -29,6 +29,8 @@ const props = defineProps<{
     fachRolle: string;
     ohneName: string;
     ohneRolle: string;
+    fachGrund: string;
+    ohneGrund: string;
   }[];
   quellentypen: {
     /** @verbatim */
@@ -39,6 +41,7 @@ const props = defineProps<{
     impressumWort: string;
     autorLeer: string;
     fussLeer: string;
+    fussFest?: string;
     stellen: {
       /** @verbatim */
       rolle: string;
