@@ -1,0 +1,31 @@
+# Feste Auswahlen für die Komponente Medientag. Keine Namen von Plattformen, Programmen oder Sendungen, keine Uhrzeiten.
+- medien:
+    [
+      Buch,
+      Zeitschrift,
+      Hörspiel oder Musik,
+      Film oder Video,
+      Spiel am Bildschirm,
+      Telefon oder Nachricht,
+      Zeichnen oder Schneiden am Gerät,
+    ]
+  dauern: [kurz (bis 15 Minuten), mittel (bis eine Stunde), lang (mehr als eine Stunde)]
+  zwecke: [sich informieren, lernen, sich unterhalten, Kontakt halten, etwas gestalten]
+  gefuehle: [gut, geht so, nicht so gut]
+  texte:
+    - {
+        id: m.auftrag,
+        text: "Denk an einen Tag. Wähle für bis zu vier Dinge, was passt. Nichts wird gespeichert oder gesendet.",
+      }
+    - { id: m.eintrag, text: "Eintrag {n}" }
+    - { id: m.medium, text: "Medium" }
+    - { id: m.dauer, text: "Dauer" }
+    - { id: m.zweck, text: "Wozu?" }
+    - { id: m.gefuehl, text: "Wie ging es mir danach?" }
+    - { id: m.waehlen, text: "bitte wählen" }
+    - { id: m.mehr, text: "Noch ein Eintrag" }
+    - { id: m.leeren, text: "Alles leeren" }
+    - { id: m.eins, text: "Du hast {n} Eintrag ausgefüllt." }
+    - { id: m.viele, text: "Du hast {n} Einträge ausgefüllt." }
+    - { id: m.zwecke, text: "Wozu:" }
+    - { id: m.gefuehle, text: "Danach ging es dir:" }

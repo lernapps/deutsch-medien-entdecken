@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Deine Mediennutzung
+summary: Wozu du Medien nutzt, wie lange, und was dir dabei guttut.
+pages: [zwecke, medientag]

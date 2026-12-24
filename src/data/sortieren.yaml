@@ -1,0 +1,84 @@
+# Runden für die Komponente Sortieren. Jede Karte hat ein Fach, mit `auch` weitere richtige Fächer. Alle Kinder sind
+# erfunden.
+- id: medienwoche
+  auftrag: Die Medienwoche von Mia und ihren Freunden
+  faecher:
+    - { id: informieren, name: sich informieren }
+    - { id: lernen, name: lernen }
+    - { id: unterhalten, name: sich unterhalten }
+    - { id: kontakt, name: Kontakt halten }
+    - { id: gestalten, name: etwas gestalten }
+  karten:
+    - {
+        id: i1,
+        text: "Mia schaut im Wetterbericht nach, ob es morgen regnet.",
+        fach: informieren,
+        hinweis: "Was will Mia danach wissen?",
+      }
+    - {
+        id: i2,
+        text: "Jonas liest am Aushang, wann der Bus fährt.",
+        fach: informieren,
+        hinweis: "Wozu braucht Jonas die Zeit?",
+      }
+    - {
+        id: i3,
+        text: "Mia sucht am Tablet ein Rezept, weil sie heute Pfannkuchen backen will.",
+        fach: informieren,
+        hinweis: "Mia braucht etwas zum Backen. Was holt sie sich?",
+        grenzfall: "Mia holt sich eine Auskunft, die sie gleich braucht. Deshalb: sich informieren.",
+      }
+    - {
+        id: l1,
+        text: "Mia übt mit einem Vokabel-Programm Englisch.",
+        fach: lernen,
+        hinweis: "Mia will etwas können. Was ist das?",
+      }
+    - {
+        id: l2,
+        text: "Lea schaut ein Erklärvideo, weil sie die Hausaufgabe nicht versteht.",
+        fach: lernen,
+        hinweis: "Warum schaut Lea das Video?",
+      }
+    - {
+        id: u1,
+        text: "Ole hört abends ein Hörspiel zum Einschlafen.",
+        fach: unterhalten,
+        hinweis: "Will Ole etwas wissen oder etwas genießen?",
+      }
+    - { id: u2, text: "Mia spielt ein Rennspiel auf dem Tablet.", fach: unterhalten, hinweis: "Warum spielt Mia?" }
+    - {
+        id: u3,
+        text: "Ole schaut einen Film über Pinguine, weil er ihn spannend findet, und erfährt dabei viel Neues.",
+        fach: unterhalten,
+        auch: lernen,
+        hinweis: "Warum schaut Ole? Und was nimmt er mit?",
+        grenzfall: "Beides passt, „sich unterhalten“ und „lernen“: Ole schaut aus Spaß und erfährt zugleich Neues.",
+      }
+    - {
+        id: k1,
+        text: "Mia schickt ihrer Oma ein Foto und fragt, wie es ihr geht.",
+        fach: kontakt,
+        hinweis: "Mit wem hat Mia zu tun?",
+      }
+    - { id: k2, text: "Ben telefoniert mit einem Freund.", fach: kontakt, hinweis: "Warum ruft Ben an?" }
+    - {
+        id: k3,
+        text: "Mia spielt online mit einer Freundin und redet dabei mit ihr.",
+        fach: kontakt,
+        auch: unterhalten,
+        hinweis: "Was tut Mia außer spielen?",
+        grenzfall: "Beides passt, „Kontakt halten“ und „sich unterhalten“: Mia spielt zum Spaß und bleibt mit der Freundin in Verbindung.",
+      }
+    - {
+        id: g1,
+        text: "Lea schneidet aus eigenen Aufnahmen einen kurzen Film.",
+        fach: gestalten,
+        hinweis: "Macht Lea etwas Eigenes oder schaut sie etwas an?",
+      }
+    - {
+        id: g2,
+        text: "Ole zeichnet am Computer ein Plakat für die Ausstellung.",
+        fach: gestalten,
+        hinweis: "Was entsteht am Ende?",
+      }
