@@ -1,0 +1,199 @@
+# Erfundene Suchfragen für die SuchSimulation. Adressen enden auf .example, Bücher und Verlage sind erfunden.
+- id: koala
+  frage: Wie viele Stunden schläft ein Koala?
+  woerter: [Koala, schläft, Stunden]
+  zuWeit: Tiere
+  fuellwoerter: [Wie, viele]
+  nebenbei: Zoo
+  treffer:
+    passt:
+      {
+        titel: "Koala: So lange schläft er am Tag",
+        adresse: zoo-musterstadt.example/koala,
+        vorschau: "Unsere Tierpflegerin erklärt, wie viele Stunden ein Koala schläft.",
+      }
+    anderes:
+      {
+        titel: "Was frisst ein Koala?",
+        adresse: zoo-musterstadt.example/koala-futter,
+        vorschau: "Alles über die Blätter, die Koalas am liebsten haben.",
+      }
+    anzeige:
+      {
+        titel: "Schlafen wie ein Koala – Kissen jetzt kaufen",
+        adresse: kissen-laden.example,
+        vorschau: "Nur heute 9,99 €. Wie viele Stunden schläfst du?",
+      }
+    allgemein:
+      { titel: "Tiere aus aller Welt", adresse: tier-allerlei.example, vorschau: "Fotos und Spiele zu vielen Tieren." }
+  buch:
+    stichwort: Schlaf
+    seite: 34
+    richtig:
+      {
+        titel: Beuteltiere,
+        art: Sachbuch,
+        inhalt: ["Wie Koalas leben, ab Seite 8", "Essen und Trinken, ab Seite 20", "Ein Tag im Baum, ab Seite 30"],
+        register: ["Eukalyptus 22", "Schlaf 34", "Jungtier 12", "Krallen 9"],
+      }
+    geschichte:
+      {
+        titel: Kimo der kleine Koala,
+        art: Geschichte,
+        inhalt: ["Kimo wacht auf", "Der Sturm", "Kimo findet Freunde"],
+        register: [],
+      }
+    allgemein:
+      {
+        titel: Tiere der Erde,
+        art: Sachbuch,
+        inhalt: ["Afrika, ab Seite 6", "Asien, ab Seite 20", "Australien, ab Seite 40"],
+        register: ["Elefant 8", "Koala 42", "Tiger 24"],
+      }
+- id: elefant
+  frage: Wie trinkt ein Elefant mit dem Rüssel?
+  woerter: [Elefant, trinkt, Rüssel]
+  zuWeit: Tiere
+  fuellwoerter: [Wie, mit]
+  nebenbei: Spielzeug
+  treffer:
+    passt:
+      {
+        titel: "So trinkt der Elefant mit dem Rüssel",
+        adresse: zoo-musterstadt.example/elefant,
+        vorschau: "Eine Tierpflegerin erklärt, wie das Wasser ins Maul kommt.",
+      }
+    anderes:
+      {
+        titel: "Wie alt wird ein Elefant?",
+        adresse: zoo-musterstadt.example/elefant-alter,
+        vorschau: "Elefanten werden sehr alt.",
+      }
+    anzeige:
+      {
+        titel: "Elefanten-Trinkhalm – jetzt nur 4,50 €",
+        adresse: halm-shop.example,
+        vorschau: "So trinkst du wie ein Elefant!",
+      }
+    allgemein:
+      { titel: "Die schönsten Tierfotos", adresse: foto-tiere.example, vorschau: "Bilder von Tieren aus aller Welt." }
+  buch:
+    stichwort: Rüssel
+    seite: 18
+    richtig:
+      {
+        titel: Elefanten verstehen,
+        art: Sachbuch,
+        inhalt: ["Familienleben, ab Seite 6", "Der Rüssel, ab Seite 16", "Lebensraum, ab Seite 30"],
+        register: ["Herde 8", "Rüssel 18", "Stoßzähne 24", "Ohren 12"],
+      }
+    geschichte:
+      {
+        titel: "Ella, die freche Elefantin",
+        art: Geschichte,
+        inhalt: ["Der erste Schultag", "Das große Wettrennen", "Nach Hause"],
+        register: [],
+      }
+    allgemein:
+      {
+        titel: Tiere der Erde,
+        art: Sachbuch,
+        inhalt: ["Afrika, ab Seite 6", "Asien, ab Seite 20", "Australien, ab Seite 40"],
+        register: ["Elefant 8", "Koala 42", "Tiger 24"],
+      }
+- id: strauss
+  frage: Wie schnell läuft ein Strauß?
+  woerter: [Strauß, läuft, schnell]
+  zuWeit: Vögel
+  fuellwoerter: [Wie, ein]
+  nebenbei: Blumen
+  treffer:
+    passt:
+      {
+        titel: "Laufvogel Strauß: So schnell ist er",
+        adresse: vogelwarte.example/strauss,
+        vorschau: "Eine Biologin beschreibt, wie schnell der Strauß läuft.",
+      }
+    anderes:
+      {
+        titel: "Wie groß ist ein Straußenei?",
+        adresse: vogelwarte.example/ei,
+        vorschau: "Das größte Ei der Vogelwelt.",
+      }
+    anzeige:
+      {
+        titel: "Blumenstrauß schnell geliefert",
+        adresse: blumen-bote.example,
+        vorschau: "Heute bestellt, morgen da. Ab 12 €.",
+      }
+    allgemein: { titel: "Vögel im Garten", adresse: garten-voegel.example, vorschau: "Amsel, Meise und Fink erkennen." }
+  buch:
+    stichwort: Geschwindigkeit
+    seite: 12
+    richtig:
+      {
+        titel: Laufvögel,
+        art: Sachbuch,
+        inhalt: ["Wer nicht fliegen kann, ab Seite 4", "Beine und Füße, ab Seite 10", "Nester, ab Seite 20"],
+        register: ["Ei 22", "Federn 6", "Geschwindigkeit 12", "Nest 24"],
+      }
+    geschichte:
+      {
+        titel: Strubbel läuft davon,
+        art: Geschichte,
+        inhalt: ["Der offene Zaun", "Durch die Stadt", "Zurück im Zoo"],
+        register: [],
+      }
+    allgemein:
+      {
+        titel: Vögel vor dem Fenster,
+        art: Sachbuch,
+        inhalt: ["Meisen, ab Seite 4", "Amseln, ab Seite 14", "Winterfutter, ab Seite 26"],
+        register: ["Amsel 14", "Meise 4", "Futter 26"],
+      }
+- id: kaninchen
+  frage: Welches Gewicht hat das größte Kaninchen?
+  woerter: [Kaninchen, Gewicht, größte]
+  zuWeit: Haustiere
+  fuellwoerter: [Welches, hat]
+  nebenbei: Käfig
+  treffer:
+    passt:
+      {
+        titel: "Riesenkaninchen: So viel wiegen die größten",
+        adresse: tierpark-musterstadt.example/riesen,
+        vorschau: "Die Wiegeliste des Tierparks zeigt die Gewichte.",
+      }
+    anderes:
+      {
+        titel: "Was darf ein Kaninchen fressen?",
+        adresse: tierpark-musterstadt.example/futter,
+        vorschau: "Heu, Kräuter und frisches Gemüse.",
+      }
+    anzeige:
+      {
+        titel: "XXL-Kaninchenstall im Angebot",
+        adresse: stall-markt.example,
+        vorschau: "Platz auch für große Kaninchen. Jetzt 89 €.",
+      }
+    allgemein:
+      { titel: "Haustiere von A bis Z", adresse: haustier-abc.example, vorschau: "Hund, Katze, Hamster und mehr." }
+  buch:
+    stichwort: Gewicht
+    seite: 26
+    richtig:
+      {
+        titel: Kaninchenrassen,
+        art: Sachbuch,
+        inhalt: ["Zwerge, ab Seite 6", "Mittlere Rassen, ab Seite 14", "Riesen, ab Seite 24"],
+        register: ["Fell 8", "Gewicht 26", "Ohren 11", "Stall 30"],
+      }
+    geschichte:
+      { titel: Hoppel und der Schatz, art: Geschichte, inhalt: ["Die Karte", "Im Garten", "Der Fund"], register: [] }
+    allgemein:
+      {
+        titel: Haustiere pflegen,
+        art: Sachbuch,
+        inhalt: ["Hunde, ab Seite 6", "Katzen, ab Seite 22", "Hamster, ab Seite 38"],
+        register: ["Hund 6", "Katze 22", "Hamster 38"],
+      }

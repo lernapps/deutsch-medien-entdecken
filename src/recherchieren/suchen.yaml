@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gezielt suchen
+description: "Aus deiner Frage werden Suchwörter, und aus der Trefferliste wählst du, was passt."
+competencies: [recherchieren]
+scope: |
+  Die Seite zeigt, wie man eine Frage in Suchwörter zerlegt (die wichtigen Wörter, ohne Füllwörter, nicht zu weit) und
+  wie man aus einer Trefferliste den passenden Treffer wählt: Titel und Vorschau lesen, Anzeigen erkennen, Treffer zu
+  einer anderen Frage übergehen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was tippst du ein?
+    blocks:
+      - type: single-choice
+        id: ganzer-satz
+        text: "Du willst wissen: Wie viele Stunden schläft ein Koala? Was tippst du in die Suche?"
+        options:
+          - text: Tiere
+            correct: false
+            info: Das findet alles über alle Tiere. Deine Antwort geht darin unter.
+          - text: Koala schläft Stunden
+            correct: true
+            info: Die drei Wörter, die zu deiner Frage gehören.
+          - text: Ich möchte bitte wissen, wie lange er schläft
+            correct: false
+            info: Wer ist „er“? Die Suche kennt dein Gespräch nicht. Viele Wörter helfen nicht.
+        explanation: Gute Suchwörter nennen das Tier und das, was du wissen willst.
+  - type: section
+    id: regel
+    title: Aus der Frage werden Suchwörter
+    blocks:
+      - type: text
+        text: |
+          **Suchwörter** sind die wichtigen Wörter deiner Frage. Lass Füllwörter weg (wie, ein, bitte). Nimm kein Wort,
+          das viel zu weit ist. Danach zeigt die Suche **Treffer**: Titel, Adresse und eine kurze Vorschau.
+      - type: table
+        caption: Frage und Suchwörter
+        header: [Deine Frage, Gute Suchwörter]
+        rows:
+          - [Wie alt wird eine Schildkröte?, "Schildkröte Alter"]
+          - [Was frisst ein Igel im Winter?, "Igel Winter Futter"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Der erste Treffer ist der richtige.“ Nein. Oben steht oft eine **Anzeige**, für die jemand bezahlt hat.
+              Lies Titel und Vorschau, bevor du klickst.
+  - type: section
+    id: pruefen
+    title: Jetzt suchst du
+    blocks:
+      - type: text
+        text: Erst die Wörter, dann die Treffer. Deine Checkliste beginnt mit der Frage „Passt der Treffer zu deiner Frage?“
+      - type: vue-component
+        id: woerter-wahl
+        component: SuchSimulation
+        props:
+          themen: { data: suchthemen }
+          meldungen: { data: meldungen }
+          art: suchwoerter
+        examples:
+          accepted:
+            - { seed: 1, answer: { woerter: [Koala, schläft, Stunden] } }
+          rejected:
+            - { seed: 1, answer: { woerter: [Koala, Tiere, Wie] } }
+      - type: vue-component
+        id: treffer-wahl
+        component: SuchSimulation
+        props:
+          themen: { data: suchthemen }
+          meldungen: { data: meldungen }
+          art: treffer
+        examples:
+          accepted:
+            - { seed: 1, answer: { treffer: passt } }
+          rejected:
+            - { seed: 1, answer: { treffer: anzeige } }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: true-false
+        id: erster-treffer
+        text: Der oberste Treffer beantwortet deine Frage am besten, weil er oben steht.
+        answer: false
+        explanation: Die Reihenfolge sagt nicht, ob eine Seite passt. Anzeigen stehen oft oben.
+      - type: matching
+        id: frage-woerter
+        text: Welche Suchwörter passen zu welcher Frage?
+        explanation: Gute Suchwörter nennen das Tier und genau das, was du wissen willst.
+        pairs:
+          - { left: Wie alt wird ein Igel?, right: "Igel Alter" }
+          - { left: Was frisst ein Igel?, right: "Igel Futter" }
+          - { left: Wo schläft ein Igel im Winter?, right: "Igel Winterschlaf Nest" }
+          - { left: Wie schwer ist ein Igel?, right: "Igel Gewicht" }

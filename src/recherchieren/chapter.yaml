@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Recherchieren
+summary: Mit Suchmaschine und Bibliothek gezielt finden, was du wissen willst.
+pages: [suchen, bibliothek]

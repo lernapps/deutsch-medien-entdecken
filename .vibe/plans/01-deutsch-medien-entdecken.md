@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: deutsch-medien-entdecken, first version
@@ -208,7 +208,7 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Ja zum Muster; drei Korrekturen: Impressum im Netzwerk nennt den Betreiber (Test für alle Typen); stärkere Ablenker in der Einstiegsfrage; Runden der Seite Wer entscheiden nur über Wer, keine Anzeigen. Danach weiter.
-- [ ] Kapitel 2: wann, wozu, belege, urteil, vergleichen; Checkliste mit simulierter Quelle
+- [x] Kapitel 2: wann, wozu, belege, urteil, vergleichen; Checkliste mit simulierter Quelle
 - [ ] Kapitel 1: SuchSimulation, Seiten suchen und bibliothek
 - [ ] Kapitel 3: Sortieren (Kopie), Medientag, Seiten zwecke und medientag
 - [ ] Kapitel 4: Wiederholung, ComicStelle, Ordnen (Kopie), drei Seiten

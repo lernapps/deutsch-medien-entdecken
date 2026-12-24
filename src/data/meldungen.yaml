@@ -139,3 +139,33 @@
   }
 - { id: c.loesungJa, text: "Frage {nr}: erfüllt." }
 - { id: c.loesungNein, text: "Frage {nr}: nicht erfüllt ({stelle})." }
+- { id: s.frage, text: "Deine Frage:" }
+- { id: s.woerter, text: "Wähle genau drei Suchwörter." }
+- { id: s.feld, text: "Suchfeld:" }
+- { id: s.leer, text: "noch leer" }
+- { id: s.treffer, text: "Die Suche hat vier Treffer. Welcher beantwortet deine Frage?" }
+- { id: s.anzeige, text: "Anzeige" }
+- { id: s.findet, text: "Die Suche findet:" }
+- { id: s.buecher, text: "Welches Buch aus der Bibliothek nimmst du?" }
+- { id: s.inhalt, text: "Inhaltsverzeichnis" }
+- { id: s.register, text: "Register" }
+- { id: s.kein, text: "Dieses Buch hat kein Register." }
+- { id: s.seite, text: "Welche Seite schlägst du auf?" }
+- { id: s.seiteWort, text: "Seite" }
+- { id: s.loesungWoerter, text: "Passende Suchwörter: {woerter}." }
+- { id: s.loesungTreffer, text: "Der passende Treffer ist „{titel}“." }
+- { id: s.loesungBuch, text: "Buch „{titel}“, Register: {stichwort}, Seite {seite}." }
+- { id: r.s.fuell, text: "„{wort}“ ist ein Füllwort. Damit findest du keine bessere Antwort." }
+- { id: r.s.weit, text: "„{wort}“ ist zu weit. Damit findest du sehr viele Seiten, auch ganz andere." }
+- { id: r.s.neben, text: "„{wort}“ kommt in deiner Frage nicht vor. Die Suche führt dich sonst woandershin." }
+- { id: r.s.fehlt, text: "Ein wichtiges Wort aus deiner Frage fehlt noch." }
+- { id: r.s.anderes, text: "Dieser Treffer geht um dasselbe Tier, aber um eine andere Frage." }
+- { id: r.s.anzeige, text: "Das ist eine Anzeige. Sie will dir etwas verkaufen." }
+- { id: r.s.allgemein, text: "Diese Seite ist zu allgemein. Ob sie deine Frage beantwortet, steht da nicht." }
+- { id: r.s.geschichte, text: "Eine Geschichte erzählt Erfundenes. Für deine Frage brauchst du ein Sachbuch." }
+- { id: r.s.keinStichwort, text: "Im Register dieses Buches steht nichts, das zu deiner Frage passt." }
+- {
+    id: r.s.falscheSeite,
+    text: "Schau im Register nach, welches Wort zu deiner Frage passt, und nimm die Zahl dahinter.",
+  }
+- { id: r.s.unbeantwortet, text: "Triff erst deine Wahl." }
