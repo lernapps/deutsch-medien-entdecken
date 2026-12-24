@@ -1,0 +1,170 @@
+// K-11 Quellen-Check: der Baukasten. Zuerst gebaut in lernapps/deutsch-medien-entdecken (E13, lernapps/apps#1488) nach
+// docs/konzepte/K-11-quellencheck.md im Branch konzepte/deutsch von lernapps/app-templates. Kopien nennen diese Herkunft.
+// Ein Bauplan legt Thema, Quellentyp und je Frage einen Wert fest; `baue` setzt daraus eine erfundene Quelle mit festen
+// Stellen zusammen und weiß, an welchen Stellen jeder Wert zu sehen ist. Quellentypen und Themen sind Daten.
+
+export type Rolle = "kopf" | "autor" | "datum" | "text" | "beleg" | "rand" | "fuss";
+export type FrageId = "wer" | "wann" | "wozu" | "belege";
+export type Wer = "fach" | "ohne" | "unbekannt";
+export type Datum = "neu" | "alt" | "kein";
+export type Wozu = "informieren" | "unterhalten" | "verkaufen" | "ueberzeugen";
+export type Belege = "genannt" | "vage" | "keine";
+export type Urteil = "verlaesslich" | "vorsicht" | "nicht";
+
+export const FRAGEN: FrageId[] = ["wer", "wann", "wozu", "belege"];
+export const WERTE = {
+  wer: ["fach", "ohne", "unbekannt"],
+  wann: ["passt", "alt", "kein"],
+  wozu: ["informieren", "unterhalten", "verkaufen", "ueberzeugen"],
+  belege: ["genannt", "vage", "keine"],
+} as const;
+
+export interface Quellentyp {
+  /** @verbatim */
+  id: string;
+  name: string;
+  adresse: boolean;
+  datumWort: string;
+  impressumWort: string;
+  autorLeer: string;
+  fussLeer: string;
+  stellen: { rolle: string; name: string }[];
+}
+
+export interface Thema {
+  /** @verbatim */
+  id: string;
+  frage: string;
+  zeitkritisch: boolean;
+  /** @verbatim */
+  adresse: string;
+  titelInfo: string;
+  titelSpass: string;
+  titelVerkauf: string;
+  titelMeinung: string;
+  info: string;
+  spass: string;
+  meinung: string;
+  werbung: string;
+  beleg: string;
+  vage: string;
+  fachName: string;
+  fachRolle: string;
+  ohneName: string;
+  ohneRolle: string;
+}
+
+export interface Text {
+  /** @verbatim */
+  id: string;
+  text: string;
+}
+
+export interface Bauplan {
+  typ: string;
+  thema: string;
+  wer: Wer;
+  datum: Datum;
+  wozu: Wozu;
+  belege: Belege;
+}
+
+export interface Stelle {
+  rolle: Rolle;
+  name: string;
+  text: string;
+  werbung?: boolean;
+}
+
+export interface Quelle {
+  plan: Bauplan;
+  frage: string;
+  zeitkritisch: boolean;
+  typName: string;
+  adresse?: string;
+  stellen: Stelle[];
+  werte: Record<FrageId, string>;
+  /** Je Frage die Stellen, an denen der Wert zu sehen ist (die erste ist die Lösung). */
+  orte: Record<FrageId, Rolle[]>;
+  urteil: Urteil;
+}
+
+export const text = (texte: Text[], id: string): string => texte.find((t) => t.id === id)?.text ?? id;
+
+/** Der Wert zu „Wann“: passt das Datum zum Thema? Ein altes Datum ist bei einem festen Thema kein Mangel. */
+export function wannWert(datum: Datum, zeitkritisch: boolean): "passt" | "alt" | "kein" {
+  if (datum === "kein") return "kein";
+  return datum === "alt" && zeitkritisch ? "alt" : "passt";
+}
+
+/** Die feste Regel des Konzepts. „Kein Datum“ ist nie „passt“, also höchstens „mit Vorsicht“. */
+export function urteilAus(w: Record<FrageId, string>): Urteil {
+  if (w.wer === "fach" && w.belege === "genannt" && w.wozu === "informieren" && w.wann === "passt")
+    return "verlaesslich";
+  if (w.belege === "keine" && (w.wer === "unbekannt" || w.wozu === "verkaufen")) return "nicht";
+  return "vorsicht";
+}
+
+export function werteVon(plan: Bauplan, zeitkritisch: boolean): Record<FrageId, string> {
+  return { wer: plan.wer, wann: wannWert(plan.datum, zeitkritisch), wozu: plan.wozu, belege: plan.belege };
+}
+
+export function baue(plan: Bauplan, themen: Thema[], typen: Quellentyp[], texte: Text[]): Quelle {
+  const thema = themen.find((t) => t.id === plan.thema);
+  const typ = typen.find((t) => t.id === plan.typ);
+  if (!thema || !typ) throw new Error(`Bauplan passt nicht zu den Daten: ${plan.thema}/${plan.typ}`);
+  const titel = {
+    informieren: thema.titelInfo,
+    unterhalten: thema.titelSpass,
+    verkaufen: thema.titelVerkauf,
+    ueberzeugen: thema.titelMeinung,
+  }[plan.wozu];
+  const haupt = {
+    informieren: thema.info,
+    unterhalten: thema.spass,
+    verkaufen: thema.info,
+    ueberzeugen: thema.meinung,
+  }[plan.wozu];
+  const person =
+    plan.wer === "fach"
+      ? { name: thema.fachName, rolle: thema.fachRolle }
+      : plan.wer === "ohne"
+        ? { name: thema.ohneName, rolle: thema.ohneRolle }
+        : undefined;
+  const inhalt: Record<Rolle, string> = {
+    kopf: titel,
+    autor: person ? `Von ${person.name}, ${person.rolle}` : typ.autorLeer,
+    datum:
+      plan.datum === "kein" ? text(texte, "fueller.datum") : `${typ.datumWort} ${text(texte, `datum.${plan.datum}`)}`,
+    text: haupt,
+    beleg: plan.belege === "genannt" ? thema.beleg : plan.belege === "vage" ? thema.vage : text(texte, "fueller.beleg"),
+    rand: plan.wozu === "verkaufen" ? thema.werbung : text(texte, "fueller.rand"),
+    fuss: person ? `${typ.impressumWort} ${person.name}, Musterweg 4, Musterstadt` : typ.fussLeer,
+  };
+  const stellen = typ.stellen.map((s): Stelle => {
+    const rolle = s.rolle as Rolle;
+    return {
+      rolle,
+      name: s.name,
+      text: inhalt[rolle],
+      ...(rolle === "rand" && plan.wozu === "verkaufen" ? { werbung: true } : {}),
+    };
+  });
+  const werte = werteVon(plan, thema.zeitkritisch);
+  return {
+    plan,
+    frage: thema.frage,
+    zeitkritisch: thema.zeitkritisch,
+    typName: typ.name,
+    ...(typ.adresse ? { adresse: thema.adresse } : {}),
+    stellen,
+    werte,
+    orte: {
+      wer: ["autor", "fuss"],
+      wann: ["datum"],
+      wozu: plan.wozu === "verkaufen" ? ["rand", "kopf"] : ["text", "kopf"],
+      belege: ["beleg"],
+    },
+    urteil: urteilAus(werte),
+  };
+}

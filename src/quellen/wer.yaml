@@ -1,0 +1,127 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wer steht dahinter?
+description: "Die erste Frage an jede Seite: Wer hat sie gemacht, und kennt sich die Person mit dem Thema aus?"
+competencies: [quellen-pruefen]
+scope: |
+  Die Seite zeigt, wie man bei einer Internetseite fragt, wer dahintersteht: die Autorzeile nennt, wer geschrieben
+  hat; das Impressum nennt, wer für die Seite verantwortlich ist, mit Name und Anschrift. Fachbezug heißt: Die
+  Person hat durch Beruf oder Aufgabe mit dem Thema zu tun. Fehlt jeder Name, ist die Quelle „unbekannt“.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wem glaubst du?
+    blocks:
+      - type: text
+        text: |
+          Du suchst für die Ausstellung: Wie viele Stunden schläft ein Koala? Gleich lernst du, bei jeder Seite
+          zuerst zu fragen: **Wer steht dahinter?** Nach dieser Seite findest du die Antwort an zwei festen Stellen.
+      - type: single-choice
+        id: wem-zuerst
+        text: Zwei Seiten sagen Verschiedenes über Koalas. Was prüfst du zuerst?
+        options:
+          - text: Welche Seite die schöneren Bilder hat
+            correct: false
+            info: Schöne Bilder kann jede Person auf ihre Seite stellen. Sie sagen nichts darüber, wer etwas weiß.
+          - text: Wer die Seiten gemacht hat
+            correct: true
+            info: Wer hinter einer Seite steht, entscheidet mit darüber, ob du ihr trauen kannst.
+          - text: Welche Seite zuerst in der Trefferliste steht
+            correct: false
+            info: Die Reihenfolge sagt nicht, wer sich auskennt. Oben kann auch Werbung stehen.
+          - text: Welche Seite länger ist
+            correct: false
+            info: Ein langer Text kann trotzdem von jemandem stammen, der nichts weiß.
+        explanation: Zuerst fragst du, wer dahintersteht. Danach folgen weitere Fragen.
+  - type: section
+    id: regel
+    title: Zwei Stellen, eine Frage
+    blocks:
+      - type: text
+        text: |
+          Wer eine Seite gemacht hat, steht meist an zwei Stellen. Die **Autorzeile** nennt, wer den Text
+          geschrieben hat. Sie steht oft über dem Text. Das **Impressum** steht oft ganz unten.
+      - type: definition
+        term: Impressum
+        explanation: Die Angaben dazu, wer für eine Seite verantwortlich ist, mit Name und Anschrift.
+      - type: text
+        text: |
+          Ein Name allein reicht nicht. Frag auch: **Kennt sich die Person mit dem Thema aus?** Das nennen wir
+          **Fachbezug**: Sie hat durch ihren Beruf oder ihre Aufgabe damit zu tun.
+      - type: table
+        caption: Was bedeutet das, was du findest?
+        header: [Du findest, Wer?]
+        rows:
+          - ["„Von Dr. Mira Sonnfeld, Tierärztin im Zoo“", Name mit Fachbezug]
+          - ["„Von Herrn Kunze, verkauft Autos“", Name ohne Fachbezug]
+          - ["„Rubrik: Tiere“, kein Impressum", unbekannt]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein Profilname wie „tierfan_77“ ist **kein** Name. Und ein Doktortitel hilft nur, wenn er zum
+              Thema passt: Ein Arzt für Zähne kennt sich nicht automatisch mit Koalas aus.
+  - type: section
+    id: pruefen
+    title: Prüfe die Seite
+    blocks:
+      - type: text
+        text: |
+          Wähle deine Antwort, tippe auf **Stelle zeigen** und dann in der Quelle auf die Stelle, an der du es
+          siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
+      - type: vue-component
+        id: wer-check
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 2
+          aktiv: wer
+          typen: seite,beitrag
+        examples:
+          accepted:
+            - { seed: 1, answer: { wer: { wert: unbekannt, stelle: autor } } }
+          rejected:
+            - { seed: 1, answer: { wer: { wert: fach, stelle: autor } } }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: single-choice
+        id: stelle-suchen
+        text: Du findest keine Autorzeile. Wo suchst du als Nächstes nach einem Namen?
+        options:
+          - text: Im Impressum
+            correct: true
+            info: Das Impressum nennt, wer für die Seite verantwortlich ist. Oft steht es ganz unten.
+          - text: In der Überschrift
+            correct: false
+            info: Die Überschrift nennt das Thema, selten eine verantwortliche Person.
+          - text: In der Werbung am Rand
+            correct: false
+            info: Werbung will etwas verkaufen. Sie sagt nicht, wer die Seite gemacht hat.
+        explanation: Fehlt die Autorzeile, hilft das Impressum.
+      - type: multiple-choice
+        id: fachbezug
+        text: Die Suchfrage heißt „Wie trinkt ein Elefant?“. Wer hat dazu einen Fachbezug?
+        options:
+          - text: Eine Tierpflegerin, die Elefanten im Zoo versorgt
+            correct: true
+            info: Sie erlebt jeden Tag, wie Elefanten trinken.
+          - text: Ein Zahnarzt, der gern Zoos besucht
+            correct: false
+            info: Er besucht Zoos gern. Sein Beruf hat aber mit Elefanten nichts zu tun.
+          - text: Ein Biologe, der im Museum über große Tiere forscht
+            correct: true
+            info: Er beschäftigt sich beruflich mit Tieren wie dem Elefanten.
+          - text: Eine Friseurin mit einem Elefanten als Lieblingstier
+            correct: false
+            info: Ein Lieblingstier macht noch nicht fachkundig.
+        explanation: Fachbezug hat, wer durch Beruf oder Aufgabe mit dem Thema zu tun hat.
+      - type: true-false
+        id: profilname
+        text: "Ein Beitrag steht unter dem Profil „koalafreund99“. Damit weißt du, wer ihn geschrieben hat."
+        answer: false
+        explanation: Ein erfundener Profilname verrät nicht, wer die Person ist und ob sie sich auskennt.
