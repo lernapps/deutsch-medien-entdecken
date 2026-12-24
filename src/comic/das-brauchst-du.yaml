@@ -2,6 +2,8 @@
 title: Das brauchst du
 description: "Kurze Wiederholung: Ort, Zeit, Figuren, Handlungsschritte und Höhepunkt einer Geschichte."
 recap: deutsch/handlung-erschliessen
+recapTitles:
+  deutsch/handlung-erschliessen: Handlung erschließen
 scope: |
   Die Seite wiederholt, was eine Geschichte ausmacht: wo und wann sie spielt, welche Figuren vorkommen, was der Reihe
   nach passiert (Handlungsschritte) und wo die Spannung am größten ist (Höhepunkt).
