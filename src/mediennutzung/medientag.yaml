@@ -1,0 +1,117 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Dein Medientag
+description: "Denk über einen Tag mit Medien nach: was, wie lange, wozu und wie es dir ging."
+competencies: [eigene-mediennutzung]
+scope: |
+  Die Seite hilft, über die eigene Mediennutzung nachzudenken: Medium, Dauer, Zweck und Befinden. Es gibt kein
+  Richtig oder Falsch beim eigenen Tag. Nichts wird gesendet, der Bogen wird nicht gespeichert, und nach Namen, Plattformen oder
+  Uhrzeiten wird nicht gefragt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Beschreiben, nicht bewerten
+    blocks:
+      - type: single-choice
+        id: beschreibung
+        text: In welchem Satz fehlt, wozu das Medium genutzt wurde?
+        options:
+          - text: Ich habe eine halbe Stunde lang am Tablet ein Video angeschaut.
+            correct: true
+            info: Medium und Dauer stehen da, der Zweck fehlt.
+          - text: Ich habe eine halbe Stunde ein Hörspiel gehört, um mich auszuruhen.
+            correct: false
+            info: Der Zweck steht da, um sich auszuruhen.
+          - text: Ich habe zehn Minuten meiner Oma geschrieben, um von der Schule zu erzählen.
+            correct: false
+            info: Der Zweck steht da, um zu erzählen.
+        explanation: Eine genaue Beschreibung nennt Medium, Dauer und Zweck.
+  - type: section
+    id: regel
+    title: Vier Fragen an deinen Tag
+    blocks:
+      - type: text
+        text: |
+          Zu jeder Medienzeit kannst du vier Dinge festhalten: **Welches Medium? Wie lange? Wozu? Wie ging es mir
+          danach?** Daran merkst du, was dir guttut und was nicht.
+      - type: note
+        title: Keine Noten
+        blocks:
+          - type: text
+            text: Lange ist nicht gleich schlecht und kurz nicht gleich gut. Ein Film mit der Familie kann lang sein und guttun.
+  - type: section
+    id: beispieltag
+    title: Mias Tag (ausgedacht)
+    blocks:
+      - type: table
+        caption: Mia schreibt einen Tag auf
+        header: [Medium und Dauer, Wozu, Danach]
+        rows:
+          - ["Video, eine halbe Stunde", Plätzchen backen lernen, gut]
+          - ["Nachrichten, zehn Minuten", mit Oma reden, gut]
+          - ["Spiel, zwei Stunden bis spät", sich unterhalten, müde und gereizt]
+      - type: single-choice
+        id: mia-vorsatz
+        text: Welcher Vorsatz passt zu Mias Tag?
+        options:
+          - text: Nach dem Abendessen stelle ich beim Spielen einen Wecker.
+            correct: true
+            info: Er setzt genau dort an, wo es Mia nicht gut ging.
+          - text: Ich nutze ab morgen gar keine Medien mehr.
+            correct: false
+            info: Das Video und die Nachrichten haben Mia gutgetan.
+          - text: Ich schaue keine Backvideos mehr an.
+            correct: false
+            info: Damit war Mia danach zufrieden.
+        explanation: Nachdenken heißt, genau hinzusehen, was guttut und was nicht.
+      - type: single-choice
+        id: mia-satz
+        text: Welcher Satz beschreibt Mias Tag, ohne ihn nur zu bewerten?
+        options:
+          - text: Am Abend habe ich zwei Stunden gespielt und war danach gereizt.
+            correct: true
+            info: Dauer, Tätigkeit und Befinden stehen da.
+          - text: Mein Abend war total schlecht und völlig sinnlos.
+            correct: false
+            info: Das ist nur ein Urteil. Was Mia getan hat, fehlt.
+          - text: Ich habe wie immer viel zu lange gespielt.
+            correct: false
+            info: „Viel zu lange“ bewertet nur. Dauer und Befinden fehlen.
+        explanation: Erst beschreiben, dann überlegen, was du ändern willst.
+  - type: section
+    id: pruefen
+    title: Dein Tag
+    blocks:
+      - type: vue-component
+        id: mein-tag
+        component: Medientag
+        props:
+          tag: { data: medientag }
+        nojs: |
+          Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **Medium**, **Dauer** (kurz, mittel, lang),
+          **Zweck** und **wie es dir danach ging** (gut, geht so, nicht so gut). Nichts wird gespeichert oder gesendet.
+          Ohne JavaScript kannst du die vier Fragen auf Papier beantworten.
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: true-false
+        id: lang-schlecht
+        text: Wenn du ein Medium lange nutzt, hat es dir sicher nicht gutgetan.
+        answer: false
+        explanation: Die Dauer allein sagt das nicht. Frag dich, wozu du es genutzt hast und wie es dir danach ging.
+      - type: open-task
+        id: was-tut-gut
+        task: "Schreib drei Sätze zu deiner Mediennutzung: Was tut dir gut? Was möchtest du ändern? Was machst du stattdessen? Du musst niemandem zeigen, was du schreibst. Nichts wird gesendet. Dein Text bleibt nur auf diesem Gerät, bis du den Tab schließt."
+        points:
+          - { text: "Du nennst etwas, das dir guttut, und sagst, warum.", source: /mediennutzung/medientag/#regel }
+          - {
+              text: "Du nennst etwas, das du ändern möchtest, oder sagst, warum du nichts ändern willst.",
+              source: /mediennutzung/medientag/#regel,
+            }
+          - {
+              text: "Du schreibst, was du stattdessen oder daneben machen kannst.",
+              source: /mediennutzung/medientag/#regel,
+            }
+        solution: |
+          Ein Beispiel: Mir tut gut, abends ein Hörspiel zu hören, weil ich dabei ruhig werde. Ich möchte nicht mehr
+          beim Essen Videos schauen. Stattdessen erzähle ich am Tisch, was in der Schule los war.

@@ -1,0 +1,48 @@
+# Quellentypen (K-11): Jeder Typ hat dieselben Rollen als Stellen, nur mit anderen Namen. E24 und E28 ergänzen Typen.
+- id: seite
+  name: Internetseite
+  adresse: true
+  datumWort: "Stand:"
+  impressumWort: "Impressum:"
+  autorLeer: "Thema: Tiere"
+  fussLeer: "Datenschutz · Kontaktformular"
+  stellen:
+    - { rolle: kopf, name: Überschrift }
+    - { rolle: autor, name: Autorzeile }
+    - { rolle: datum, name: Datumszeile }
+    - { rolle: text, name: Text }
+    - { rolle: beleg, name: Quellenzeile }
+    - { rolle: rand, name: Seitenrand }
+    - { rolle: fuss, name: Fußzeile }
+- id: beitrag
+  name: Beitrag im Netzwerk „Tierfreunde“
+  adresse: false
+  datumWort: "Gepostet"
+  impressumWort: "Impressum:"
+  autorLeer: "tierfan_77 · 12 Freunde"
+  fussLeer: "Regeln · Hilfe"
+  fussFest: "Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt"
+  stellen:
+    - { rolle: kopf, name: Überschrift }
+    - { rolle: autor, name: Profil }
+    - { rolle: datum, name: Zeitangabe }
+    - { rolle: text, name: Beitrag }
+    - { rolle: beleg, name: Quellenangabe }
+    - { rolle: rand, name: Seitenleiste }
+    - { rolle: fuss, name: Impressum des Netzwerks }
+- id: buch
+  name: Buch
+  adresse: false
+  datumWort: "Erschienen"
+  impressumWort: "Verlag:"
+  autorLeer: "Aus der Reihe „Tiere der Welt“"
+  fussLeer: "Reihe 7, Band 2"
+  fussFest: "Verlag: Wolkenverlag, Beispielplatz 2, Musterstadt"
+  stellen:
+    - { rolle: kopf, name: Umschlag }
+    - { rolle: autor, name: "Über die Person, die es geschrieben hat" }
+    - { rolle: datum, name: Erscheinungsjahr }
+    - { rolle: text, name: Textprobe }
+    - { rolle: beleg, name: Quellenverzeichnis }
+    - { rolle: rand, name: Rückseite }
+    - { rolle: fuss, name: Verlagsangaben }

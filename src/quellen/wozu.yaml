@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wozu ist das geschrieben?
+description: "Die dritte Frage: Will die Seite informieren, unterhalten, verkaufen oder überzeugen?"
+competencies: [quellen-pruefen]
+scope: |
+  Die Seite zeigt vier Zwecke: informieren (Wissen weitergeben), unterhalten (Spaß, Witz), verkaufen (Werbung,
+  Preis, Kaufknopf) und überzeugen (Meinung, „jeder muss …“). Eine Seite kann richtige Sätze enthalten und trotzdem
+  vor allem verkaufen. Der Zweck zeigt sich an Text, Überschrift und Rand.
+blocks:
+  - type: section
+    id: einstieg
+    title: Richtig, aber wozu?
+    blocks:
+      - type: single-choice
+        id: kissen
+        text: "Eine Seite schreibt: „Ein Koala schläft etwa 20 Stunden am Tag. Schlaf wie ein Koala: Kauf unser Kissen für 9,99 €!“ Was will sie vor allem?"
+        options:
+          - text: Dir erklären, wie Koalas schlafen
+            correct: false
+            info: Der Satz über Koalas stimmt. Er steht hier, damit du das Kissen kaufst.
+          - text: Dir ein Kissen verkaufen
+            correct: true
+            info: Preis und Aufforderung zum Kaufen zeigen den Zweck.
+          - text: Dich zum Lachen bringen
+            correct: false
+            info: Es ist kein Witz, sondern ein Angebot mit Preis.
+        explanation: Auch eine Seite mit richtigen Sätzen kann vor allem verkaufen.
+  - type: section
+    id: regel
+    title: Vier Zwecke
+    blocks:
+      - type: table
+        caption: Woran erkennst du den Zweck?
+        header: [Zweck, Signale]
+        rows:
+          - [informieren, "sachliche Sätze, keine Meinung, kein Preis"]
+          - [unterhalten, "Witz, Wortspiel, lustige Geschichte"]
+          - [verkaufen, "Anzeige, Preis, Knopf „In den Warenkorb“"]
+          - [überzeugen, "„Ich finde“, „Alle müssen“, Ausrufe"]
+      - type: text
+        text: |
+          Such den Zweck in Überschrift, Text und am Rand. Frag: **Was soll ich nach dem Lesen tun, wissen oder
+          meinen?**
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: "„Da stehen Fakten, also will die Seite informieren.“ Fakten können Werbung schmücken."
+  - type: section
+    id: pruefen
+    title: Drei Fragen
+    blocks:
+      - type: text
+        text: Jetzt sind es drei Fragen. Achte auf Anzeigen am Rand.
+      - type: vue-component
+        id: wozu-check
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 4
+          aktiv: "wer,wann,wozu"
+          typen: seite,beitrag
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    wer: { wert: ohne, stelle: autor },
+                    wann: { wert: kein, stelle: datum },
+                    wozu: { wert: unterhalten, stelle: text },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    wer: { wert: ohne, stelle: autor },
+                    wann: { wert: kein, stelle: datum },
+                    wozu: { wert: informieren, stelle: text },
+                  },
+              }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: matching
+        id: zweck-saetze
+        text: Welcher Satz verrät welchen Zweck? Achte darauf, was der Satz von dir will.
+        explanation: Auch ein Satz, der nach Wissen klingt, kann verkaufen.
+        pairs:
+          - { left: "„Forscher staunen: Mit unserem Halm trinkst du wie ein Elefant, nur 4,50 €.“", right: verkaufen }
+          - { left: "„Ein Elefant beim Friseur: Rüssel schneiden oder nur föhnen?“", right: unterhalten }
+          - { left: "„Der Elefant saugt Wasser in den Rüssel und spritzt es dann ins Maul.“", right: informieren }
+          - { left: "„Wer Tiere mag, kann gar nicht anders, als Elefanten zu schützen.“", right: überzeugen }
+      - type: single-choice
+        id: grenzfall
+        text: "Eine Zoo-Seite erklärt, wie Elefanten trinken. Am Rand steht eine Anzeige: „Zoo-Karte mit Rabatt – jetzt kaufen!“ Der Text selbst ist sachlich. Was stimmt?"
+        options:
+          - text: Jemand will auch Geld verdienen. Du prüfst genau.
+            correct: true
+            info: Anzeigen sind kein Beweis für Fehler, aber ein Grund, genauer hinzusehen.
+          - text: Wegen der Anzeige ist jeder Satz auf der Seite falsch.
+            correct: false
+            info: Werbung macht Sätze nicht falsch.
+          - text: Die Anzeige hat mit dem Zweck nichts zu tun.
+            correct: false
+            info: Sie zeigen, dass jemand mit der Seite Geld verdienen will.
+        explanation: Anzeigen verraten einen zweiten Zweck. Du liest dann genauer.

@@ -1,0 +1,109 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Bausteine eines Comics
+description: "Panel, Sprechblase, Gedankenblase, Blocktext, Lautmalerei und Bewegungslinien."
+competencies: [comic-und-graphic-novel]
+scope: |
+  Die Seite führt die Fachwörter ein: Panel (ein Bildfeld), Sprechblase (gesprochen), Gedankenblase (gedacht),
+  Blocktext (Erzähltext im Kasten), Lautmalerei (Geräuschwörter wie HATSCHI) und Bewegungslinien.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Kühlschrank niest
+    blocks:
+      - type: text
+        text: "Ella, 10 Jahre alt, schleicht spät am Abend in die Küche. Ihr Abenteuer mit dem Kühlschrank wird dein erster Comic."
+      - type: single-choice
+        id: woran-erkennst
+        text: "In einem Comic steht in großen Buchstaben „HATSCHI!“ neben einem Kühlschrank. Was zeigt das?"
+        options:
+          - text: Ein Geräusch, das du dir beim Lesen vorstellen sollst
+            correct: true
+            info: Die großen Buchstaben machen das Niesen hörbar.
+          - text: Ein Wort, das Ben laut sagt
+            correct: false
+            info: "Dann stünde es in einer Sprechblase mit Spitze zu Ben."
+          - text: Was eine Figur denkt
+            correct: false
+            info: Gedanken stehen in einer Blase. Hier steht das Wort frei im Bild.
+        explanation: Comics zeigen Geräusche mit Wörtern.
+  - type: section
+    id: regel
+    title: Sechs Fachwörter
+    blocks:
+      - type: definition
+        term: Panel
+        explanation: Ein einzelnes Bildfeld eines Comics.
+      - type: table
+        caption: Woran du sie erkennst
+        header: [Fachwort, Erkennen]
+        rows:
+          - [Panel, "ein Bildfeld mit Rahmen"]
+          - [Sprechblase, "Blase mit Spitze zum Mund: gesprochen"]
+          - [Gedankenblase, "Wolke mit kleinen Kreisen: gedacht (auch Denkblase)"]
+          - [Blocktext, "Kasten mit Erzähltext, z. B. „Später …“"]
+          - [Lautmalerei, "Wörter, die wie Geräusche klingen"]
+          - [Bewegungslinien, "Striche, die Bewegung zeigen"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: Gedankenblase und Sprechblase sehen ähnlich aus. Die anderen Figuren hören nur die Sprechblase.
+  - type: section
+    id: pruefen
+    title: Was ist bei der Nummer?
+    blocks:
+      - type: vue-component
+        id: begriffe
+        component: ComicStelle
+        props:
+          begriffe: { data: comicbegriffe }
+          bilder: { data: comicbilder }
+          luecken: { data: comicluecken }
+          meldungen: { data: meldungen }
+          art: begriffe
+        examples:
+          accepted:
+            - { seed: 1, answer: { wahl: block } }
+          rejected:
+            - { seed: 1, answer: { wahl: panel } }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: matching
+        id: was-wohin
+        text: Was schreibst du wohin?
+        explanation: Erzählen, sprechen, denken und Geräusche haben verschiedene Formen.
+        pairs:
+          - { left: "„Drei Tage später.“", right: Blocktext }
+          - { left: "Ben ruft: „Komm her!“", right: Sprechblase }
+          - { left: "Ben überlegt: Ob sie noch wartet?", right: Gedankenblase }
+          - { left: "Eine Tür fällt zu: RUMMS!", right: Lautmalerei }
+      - type: single-choice
+        id: nur-laut
+        text: "In einem Panel steht über Ben eine Gedankenblase: „Ich mag dich.“ Lea antwortet darauf: „Ich dich auch!“ Was stimmt daran nicht?"
+        options:
+          - text: Lea kann Bens Gedanken gar nicht hören.
+            correct: true
+            info: Gedanken hört nur, wer liest. Dafür müsste Ben es aussprechen.
+          - text: Lea müsste auch in einer Gedankenblase antworten.
+            correct: false
+            info: Sie darf sprechen. Das Problem ist, dass sie Bens Gedanken nicht kennen kann.
+          - text: Eine Gedankenblase darf keinen Satz enthalten.
+            correct: false
+            info: In Gedankenblasen stehen oft ganze Sätze.
+        explanation: Die anderen Figuren hören nur, was in Sprechblasen steht.
+      - type: single-choice
+        id: fallen
+        text: "Du willst zeigen, dass ein Glas vom Tisch kippt. Womit machst du die Bewegung sichtbar?"
+        options:
+          - text: Mit Bewegungslinien neben dem Glas
+            correct: true
+            info: Striche zeigen, dass sich das Glas bewegt.
+          - text: Mit einem Blocktext „Kurz darauf“
+            correct: false
+            info: "Der Blocktext erzählt von der Zeit. Er zeigt keine Bewegung."
+          - text: Mit einer Gedankenblase über dem Glas
+            correct: false
+            info: Ein Glas denkt normalerweise nicht, und Bewegung zeigt sie auch nicht.
+        explanation: Bewegungslinien lassen ein stilles Bild bewegt wirken.

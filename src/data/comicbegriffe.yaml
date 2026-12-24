@@ -1,0 +1,15 @@
+# Comic-Begriffe für die Komponente ComicStelle. falsch sagt, woran man den Begriff erkennt.
+- { id: panel, name: Panel, falsch: "Ein Panel ist ein ganzes Bildfeld mit Rahmen." }
+- {
+    id: sprech,
+    name: Sprechblase,
+    falsch: "Eine Sprechblase zeigt, was eine Figur sagt, auch geflüstert. Sie hat eine Spitze zum Mund.",
+  }
+- {
+    id: gedanke,
+    name: Gedankenblase,
+    falsch: "Eine Gedankenblase zeigt, was eine Figur denkt. Kleine Kreise führen zu ihr.",
+  }
+- { id: block, name: Blocktext, falsch: "Der Blocktext steht in einem Kasten und erzählt, zum Beispiel wann oder wo." }
+- { id: laut, name: Lautmalerei, falsch: "Lautmalerei sind Wörter, die wie ein Geräusch klingen." }
+- { id: linien, name: Bewegungslinien, falsch: "Bewegungslinien sind Striche, die zeigen, dass sich etwas bewegt." }

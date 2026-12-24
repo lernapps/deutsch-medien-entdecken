@@ -1,0 +1,86 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Bild und Text zusammen
+description: "Bild und Text können dasselbe sagen, sich ergänzen oder sich widersprechen."
+competencies: [comic-und-graphic-novel]
+scope: |
+  Die Seite zeigt drei Arten, wie Bild und Text zusammenwirken: Sie sagen dasselbe, das Bild ergänzt den Text, oder
+  sie widersprechen sich. Widerspruch kann lustig oder überraschend wirken.
+blocks:
+  - type: section
+    id: einstieg
+    title: Perfekt frisiert?
+    blocks:
+      - type: single-choice
+        id: chaos
+        text: "Ein Bildfeld im Comic (Panel) zeigt ein Kind, dem die Haare wild nach allen Seiten stehen. Darunter steht: „Meine Frisur sitzt perfekt.“ Warum ist das lustig?"
+        options:
+          - text: Weil das Bild genau das zeigt, was im Text steht
+            correct: false
+            info: Schau auf die Haare. Sitzt da etwas?
+          - text: Weil Text und Bild Gegenteiliges sagen
+            correct: true
+            info: Der Widerspruch macht die Stelle komisch.
+          - text: Weil das Bild etwas Neues zum Text ergänzt
+            correct: false
+            info: Das Bild fügt nicht nur etwas hinzu. Es sagt das Gegenteil.
+        explanation: Comics spielen oft damit, dass Text und Bild nicht übereinstimmen.
+  - type: section
+    id: regel
+    title: Drei Arten
+    blocks:
+      - type: table
+        caption: Bild und Text
+        header: [Art, Beispiel]
+        rows:
+          - [dasselbe, "Text „Sie rennt.“, Bild: eine rennende Figur"]
+          - [Bild ergänzt, "Text „Zu spät!“, Bild: ein Bus fährt weg"]
+          - [Widerspruch, "Text „Ich bin ganz mutig.“, Bild: eine Figur unter dem Bett"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: „Das Bild zeigt nur, was der Text sagt.“ Meist steckt im Bild viel mehr, zum Beispiel, wie eine Figur sich fühlt.
+  - type: section
+    id: pruefen
+    title: Schau genau hin
+    blocks:
+      - type: vue-component
+        id: zusammenspiel
+        component: ComicStelle
+        props:
+          begriffe: { data: comicbegriffe }
+          bilder: { data: comicbilder }
+          luecken: { data: comicluecken }
+          meldungen: { data: meldungen }
+          art: zusammenspiel
+        examples:
+          accepted:
+            - { seed: 1, answer: { wahl: widerspricht } }
+          rejected:
+            - { seed: 1, answer: { wahl: ergaenzt } }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: matching
+        id: arten
+        text: Welche Art ist es?
+        explanation: Frag, ob das Bild etwas Neues sagt, dasselbe oder das Gegenteil.
+        pairs:
+          - { left: "Text „Ein großer Hund.“, Bild: ein großer Hund", right: dasselbe }
+          - { left: "Text „Geschafft!“, Bild: ein Kind auf einem Berggipfel", right: Bild ergänzt }
+          - { left: "Text „Ich habe nichts genascht.“, Bild: Schokolade am Mund", right: Widerspruch }
+      - type: single-choice
+        id: gefuehl
+        text: "Eine Figur sagt „Mir geht es gut.“ Im Bild lässt sie die Schultern hängen und schaut zu Boden. Was erfährst du aus dem Bild?"
+        options:
+          - text: Nichts, der Text erklärt alles
+            correct: false
+            info: Die Haltung sagt etwas, das im Text fehlt.
+          - text: Vielleicht geht es ihr in Wahrheit nicht gut
+            correct: true
+            info: Das Bild zeigt das Gefühl und widerspricht dem Satz.
+          - text: Die Figur ist heute sehr zufrieden
+            correct: false
+            info: Hängende Schultern und gesenkter Blick passen nicht zu Zufriedenheit.
+        explanation: Körperhaltung und Blick erzählen mit.

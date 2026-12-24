@@ -1,0 +1,142 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Szene einrichten
+description: "Regieanweisungen sagen, was man hört. So richtest du eine Szene ein und begründest deine Wahl."
+competencies: [hoerspiel]
+scope: |
+  Die Seite zeigt ein kurzes Hörspielskript mit Regieanweisungen in Klammern (Geräusche, Musik, wie gesprochen wird)
+  und wie man eine Szene einrichtet: die Stimmung wählen und jedes Mittel damit begründen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was steht in Klammern?
+    blocks:
+      - type: single-choice
+        id: klammer
+        text: "Im Skript steht: MIA (flüstert): Hörst du das? Was bedeutet „(flüstert)“?"
+        options:
+          - text: Das liest Mia laut vor
+            correct: false
+            info: Es ist eine Anweisung an die Sprecherin, kein Text der Figur.
+          - text: So soll Mia den Satz sprechen
+            correct: true
+            info: Die Regieanweisung sagt, wie man spricht.
+          - text: Mia darf den Satz weglassen
+            correct: false
+            info: Der Satz danach gehört zur Szene.
+        explanation: Regieanweisungen sagen, was man hört und wie man spricht. Sie werden nicht mitgelesen.
+  - type: section
+    id: regel
+    title: Das Skript
+    blocks:
+      - type: text
+        text: |
+          **Nachts in der Ausstellung** (ausgedacht)
+
+          (Stille. Dann: ein Tropfen.)
+          MIA (flüstert): Hörst du das?
+          BEN (zittert): Das kommt aus dem Raum mit den Fischen.
+          (Schritte auf dem Holzboden. Die Musik wird tiefer.)
+          MIA (schnell): Licht an, sofort!
+          (Schalter klickt. Fröhliche Flöte.)
+          BEN (lacht): Nur der Wasserhahn!
+      - type: definition
+        term: Regieanweisung
+        explanation: Ein Hinweis im Skript, meist in Klammern, der sagt, was zu hören ist oder wie jemand spricht.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: Viele Geräusche gleichzeitig machen eine Szene nicht spannender. Jedes Mittel soll zur Stimmung passen.
+  - type: section
+    id: bauen
+    title: Bau die Szene
+    blocks:
+      - type: vue-component
+        id: szene-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen }
+          auswahl: szene-fenster
+          texte:
+            frage: Bring die Zeilen mit den Pfeilen in die richtige Reihenfolge.
+            hoch: Nach oben
+            runter: Nach unten
+            falsch: "Zu früh steht: {karte} – {hinweis}"
+            unbeantwortet: Verschieb die Zeilen, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - { seed: 1, answer: [s1, s2, s3, s4] }
+          rejected:
+            - { seed: 1, answer: [s4, s3, s2, s1] }
+  - type: section
+    id: pruefen
+    title: Warum so?
+    blocks:
+      - type: single-choice
+        id: tropfen
+        text: Warum beginnt die Szene mit Stille und einem einzelnen Tropfen?
+        options:
+          - text: Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist
+            correct: true
+            info: In der Stille fällt ein einzelnes Geräusch besonders auf.
+          - text: Damit man erfährt, wo die Szene spielt, mehr nicht
+            correct: false
+            info: "Ein Tropfen verrät etwas vom Ort, soll aber vor allem gespannt machen."
+          - text: Weil ein Hörspiel immer so anfangen muss
+            correct: false
+            info: Es gibt viele Anfänge. Hier soll es unheimlich beginnen.
+        explanation: Stille schafft Erwartung.
+      - type: multiple-choice
+        id: welche-regie
+        text: "Die Szene soll spannend werden: Ein Kind hört etwas hinter der Tür. Welche Anweisungen passen?"
+        options:
+          - text: "(Schritte, die näher kommen)"
+            correct: true
+            info: Näherkommen erzeugt Erwartung.
+          - text: "(Lautes Türenschlagen, dann ist alles hell und ruhig.)"
+            correct: false
+            info: Wird alles hell und ruhig, ist die Spannung vorbei.
+          - text: "(Herzklopfen wird schneller)"
+            correct: true
+            info: Daran hört man, wie aufgeregt das Kind ist.
+          - text: "(Jemand erzählt gemütlich vom Frühstück.)"
+            correct: false
+            info: Das lenkt von der Tür weg.
+        explanation: Passende Mittel verstärken die Stimmung.
+      - type: single-choice
+        id: aufloesung
+        text: "Stell dir vor, am Ende wird die fröhliche Flöte gestrichen. Nur der Schalter klickt, die tiefe Musik spielt weiter. Wie wirkt der Schluss?"
+        options:
+          - text: Noch immer unheimlich, obwohl Ben lacht.
+            correct: true
+            info: Die tiefe Musik hält die Stimmung fest und widerspricht dem Lachen.
+          - text: Genauso fröhlich wie vorher.
+            correct: false
+            info: Ohne den Wechsel der Musik fehlt die Entwarnung im Ohr.
+          - text: Ganz ohne Stimmung, weil es um ein Licht geht.
+            correct: false
+            info: Musik erzeugt immer eine Stimmung, auch beim Lichtschalten.
+        explanation: Wechselt die Musik nicht, wechselt auch die Stimmung kaum.
+  - type: section
+    id: uebung
+    title: Deine Szene
+    blocks:
+      - type: text
+        text: "Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: Du hast gesucht, geprüft und selbst erzählt."
+      - type: open-task
+        id: eigene-szene
+        task: "Schreib eine kurze Hörspielszene (4 bis 8 Zeilen) zu „Ein Tier in unserer Ausstellung bewegt sich“. Lege vorher die Stimmung fest. Nutze Regieanweisungen."
+        points:
+          - { text: "Figuren stehen vor dem Satz, Regieanweisungen in Klammern.", source: /hoerspiel/szene/#regel }
+          - {
+              text: "Mindestens zwei verschiedene Mittel: zum Beispiel Stimme und Geräusch.",
+              source: /hoerspiel/mittel/#regel,
+            }
+          - {
+              text: "Du sagst in einem Satz, welche Stimmung du wolltest und welches Mittel dabei hilft.",
+              source: /hoerspiel/mittel/#regel,
+            }
+        solution: |
+          Stimmung: unheimlich, am Ende lustig. (Leises Scharren.) LEA (flüstert): Das Modell bewegt sich. BEN (schnell):
+          Unmöglich! (Lautes Klappern.) LEA (lacht): Da sitzt die Schulkatze drin! Das Scharren und das Flüstern machen es
+          unheimlich, das Lachen löst die Spannung.

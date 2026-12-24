@@ -1,0 +1,196 @@
+# Texte der Komponenten für Kinder (K-11, K-02). Platzhalter in {…}.
+- { id: chk.liste, text: "Deine Checkliste" }
+- { id: chk.neu, text: "neu" }
+- { id: chk.hinweis, text: "Woran erkenne ich das?" }
+- { id: q.suchfrage, text: "Deine Suchfrage:" }
+- { id: q.aufgabe, text: "Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle." }
+- { id: q.vergleich, text: "Zwei Quellen zur selben Frage. Welche ist verlässlicher?" }
+- { id: q.vergleichFrage, text: "Verlässlicher ist:" }
+- { id: q.zeigen, text: "Stelle zeigen" }
+- { id: q.tippen, text: "Tippe jetzt in der Quelle auf die Stelle." }
+- { id: q.stelle, text: "Stelle:" }
+- { id: q.keineStelle, text: "noch keine" }
+- { id: q.urteil, text: "Dein Urteil" }
+- { id: q.quelle, text: "Die Quelle" }
+- { id: q.quelleA, text: "Quelle A" }
+- { id: q.quelleB, text: "Quelle B" }
+- { id: q.adresse, text: "Adresse:" }
+- { id: q.kaufen, text: "In den Warenkorb" }
+- { id: q.werbung, text: "Anzeige" }
+- { id: frage.wer, text: "Wer?" }
+- { id: frage.wann, text: "Wann?" }
+- { id: frage.wozu, text: "Wozu?" }
+- { id: frage.belege, text: "Belege?" }
+- { id: wert.wer.fach, text: "Name mit Fachbezug" }
+- { id: wert.wer.ohne, text: "Name ohne Fachbezug" }
+- { id: wert.wer.unbekannt, text: "unbekannt" }
+- { id: wert.wann.passt, text: "passt zum Thema" }
+- { id: wert.wann.alt, text: "zu alt für das Thema" }
+- { id: wert.wann.kein, text: "kein Datum" }
+- { id: wert.wozu.informieren, text: "informieren" }
+- { id: wert.wozu.unterhalten, text: "unterhalten" }
+- { id: wert.wozu.verkaufen, text: "verkaufen" }
+- { id: wert.wozu.ueberzeugen, text: "überzeugen" }
+- { id: wert.belege.genannt, text: "Quellen genannt" }
+- { id: wert.belege.vage, text: "nur „Fachleute sagen“ oder Ähnliches" }
+- { id: wert.belege.keine, text: "keine" }
+- { id: urteil.verlaesslich, text: "✓ verlässlich" }
+- { id: urteil.vorsicht, text: "! mit Vorsicht" }
+- { id: urteil.nicht, text: "✗ nicht verlässlich" }
+- { id: fueller.datum, text: "Teilen · Drucken" }
+- { id: fueller.beleg, text: "Mehr zum Thema: Fotos" }
+- { id: fueller.rand, text: "Weitere Artikel: Tiere im Winter · Nester bauen" }
+- { id: datum.neu, text: "vor 2 Wochen" }
+- { id: datum.alt, text: "vor 6 Jahren" }
+- { id: datum.neu.1, text: "vor 3 Tagen" }
+- { id: datum.neu.2, text: "letzten Monat" }
+- { id: datum.alt.1, text: "vor 9 Jahren" }
+- { id: datum.alt.2, text: "vor 4 Jahren" }
+- { id: vage.1, text: "Das hört man oft." }
+- { id: vage.2, text: "Das sagen viele." }
+# Rückmeldungen: nennen, was nicht passt und wo man nachschaut, nie die Lösung.
+- {
+    id: r.wer.fach,
+    text: "Wer? Du sagst: Name mit Fachbezug. Schau bei „{sAutor}“ nach: Steht dort ein Name? Und was arbeitet die Person – hat das mit der Frage zu tun?",
+  }
+- {
+    id: r.wer.ohne,
+    text: "Wer? Du sagst: Name ohne Fachbezug. Schau bei „{sAutor}“ nach: Steht dort wirklich ein Name? Und hat der Beruf vielleicht doch mit der Frage zu tun?",
+  }
+- {
+    id: r.wer.unbekannt,
+    text: "Wer? Du sagst: unbekannt. Schau bei „{sAutor}“ nach, bei einer Internetseite auch im Impressum: Steht dort wirklich nirgends ein Name?",
+  }
+- {
+    id: r.wann.passt,
+    text: "Wann? Du sagst: passt. Such zuerst das Datum bei „{sDatum}“. Ist es da? Und ändert sich die Antwort auf die Frage mit der Zeit?",
+  }
+- {
+    id: r.wann.alt,
+    text: "Wann? Du sagst: zu alt. Such das Datum bei „{sDatum}“. Frag dich: Kann sich die Antwort auf die Frage in dieser Zeit geändert haben?",
+  }
+- {
+    id: r.wann.kein,
+    text: "Wann? Du sagst: kein Datum. Schau bei „{sDatum}“ und am Anfang und Ende der Quelle noch einmal nach.",
+  }
+- {
+    id: r.wozu.informieren,
+    text: "Wozu? Du sagst: informieren. Lies „{sText}“ und „{sRand}“ noch einmal. Gibt es Kaufknöpfe, Witze oder Sätze wie „Jeder muss …“?",
+  }
+- {
+    id: r.wozu.unterhalten,
+    text: "Wozu? Du sagst: unterhalten. Ist das wirklich ein Witz oder Spaß? Achte auf „{sRand}“ und auf Meinungssätze.",
+  }
+- {
+    id: r.wozu.verkaufen,
+    text: "Wozu? Du sagst: verkaufen. Gibt es wirklich einen Preis, eine Werbung oder einen Kaufknopf?",
+  }
+- {
+    id: r.wozu.ueberzeugen,
+    text: "Wozu? Du sagst: überzeugen. Steht da eine Meinung, die du übernehmen sollst, zum Beispiel „Ich finde …“ oder „Alle müssen …“?",
+  }
+- {
+    id: r.belege.genannt,
+    text: "Belege? Du sagst: Quellen genannt. Schau bei „{sBeleg}“ nach: Steht dort, woher das Wissen kommt – ein Buch, ein Museum, eine Liste?",
+  }
+- {
+    id: r.belege.vage,
+    text: "Belege? Du sagst: nur „Fachleute sagen“. Schau bei „{sBeleg}“ nach: Wird dort eine genaue Quelle genannt, oder gar keine?",
+  }
+- {
+    id: r.belege.keine,
+    text: "Belege? Du sagst: keine. Schau bei „{sBeleg}“ nach: Steht dort wirklich nichts darüber, woher das Wissen kommt?",
+  }
+- {
+    id: r.stelle,
+    text: "{frage} Die Antwort stimmt, aber die Stelle nicht. Zeig die Stelle, an der man das sieht oder wo man danach suchen muss.",
+  }
+- {
+    id: r.urteil.zuGut,
+    text: "Deine Antworten stimmen, das Urteil ist zu gut. „Verlässlich“ braucht alle vier: Name mit Fachbezug, Datum passt, Zweck informieren, Quellen genannt. Schau noch einmal auf {fragen}.",
+  }
+- {
+    id: r.urteil.zuStreng,
+    text: "Deine Antworten stimmen, das Urteil ist zu streng. „Nicht verlässlich“ braucht mehr: drei schlechte Antworten, oder kein Beleg und dazu niemand bekannt oder ein Verkauf.",
+  }
+- {
+    id: r.urteil.mitte,
+    text: "Deine Antworten stimmen, das Urteil noch nicht. Zähl noch einmal: Sind wirklich alle vier gut, oder fehlt Wichtiges?",
+  }
+- {
+    id: r.vergleich.eine,
+    text: "Diese Quellen unterscheiden sich nur in einer Antwort. Stell an beide nacheinander: Wer? Wann? Wozu? Belege?",
+  }
+- {
+    id: r.vergleich.mehr,
+    text: "Vergleich die Quellen Frage für Frage. Besonders schwer wiegt es, wenn Belege fehlen und dazu niemand bekannt ist oder die Seite verkauft.",
+  }
+- { id: r.unbeantwortet, text: "Beantworte jede Frage, zeig die Stelle und urteile." }
+- { id: r.unbeantwortetOhne, text: "Beantworte jede Frage und zeig die Stelle." }
+- { id: r.unbeantwortetVergleich, text: "Wähle Quelle A oder Quelle B." }
+- { id: g.unbekannt, text: "Es steht nirgends ein Name einer Person." }
+- { id: l.urteil, text: "Urteil" }
+- { id: l.stelle, text: "Stelle" }
+# Checkliste (K-02, Modus pruefen an einer simulierten Quelle)
+- { id: c.auftrag, text: "Geh deine Checkliste durch: Ist jede Frage bei dieser Quelle erfüllt?" }
+- { id: c.erfuellt, text: "erfüllt" }
+- { id: c.nicht, text: "nicht erfüllt" }
+- { id: c.zeigen, text: "Wo siehst du das?" }
+- { id: r.c.zuviel, text: "Frage {nr} ist erfüllt. Lies noch einmal genau, was dafür in der Quelle steht: {hinweis}" }
+- { id: r.c.uebersehen, text: "Frage {nr} ist nicht erfüllt. {hinweis}" }
+- { id: r.c.stelle, text: "Bei Frage {nr} stimmt das Urteil, die Stelle aber nicht. {hinweis}" }
+- {
+    id: r.c.unbeantwortet,
+    text: "Entscheide bei jeder Frage: erfüllt oder nicht erfüllt? Zeig bei „nicht erfüllt“ die Stelle.",
+  }
+- { id: c.loesungJa, text: "Frage {nr}: erfüllt." }
+- { id: c.loesungNein, text: "Frage {nr}: nicht erfüllt ({stelle})." }
+- { id: s.frage, text: "Deine Frage:" }
+- { id: s.woerter, text: "Wähle genau drei Suchwörter." }
+- { id: s.feld, text: "Suchfeld:" }
+- { id: s.leer, text: "noch leer" }
+- { id: s.treffer, text: "Die Suche hat vier Treffer. Welcher beantwortet deine Frage?" }
+- { id: s.anzeige, text: "Anzeige" }
+- { id: s.findet, text: "Die Suche findet:" }
+- { id: s.buecher, text: "Welches Buch aus der Bibliothek nimmst du?" }
+- { id: s.inhalt, text: "Inhaltsverzeichnis" }
+- { id: s.register, text: "Register" }
+- { id: s.kein, text: "Dieses Buch hat kein Register." }
+- { id: s.seite, text: "Welche Seite schlägst du auf?" }
+- { id: s.seiteWort, text: "Seite" }
+- { id: s.loesungWoerter, text: "Passende Suchwörter: {woerter}." }
+- { id: s.loesungTreffer, text: "Der passende Treffer ist „{titel}“." }
+- { id: s.loesungBuch, text: "Buch „{titel}“, Register: {stichwort}, Seite {seite}." }
+- { id: r.s.fuell, text: "„{wort}“ ist ein Füllwort. Damit findest du keine bessere Antwort." }
+- { id: r.s.weit, text: "„{wort}“ ist zu weit. Damit findest du sehr viele Seiten, auch ganz andere." }
+- { id: r.s.neben, text: "„{wort}“ führt zu einem Nebenthema. Das willst du gerade nicht wissen." }
+- { id: r.s.eng, text: "„{wort}“ ist zu eng. Damit findest du nur einen kleinen Teil davon." }
+- { id: r.s.fehlt, text: "Ein wichtiges Wort fehlt noch. Was genau willst du wissen?" }
+- { id: r.s.anderes, text: "Dieser Treffer geht um dasselbe Tier, aber um eine andere Frage." }
+- { id: r.s.anzeige, text: "Das ist eine Anzeige. Sie will dir etwas verkaufen." }
+- { id: r.s.allgemein, text: "Diese Seite ist zu allgemein. Ob sie deine Frage beantwortet, steht da nicht." }
+- { id: r.s.geschichte, text: "Eine Geschichte erzählt Erfundenes. Für deine Frage brauchst du ein Sachbuch." }
+- {
+    id: r.s.keinStichwort,
+    text: "Dieses Register führt dich nicht genau zu dem, was du wissen willst. Ein anderes Sachbuch passt besser.",
+  }
+- {
+    id: r.s.falscheSeite,
+    text: "Schau im Register nach, welches Wort zu deiner Frage passt, und nimm die Zahl dahinter.",
+  }
+- { id: r.s.unbeantwortet, text: "Triff erst deine Wahl. Beim Buch gehört eine Seite dazu." }
+- { id: k.frage, text: "Was ist bei Nr. {n}?" }
+- { id: k.zusammen, text: "Wie passen Bild und Text zusammen?" }
+- { id: k.gleich, text: "Sie sagen dasselbe" }
+- { id: k.ergaenzt, text: "Das Bild ergänzt den Text" }
+- { id: k.widerspricht, text: "Sie widersprechen sich" }
+- { id: k.luecke, text: "Was ist zwischen den beiden Panels passiert?" }
+- { id: k.loesungBegriff, text: "Nr. {n}: {name}." }
+- { id: k.loesungBild, text: "{name}. {grund}" }
+- { id: k.gleichFalsch, text: "Vergleich: Steht im Text etwas, das man im Bild nicht sieht, oder umgekehrt?" }
+- { id: k.lueckeFalsch, text: "Vergleich beide Panels: Was hat sich verändert, und was kann das bewirken?" }
+- { id: k.unbeantwortet, text: "Wähle erst eine Antwort." }
+- {
+    id: r.urteil.nochSchlechter,
+    text: "Deine Antworten stimmen, das Urteil ist zu gut. Zähl nach: Fallen drei Antworten schlecht aus? Fehlt ein Beleg, und dazu ist niemand bekannt, oder die Quelle verkauft?",
+  }

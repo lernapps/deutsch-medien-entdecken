@@ -1,0 +1,112 @@
+# Erfundene Quellen (K-11). Alle Namen, Orte und Seiten sind ausgedacht; Adressen enden auf .example.
+# Sachsätze stimmen. Zeitkritisch: Die Antwort ändert sich mit der Zeit.
+- id: koala
+  frage: Wie viele Stunden schläft ein Koala am Tag?
+  zeitkritisch: false
+  adresse: tierwissen.example/koala
+  titelInfo: Der Schlaf der Koalas
+  titelSpass: Koala, der Weltmeister im Dösen
+  titelVerkauf: Koala-Kissen für dein Bett
+  titelMeinung: Koalas sind die besten Tiere!
+  info: "Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie."
+  spass: "Aufstehen, Koala! Nein, danke. 18 bis 22 Stunden Schlaf am Tag machen ihn zum Meister im Dösen."
+  meinung: "Ich finde, niemand schläft so schön wie ein Koala: 18 bis 22 Stunden am Tag. Alle sollten Koalas am liebsten haben!"
+  werbung: "Schlaf wie ein Koala! Das Koala-Kissen jetzt für 9,99 €."
+  beleg: "Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34"
+  vage: "Fachleute sagen das."
+  fachName: Dr. Mira Sonnfeld
+  fachName2: Dr. Ina Moser
+  fachRolle: Tierärztin im Zoo Musterstadt
+  ohneName: Dr. Eva Kurz
+  ohneName2: Dr. Lea Winter
+  ohneRolle: Zahnärztin
+  fachGrund: "Eine Tierärztin im Zoo kennt die Tiere dort."
+  ohneGrund: "Zahnärzte kennen sich mit Zähnen aus, nicht mit dem Schlaf von Koalas."
+- id: spinne
+  frage: Wie viele Beine hat eine Spinne?
+  zeitkritisch: false
+  adresse: krabbelkunde.example/spinnen
+  titelInfo: So ist eine Spinne gebaut
+  titelSpass: Acht Beine, kein Schuhschrank
+  titelVerkauf: Die Spinnenfigur fürs Zimmer
+  titelMeinung: Spinnen verdienen mehr Liebe!
+  info: "Eine Spinne hat acht Beine. Insekten haben dagegen nur sechs."
+  spass: "Eine Spinne braucht acht Schuhe. Zum Glück trägt sie keine."
+  meinung: "Ich meine: Wer acht Beine hat, ist toll. Alle müssen Spinnen mögen!"
+  werbung: "Riesenspinne aus Gummi mit acht Beinen – jetzt bestellen!"
+  beleg: "Quelle: Museum für Naturkunde Musterstadt, Ausstellung „Spinnen“"
+  vage: "Fachleute sagen das."
+  fachName: Karl Feld
+  fachName2: Jonas Reich
+  fachRolle: Biologe am Museum Musterstadt
+  ohneName: Ben Roth
+  ohneName2: Max Adler
+  ohneRolle: hat ein Spinnen-Poster
+  fachGrund: "Ein Biologe im Museum erforscht Tiere."
+  ohneGrund: "Ein Poster zeigt, dass man Spinnen mag, nicht, dass man sie erforscht."
+- id: elefant
+  frage: Wie trinkt ein Elefant?
+  zeitkritisch: false
+  adresse: dickhaeuter.example/trinken
+  titelInfo: Der Rüssel als Werkzeug
+  titelSpass: Der Elefant braucht keine Tasse
+  titelVerkauf: Der Elefanten-Trinkhalm
+  titelMeinung: Elefanten sind klüger als alle!
+  info: "Ein Elefant saugt Wasser in den Rüssel und spritzt es sich dann ins Maul."
+  spass: "Tasse vergessen? Kein Problem. Der Elefant saugt Wasser in den Rüssel und spritzt es sich ins Maul."
+  meinung: "Für mich ist klar: Der Elefant ist das klügste Tier, weil er mit dem Rüssel trinkt. Das muss jeder wissen!"
+  werbung: "Trink wie ein Elefant! Der Riesentrinkhalm für nur 4,50 €."
+  beleg: "Quelle: Zoo Musterstadt, Infotafel am Elefantengehege"
+  vage: "Fachleute sagen das."
+  fachName: Lena Ostrowski
+  fachName2: Aylin Kaya
+  fachRolle: Tierpflegerin bei den Elefanten im Zoo Musterstadt
+  ohneName: Petra Wirth
+  ohneName2: Julia Stein
+  ohneRolle: Hundetrainerin
+  fachGrund: "Eine Pflegerin bei den Elefanten sieht täglich, wie sie trinken."
+  ohneGrund: "Eine Hundetrainerin kennt Hunde, nicht Elefanten."
+- id: oeffnung
+  frage: Wann hat der Zoo Musterstadt heute geöffnet?
+  zeitkritisch: true
+  adresse: zoo-musterstadt-info.example/zeiten
+  titelInfo: Öffnungszeiten im Zoo Musterstadt
+  titelSpass: Wann die Löwen Besuch bekommen
+  titelVerkauf: Karten für den Zoo mit Rabatt
+  titelMeinung: Der Zoo sollte länger offen sein!
+  info: "Der Zoo Musterstadt hat täglich von 9 bis 18 Uhr geöffnet."
+  spass: "Von 9 bis 18 Uhr ist Besuchszeit. Danach wollen die Löwen endlich Feierabend."
+  meinung: "Ich finde, 9 bis 18 Uhr ist viel zu kurz. Der Zoo muss länger offen haben!"
+  werbung: "Zoo-Karte mit 20 % Rabatt – jetzt kaufen!"
+  beleg: "Quelle: Aushang am Eingang des Zoos"
+  vage: "Man sagt das so."
+  fachName: Sara Demir
+  fachName2: Leon Horn
+  fachRolle: arbeitet an der Zookasse
+  ohneName: Tim Sauer
+  ohneName2: Emma Kurt
+  ohneRolle: war einmal im Zoo
+  fachGrund: "Wer an der Kasse arbeitet, kennt die Öffnungszeiten."
+  ohneGrund: "Ein Besuch macht niemanden zur Stelle für Öffnungszeiten."
+- id: kaninchen
+  frage: Wie schwer ist das schwerste Kaninchen im Tierpark Musterstadt?
+  zeitkritisch: true
+  adresse: tierpark-news.example/kaninchen
+  titelInfo: Das schwerste Kaninchen im Tierpark
+  titelSpass: Ein Kaninchen wie ein Sack Kartoffeln
+  titelVerkauf: Futter für Riesenkaninchen
+  titelMeinung: Riesenkaninchen sind die Allerbesten!
+  info: "Im Tierpark Musterstadt wiegt das schwerste Kaninchen 7 Kilogramm."
+  spass: "7 Kilogramm Kaninchen! Beim Hochheben ächzt sogar der Tierpfleger."
+  meinung: "Für mich steht fest: Bei 7 Kilogramm ist Bello das beste Kaninchen der Welt!"
+  werbung: "Kraftfutter für Riesenkaninchen – 5 kg im Sonderangebot!"
+  beleg: "Quelle: Wiegeliste des Tierparks Musterstadt"
+  vage: "Fachleute sagen das."
+  fachName: Paul Brandt
+  fachName2: Omar Said
+  fachRolle: Tierpfleger im Tierpark Musterstadt
+  ohneName: Nina Alt
+  ohneName2: Clara Vogt
+  ohneRolle: schreibt Pferdebücher
+  fachGrund: "Ein Tierpfleger wiegt und versorgt die Tiere."
+  ohneGrund: "Bücher über Pferde sagen nichts über das Gewicht eines Kaninchens."

@@ -1,0 +1,41 @@
+# Zwei Panels und was dazwischen passiert sein muss. Die erste Antwort ist richtig, die Komponente mischt.
+- id: glas
+  vorher: "Panel 1: Ein volles Glas steht am Rand des Tisches, eine Katze sitzt daneben."
+  nachher: "Panel 2: Auf dem Boden liegen Scherben in einer Pfütze, die Katze schaut hinunter."
+  antworten:
+    [
+      "Die Katze hat das Glas angestoßen, und es ist gefallen.",
+      "Jemand hat das Glas ausgetrunken und weggestellt.",
+      "Die Katze hat das Glas nur angeschaut und ist gegangen.",
+      "Jemand hat neues Wasser ins Glas gefüllt.",
+    ]
+- id: ball
+  vorher: "Panel 1: Ein Kind schießt einen Ball in Richtung eines Fensters."
+  nachher: "Panel 2: Im Fenster ist ein Loch, das Kind hält sich die Hand vor den Mund."
+  antworten:
+    [
+      "Der Ball hat die Scheibe getroffen.",
+      "Der Ball ist knapp am Fenster vorbeigeflogen.",
+      "Das Kind hat vorher das Fenster geöffnet.",
+      "Der Wind hat das Fenster zugeschlagen, der Ball lag still.",
+    ]
+- id: kuchen
+  vorher: "Panel 1: Ein ganzer Kuchen steht auf dem Tisch, darunter sitzt ein Hund."
+  nachher: "Panel 2: Der Teller ist leer, der Hund hat Sahne an der Nase."
+  antworten:
+    [
+      "Der Hund ist hochgesprungen und hat den Kuchen gefressen.",
+      "Jemand hat den Kuchen in den Kühlschrank gestellt.",
+      "Die Familie hat alles aufgegessen, der Hund bekam nichts.",
+      "Der Hund hat nur kurz am Teller geschnuppert.",
+    ]
+- id: pflanze
+  vorher: "Panel 1: Ein Kern fällt in einen Topf mit Erde."
+  nachher: "Panel 2: Aus dem Topf wächst eine hohe Sonnenblume, daneben steht eine Gießkanne."
+  antworten:
+    [
+      "Wochen sind vergangen, und jemand hat gegossen.",
+      "Jemand hat die Blume gerade eben eingepflanzt.",
+      "Ein Vogel hat den Kern aus dem Topf geholt.",
+      "Die Blume ist in wenigen Minuten gewachsen.",
+    ]

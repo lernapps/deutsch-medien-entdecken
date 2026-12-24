@@ -1,0 +1,102 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: In der Bibliothek
+description: "Mit dem richtigen Buch, dem Inhaltsverzeichnis und dem Register findest du die Seite."
+competencies: [recherchieren]
+scope: |
+  Die Seite zeigt, wie man in der Bibliothek sucht: ein Sachbuch zum Thema wählen (keine Geschichte), im
+  Inhaltsverzeichnis die Kapitel ansehen und im Register nach dem Stichwort nachschlagen, um die Seite zu finden.
+blocks:
+  - type: section
+    id: einstieg
+    title: Welches Buch?
+    blocks:
+      - type: single-choice
+        id: welches-buch
+        text: "Du willst wissen, wie ein Pinguin seine Eier warm hält. Zwei Sachbücher: In „Vögel der Welt“ steht im Register nur „Pinguin 30“. In „Pinguine im Eis“ steht im Inhalt das Kapitel „Brüten“. Welches nimmst du zuerst?"
+        options:
+          - text: "„Vögel der Welt“, weil es mehr Vögel enthält"
+            correct: false
+            info: Mehr Vögel heißt oft weniger über jeden einzelnen.
+          - text: "„Pinguine im Eis“, weil ein Kapitel zu deiner Frage passt"
+            correct: true
+            info: Beim Brüten geht es um die Eier.
+          - text: Egal, denn beide sind Sachbücher
+            correct: false
+            info: Schau ins Inhaltsverzeichnis und ins Register, ehe du wählst.
+        explanation: Inhaltsverzeichnis und Register zeigen, welches Buch deine Frage beantwortet.
+  - type: section
+    id: regel
+    title: Inhalt und Register
+    blocks:
+      - type: definition
+        term: Sachbuch
+        explanation: Ein Buch, das Tatsachen erklärt. Es erzählt keine erfundene Geschichte.
+      - type: definition
+        term: Inhaltsverzeichnis
+        explanation: Liste der Kapitel am Anfang eines Buches, mit den Seitenzahlen.
+      - type: definition
+        term: Register
+        explanation: Liste wichtiger Wörter am Ende eines Sachbuches, nach dem Alphabet, mit den Seiten, auf denen sie vorkommen.
+      - type: table
+        caption: Was hilft wobei?
+        header: [Du willst, Du schaust]
+        rows:
+          - ["wissen, worum ein Buch geht", ins Inhaltsverzeichnis]
+          - [eine bestimmte Sache finden, ins Register]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: Das ganze Buch von vorn zu lesen, um eine einzige Angabe zu finden. Das Register führt dich direkt hin.
+  - type: section
+    id: pruefen
+    title: Jetzt schlägst du nach
+    blocks:
+      - type: text
+        text: Nimm das passende Buch, schau ins Register und wähle die Seite.
+      - type: vue-component
+        id: buch-wahl
+        component: SuchSimulation
+        props:
+          themen: { data: suchthemen }
+          meldungen: { data: meldungen }
+          art: bibliothek
+        examples:
+          accepted:
+            - { seed: 1, answer: { buch: richtig, seite: 34 } }
+          rejected:
+            - { seed: 1, answer: { buch: allgemein, seite: 8 } }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: multiple-choice
+        id: was-im-register
+        text: Welche Aussagen stimmen?
+        options:
+          - text: Im Register stehen Wörter nach dem Alphabet.
+            correct: true
+            info: So findest du ein Wort schnell.
+          - text: Das Register steht meist am Ende des Buches.
+            correct: true
+            info: Dort liegen die Stichwörter mit Seitenzahlen.
+          - text: Jede Geschichte hat ein Register.
+            correct: false
+            info: Geschichten haben meist keines.
+          - text: Die Seitenzahl im Register zeigt, wie viele Seiten das Buch hat.
+            correct: false
+            info: Sie zeigt, auf welcher Seite das Wort vorkommt.
+        explanation: Register führen dich über ein Wort zur Seite.
+      - type: open-task
+        id: suchplan
+        task: "Du sollst für die Ausstellung herausfinden, wie lange ein Elefant am Tag frisst. Schreib deinen Suchplan: Suchwörter, was du bei den Treffern beachtest, und wie du in einem Buch nachschlägst."
+        points:
+          - { text: "Die Suchwörter nennen Tier und Sache, ohne Füllwörter.", source: /recherchieren/suchen/#regel }
+          - {
+              text: "Du sagst, woran du Anzeigen oder unpassende Treffer erkennst.",
+              source: /recherchieren/suchen/#regel,
+            }
+          - { text: "Du schlägst im Register eines Sachbuches nach.", source: /recherchieren/bibliothek/#regel }
+        solution: |
+          Ich suche mit „Elefant fressen Stunden“. Bei den Treffern lese ich Titel und Vorschau und übergehe die
+          Anzeige. In der Bibliothek nehme ich ein Sachbuch über Elefanten und suche im Register unter „Futter“.

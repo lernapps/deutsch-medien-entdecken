@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wer steht dahinter?
+description: "Die erste Frage an jede Seite: Wer hat sie gemacht, und kennt sich die Person mit dem Thema aus?"
+competencies: [quellen-pruefen]
+scope: |
+  Die Seite zeigt, wie man bei einer Internetseite fragt, wer dahintersteht: die Autorzeile nennt, wer geschrieben
+  hat; das Impressum nennt, wer für die Seite verantwortlich ist, mit Name und Anschrift. Fachbezug heißt: Die
+  Person hat durch Beruf oder Aufgabe mit dem Thema zu tun. Fehlt jeder Name, ist die Quelle „unbekannt“.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wem glaubst du?
+    blocks:
+      - type: text
+        text: |
+          Du suchst für die Ausstellung: Wie viele Stunden schläft ein Koala? Zwei Seiten sagen Verschiedenes.
+      - type: single-choice
+        id: wem-zuerst
+        text: Zwei Seiten passen zu deiner Frage, sagen aber Verschiedenes über Koalas. Was prüfst du jetzt?
+        options:
+          - text: Welche Seite mehr Zahlen nennt
+            correct: false
+            info: Zahlen wirken genau. Sie können trotzdem falsch sein oder von jemandem stammen, der nichts weiß.
+          - text: Welche Seite neuer aussieht
+            correct: false
+            info: Ein neues Aussehen kann jede Person ihrer Seite geben.
+          - text: Wer die Seiten gemacht hat
+            correct: true
+            info: Davon hängt ab, ob du ihr trauen kannst.
+          - text: Welche Seite deine Freundin empfohlen hat
+            correct: false
+            info: Deine Freundin meint es gut. Ob sie sich mit Koalas auskennt oder die Seite geprüft hat, weißt du damit nicht.
+        explanation: Passt eine Seite zu deiner Frage, fragst du, wer dahintersteht.
+  - type: section
+    id: regel
+    title: Zwei Stellen, eine Frage
+    blocks:
+      - type: text
+        text: |
+          Wer hinter einer Seite steckt, steht meist an zwei Stellen. Die **Autorzeile** nennt, wer den Text
+          geschrieben hat, und oft auch den Beruf. Sie steht oft über dem Text. Das **Impressum** steht oft ganz unten, oder unten führt ein Link dorthin.
+      - type: definition
+        term: Fachbezug
+        explanation: Ein Name allein reicht nicht. Die Person muss durch Beruf oder Aufgabe mit dem Thema zu tun haben.
+      - type: definition
+        term: Impressum
+        explanation: Die Angaben dazu, wer für eine Seite verantwortlich ist, mit Name und Anschrift.
+      - type: text
+        text: |
+          In einem **Netzwerk** schreiben viele Menschen kurze **Beiträge**. Wer schreibt, steht beim **Profil**
+          (seiner Visitenkarte). Das Impressum des Netzwerks nennt nur die Firma, die das Netzwerk betreibt. Eine
+          Firma heißt oft GmbH.
+      - type: table
+        caption: Was bedeutet das, was du findest?
+        header: [Du findest, Wer?]
+        rows:
+          - ["„Von Dr. Anke Brück, Tierärztin im Zoo“", Name mit Fachbezug]
+          - ["„Von Herrn Ott, verkauft Autos“", Name ohne Fachbezug]
+          - ["„Thema: Tiere“, unten nur „Datenschutz“, kein Impressum", unbekannt]
+          - ["Beitrag: nur das Profil „tierfan_77“", unbekannt]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein Profilname wie „tierfan_77“ ist **kein** Name. Und ein Doktortitel hilft nur, wenn er zum
+              Thema passt: Ein Arzt für Augen kennt sich nicht automatisch mit Koalas aus.
+  - type: section
+    id: pruefen
+    title: Prüfe die Seite
+    blocks:
+      - type: text
+        text: |
+          Wähle deine Antwort, tippe auf **Stelle zeigen** und dann in der Quelle auf die Stelle, an der du es
+          siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
+      - type: vue-component
+        id: wer-check
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 2
+          aktiv: wer
+          typen: seite,beitrag
+        examples:
+          accepted:
+            - { seed: 1, answer: { wer: { wert: fach, stelle: autor } } }
+          rejected:
+            - { seed: 1, answer: { wer: { wert: ohne, stelle: autor } } }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: single-choice
+        id: stelle-suchen
+        text: Auf einer Internetseite findest du keine Autorzeile. Wo suchst du als Nächstes nach einem Namen?
+        options:
+          - text: Im Impressum
+            correct: true
+            info: Es nennt, wer verantwortlich ist.
+          - text: In der Überschrift
+            correct: false
+            info: Sie sagt, worum es geht, nicht wer die Seite macht.
+          - text: In der Werbung am Rand
+            correct: false
+            info: Werbung will etwas verkaufen.
+        explanation: Fehlt die Autorzeile, hilft das Impressum.
+      - type: multiple-choice
+        id: fachbezug
+        text: Karl Feld ist Biologe im Museum und forscht über Spinnen. Für welche Suchfragen hat er Fachbezug?
+        options:
+          - text: Wie spinnt eine Spinne ihr Netz?
+            correct: true
+            info: Das gehört zu seinem Beruf, er forscht über Spinnen.
+          - text: Wie viele Augen haben Spinnen?
+            correct: true
+            info: Das gehört zu seinem Beruf, er forscht über Spinnen.
+          - text: Wann hat der Zoo heute geöffnet?
+            correct: false
+            info: Öffnungszeiten haben mit seiner Forschung nichts zu tun. Dafür fragst du den Zoo.
+          - text: Wie pflegt man ein krankes Pferd?
+            correct: false
+            info: Er ist Biologe, aber für Spinnen. Ein Beruf passt nicht zu jedem Tier.
+        explanation: Fachbezug hängt am Thema der Frage, nicht nur an einem Beruf.
+      - type: single-choice
+        id: dr-koala
+        text: "Ein Beitrag steht unter dem Profil „Dr_Koala“, das 5000 Freunde hat. Darunter steht: „Ich liebe Koalas!“ Was davon zeigt, dass sich die Person mit Koalas auskennt?"
+        options:
+          - text: Das „Dr“ im Profilnamen
+            correct: false
+            info: Einen Profilnamen kann sich jeder aussuchen. Und ein Doktor kann ein Zahnarzt sein.
+          - text: Die 5000 Freunde
+            correct: false
+            info: Viele Freunde heißt nur, dass viele den Beitrag sehen.
+          - text: Weder Name noch Freunde noch Liebe zu Koalas
+            correct: true
+            info: Keine dieser Angaben zeigt, was jemand gelernt hat.
+          - text: Dass die Person Koalas liebt
+            correct: false
+            info: Lieben kann man Koalas auch, ohne viel über sie zu wissen.
+        explanation: Fachbezug zeigt sich am Beruf oder an der Aufgabe, nicht an Profilname oder Beliebtheit.
+      - type: single-choice
+        id: netzwerk-impressum
+        text: "Mia liest im Netzwerk einen Beitrag. Ganz unten steht: „Impressum: Tierfreunde GmbH“. Mia sagt: „Dann hat die GmbH den Beitrag geschrieben.“ Was stimmt?"
+        options:
+          - text: Die GmbH betreibt das Netzwerk. Wer den Beitrag schrieb, steht beim Profil.
+            correct: true
+            info: Es nennt den Betreiber, nicht die Person, die schreibt.
+          - text: Die GmbH hat den Beitrag geschrieben, denn ihr Name steht unter ihm.
+            correct: false
+            info: Es steht unter allen Beiträgen, egal wer schreibt.
+          - text: Die GmbH hat den Beitrag geprüft, also stimmt, was darin steht.
+            correct: false
+            info: Ein Impressum sagt nicht, dass der Betreiber einen Beitrag geprüft hat.
+        explanation: Bei Beiträgen suchst du zuerst beim Profil, wer schreibt.

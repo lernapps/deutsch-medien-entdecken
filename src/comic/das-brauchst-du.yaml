@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du
+description: "Kurze Wiederholung: Ort, Zeit, Figuren, Handlungsschritte und Höhepunkt einer Geschichte."
+recap: deutsch/handlung-erschliessen
+recapTitles:
+  deutsch/handlung-erschliessen: Handlung erschließen
+scope: |
+  Die Seite wiederholt, was eine Geschichte ausmacht: wo und wann sie spielt, welche Figuren vorkommen, was der Reihe
+  nach passiert (Handlungsschritte) und wo die Spannung am größten ist (Höhepunkt).
+blocks:
+  - type: text
+    text: |
+      Comics erzählen Geschichten. Dafür brauchst du fünf Fragen, die du von Erzählungen kennst.
+      Mehr dazu: [Handlung erschließen](https://lernapps.net/apps/map/deutsch/c/handlung-erschliessen/).
+  - type: table
+    caption: Fünf Fragen an jede Geschichte
+    header: [Frage, Beispiel]
+    rows:
+      - ["Wo spielt sie? (Ort)", in der Küche]
+      - ["Wann spielt sie? (Zeit)", spät am Abend]
+      - ["Wer kommt vor? (Figuren)", "Ella, 10 Jahre alt, und ein Kühlschrank"]
+      - ["Was passiert der Reihe nach? (Handlungsschritte)", "Ella hat Hunger, öffnet die Tür, der Kühlschrank niest"]
+      - ["Wo ist es am spannendsten? (Höhepunkt)", "der Joghurt fliegt durch die Luft"]
+  - type: note
+    title: Merke
+    blocks:
+      - type: text
+        text: Im Comic stehen Ort, Zeit und Figuren oft nur im Bild. Schau genau hin, nicht nur auf den Text.
+  - type: single-choice
+    id: hoehepunkt
+    text: "Ein Kind baut eine Sandburg, eine Welle kommt, die Burg stürzt fast ein, das Kind gräbt schnell einen Graben. Wo ist es am spannendsten?"
+    options:
+      - text: Als das Kind zu bauen beginnt
+        correct: false
+        info: Das ist der Anfang. Da ist noch nichts in Gefahr.
+      - text: Als die Welle kommt und die Burg fast einstürzt
+        correct: true
+        info: Hier steht am meisten auf dem Spiel.
+      - text: Als der Graben fertig ist
+        correct: false
+        info: Danach löst sich die Spannung schon.
+    explanation: Der Höhepunkt ist die spannendste Stelle.

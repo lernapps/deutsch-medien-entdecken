@@ -1,0 +1,84 @@
+# Runden für die Komponente Ordnen: Panels einer erfundenen Bildgeschichte, als Sätze beschrieben.
+- id: kuehlschrank
+  auftrag: Die Panels einer kurzen Bildgeschichte sind durcheinander.
+  saetze:
+    - {
+        id: k1,
+        text: "Blocktext: „Spät am Abend.“ Ella schleicht in die Küche.",
+        platz: 1,
+        hinweis: "Wo beginnt die Geschichte? Such den Erzähltext mit der Zeit.",
+      }
+    - {
+        id: k2,
+        text: "Gedankenblase über Ella: „Ein Joghurt wäre jetzt gut.“",
+        platz: 2,
+        hinweis: "Ella denkt an den Joghurt. Ist sie da schon am Kühlschrank?",
+      }
+    - { id: k3, text: "Ella zieht an der Tür des Kühlschranks.", platz: 3, hinweis: "Erst der Gedanke, dann die Tat." }
+    - {
+        id: k4,
+        text: "„HATSCHI!“ Der Kühlschrank wackelt, ein Joghurt fliegt heraus.",
+        platz: 4,
+        hinweis: "Der Kühlschrank niest erst, wenn die Tür offen ist.",
+      }
+    - {
+        id: k5,
+        text: "Sprechblase: „Gesundheit!“, sagt Ella und fängt den Joghurt auf.",
+        platz: 5,
+        hinweis: "„Gesundheit“ sagt man nach einem Niesen.",
+      }
+- id: drachen
+  auftrag: Diese Geschichte ist durcheinander.
+  saetze:
+    - {
+        id: d1,
+        text: "Blocktext: „Am ersten Herbsttag.“ Ben baut einen Drachen.",
+        platz: 1,
+        hinweis: "Zuerst muss der Drachen da sein.",
+      }
+    - { id: d2, text: "Ben läuft mit dem Drachen auf die Wiese.", platz: 2, hinweis: "Fliegen kann er erst draußen." }
+    - {
+        id: d3,
+        text: "„WUSCH!“ Ein Windstoß hebt den Drachen hoch.",
+        platz: 3,
+        hinweis: "Der Wind kommt, wenn Ben schon draußen ist.",
+      }
+    - {
+        id: d4,
+        text: "Die Schnur reißt. Gedankenblase: „Oh nein!“",
+        platz: 4,
+        hinweis: "Die Schnur reißt erst, wenn der Drachen in der Luft ist.",
+      }
+    - {
+        id: d5,
+        text: "Ben klettert auf den Zaun und holt den Drachen zurück.",
+        platz: 5,
+        hinweis: "Zurückholen muss man nur, was weg ist.",
+      }
+- id: szene-fenster
+  auftrag: "Hörspiel: Die Zeilen einer Szene sind durcheinander."
+  saetze:
+    - {
+        id: s1,
+        text: "(Leise Musik. Regen am Fenster.) LEA liest ruhig vor.",
+        platz: 1,
+        hinweis: "Die Szene soll ruhig beginnen.",
+      }
+    - {
+        id: s2,
+        text: "(Ein lautes Klopfen. Die Musik bricht ab.) LEA (flüstert): Wer ist da?",
+        platz: 2,
+        hinweis: "Unheimlich wird es erst nach der Ruhe.",
+      }
+    - {
+        id: s3,
+        text: "(Langsame Schritte. Die Tür knarrt.) BEN (zittert): Mach nicht auf!",
+        platz: 3,
+        hinweis: "Wer warnt, hat das Klopfen schon gehört.",
+      }
+    - {
+        id: s4,
+        text: "(Miauen.) LEA (lacht): Es ist nur die Katze vom Hausmeister!",
+        platz: 4,
+        hinweis: "Die Auflösung kommt nach der Warnung.",
+      }

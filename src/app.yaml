@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/texte-medien
+title: Medien entdecken
+intro: |
+  Die Klasse baut eine Ausstellung: **Rekorde der Tierwelt**. Dafür suchst du Informationen, prüfst, ob du ihnen
+  trauen kannst, denkst über deine eigene Mediennutzung nach und schaust dir an, wie Comic und Hörspiel erzählen. Alle Seiten, Namen und Anbieter hier sind
+  ausgedacht. Die App will nicht wissen, wer du bist, und sendet nichts. Was du über dich notierst, bleibt bei dir.
+languages: [de]
+chapters: [recherchieren, quellen, mediennutzung, comic, hoerspiel]
+scope:
+  text: |
+    Die App übt: recherchieren mit Suchmaschine und Bibliothek, Quellen mit vier Fragen prüfen (Wer? Wann? Wozu?
+    Belege?), die eigene Mediennutzung beschreiben, Comic und Hörspiel untersuchen. Alle Quellen, Personen und Orte
+    sind erfunden.
+  out:
+    - Infografiken, Referate und Privatsphäre im Netz
+    - Schnitt und Ton im Film
+    - Falschmeldungen, Quellenangaben und Algorithmen

@@ -1,0 +1,121 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Woher weiß man das?
+description: "Die vierte Frage: Nennt die Seite, woher ihr Wissen kommt?"
+competencies: [quellen-pruefen]
+scope: |
+  Die Seite zeigt Belege: eine Quellenangabe nennt, woher das Wissen kommt (Buch, Museum, Liste, Messung).
+  „Fachleute sagen“ oder „man sagt“ ist kein Beleg, weil niemand genannt ist, den man prüfen kann. Ohne jede
+  Angabe fehlt der Beleg.
+blocks:
+  - type: section
+    id: einstieg
+    title: Nachprüfbar?
+    blocks:
+      - type: single-choice
+        id: nachpruefen
+        text: Welche Angabe kannst du selbst nachprüfen?
+        options:
+          - text: "„Forscher haben das herausgefunden.“"
+            correct: false
+            info: Welche Forscher? Du kannst nirgends nachsehen.
+          - text: "„Das steht überall im Internet.“"
+            correct: false
+            info: Vieles steht oft im Netz und ist trotzdem falsch. Du hast keine Stelle.
+          - text: "„Quelle: Buch ‚Beuteltiere‘, Wolkenverlag, Seite 34“"
+            correct: true
+            info: Du kannst das Buch holen und Seite 34 lesen.
+          - text: "„Alle wissen das.“"
+            correct: false
+            info: Damit nennt niemand eine Stelle zum Nachsehen.
+        explanation: Ein Beleg sagt, wo du nachsehen kannst.
+  - type: section
+    id: regel
+    title: Ein Beleg nennt die Stelle
+    blocks:
+      - type: text
+        text: |
+          Die vierte Frage heißt **Belege?** Ein **Beleg** sagt, woher das Wissen kommt, so genau, dass du nachsehen
+          kannst: ein Buch mit Seite, ein Museum, eine Liste.
+      - type: definition
+        term: Beleg
+        explanation: Eine Angabe, mit der man nachprüfen kann, woher ein Wissen kommt.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: "„Fachleute sagen das“ klingt gut, ist aber kein Beleg: Du weißt nicht, wer das war."
+  - type: section
+    id: pruefen
+    title: Vier Fragen
+    blocks:
+      - type: text
+        text: Jetzt prüfst du alle vier Fragen. Such die Quellenzeile.
+      - type: vue-component
+        id: belege-check
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 5
+          aktiv: "wer,wann,wozu,belege"
+          typen: seite,beitrag
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    wer: { wert: ohne, stelle: autor },
+                    wann: { wert: kein, stelle: datum },
+                    wozu: { wert: unterhalten, stelle: text },
+                    belege: { wert: keine, stelle: beleg },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    wer: { wert: ohne, stelle: autor },
+                    wann: { wert: kein, stelle: datum },
+                    wozu: { wert: informieren, stelle: text },
+                    belege: { wert: keine, stelle: beleg },
+                  },
+              }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: multiple-choice
+        id: welche-belege
+        text: Welche Angaben kannst du nachprüfen?
+        options:
+          - text: "„Wiegeliste des Tierparks Musterstadt, März“"
+            correct: true
+            info: Man kann im Tierpark nach dieser Liste fragen.
+          - text: "„Laut einem Buch“"
+            correct: false
+            info: Welches Buch, welche Seite? So kannst du nicht nachsehen.
+          - text: "„Infotafel am Elefantengehege, Zoo Musterstadt“"
+            correct: true
+            info: Die Tafel kann man selbst ansehen.
+          - text: "„Quelle: Internet“"
+            correct: false
+            info: Das Internet ist keine Stelle. Welche Seite ist gemeint?
+        explanation: Ein Beleg nennt eine Stelle, die man finden kann.
+      - type: single-choice
+        id: zwei-fachleute
+        text: "Eine Tierärztin schreibt auf ihrer Seite über Koalas, nennt aber keine Quelle. Wie ist das bei „Belege?“"
+        options:
+          - text: keine
+            correct: true
+            info: Ihr Fachbezug zählt bei „Wer?“. Bei „Belege?“ fragst du nur nach einer Quelle.
+          - text: genannt, weil sie Tierärztin ist
+            correct: false
+            info: Das ist die Frage „Wer?“. Ein Beruf ist keine Quellenangabe.
+          - text: nur „Fachleute sagen“
+            correct: false
+            info: Sie verweist auch nicht auf Fachleute. Es steht gar nichts da.
+        explanation: Jede Frage wird für sich beantwortet.

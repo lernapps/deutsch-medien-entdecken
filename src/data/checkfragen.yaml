@@ -1,0 +1,37 @@
+# K-02: die wachsende Checkliste (E13). kapitel ist hier eine steigende Stufe: Frage 1 aus Kapitel 1, die Fragen 2 bis 5
+# wachsen in Kapitel 2 Seite für Seite (offener Punkt 2 der Beschreibung).
+- {
+    id: treffer,
+    nr: 1,
+    kapitel: 1,
+    text: "Passt der Treffer zu meiner Suchfrage?",
+    hinweis: "Lies Titel und Vorschau: Steht dort etwas zu deiner Frage?",
+  }
+- {
+    id: wer,
+    nr: 2,
+    kapitel: 2,
+    text: "Wer? Weiß ich, wer dahintersteht, und kennt er sich aus?",
+    hinweis: "Suche die Autorzeile oder das Profil, bei einer Internetseite auch das Impressum. Was arbeitet die Person?",
+  }
+- {
+    id: wann,
+    nr: 3,
+    kapitel: 3,
+    text: "Wann? Ist die Quelle für das Thema aktuell genug?",
+    hinweis: "Suche ein Datum. Frag dich: Ändert sich die Antwort mit der Zeit?",
+  }
+- {
+    id: wozu,
+    nr: 4,
+    kapitel: 4,
+    text: "Wozu? Will die Quelle vor allem informieren?",
+    hinweis: "Achte auf Werbung, Kaufknöpfe, Witze und Meinungssätze wie „Jeder muss …“.",
+  }
+- {
+    id: belege,
+    nr: 5,
+    kapitel: 5,
+    text: "Belege? Sagt die Quelle, woher sie das weiß?",
+    hinweis: "Eine Quellenangabe nennt, woher das Wissen kommt. „Fachleute sagen“ ist keine.",
+  }

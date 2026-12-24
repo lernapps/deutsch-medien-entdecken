@@ -1,0 +1,125 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwischen den Bildern
+description: "Was zwischen zwei Panels passiert, denkst du selbst dazu. Ordne Panels und erzähle weiter."
+competencies: [comic-und-graphic-novel]
+scope: |
+  Die Seite zeigt, dass ein Comic nur einzelne Augenblicke zeigt: Was dazwischen passiert, ergänzt man beim Lesen.
+  Die Reihenfolge der Panels trägt die Handlung. Eine Graphic Novel ist ein Comic als Buch mit einer abgeschlossenen, oft vielschichtigen Geschichte
+  in Comicform.
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Lücke
+    blocks:
+      - type: single-choice
+        id: luecke-einstieg
+        text: "Panel 1: Ein Kind steht vor einem Schrank mit geschlossener Tür. Panel 2: Das Kind hält ein großes Geschenk. Was ist passiert?"
+        options:
+          - text: Das Kind hat das Geschenk in den Schrank gelegt und die Tür geschlossen.
+            correct: false
+            info: "Dann müsste dieses Bild zuletzt kommen."
+          - text: Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt.
+            correct: true
+            info: Das passt zu beiden Bildern.
+          - text: Jemand hat dem Kind vorher gesagt, der Schrank sei leer.
+            correct: false
+            info: Dann hätte das Kind im zweiten Bild kein Geschenk.
+        explanation: Zwischen zwei Panels vergeht Zeit. Du füllst sie selbst.
+  - type: section
+    id: regel
+    title: Augenblicke, die du verbindest
+    blocks:
+      - type: text
+        text: |
+          Ein Comic zeigt nur einzelne Augenblicke. Das Dazwischen denkst du dazu. Darum ist die **Reihenfolge**
+          wichtig: Vertauschst du zwei Panels, erzählt die Seite etwas anderes.
+      - type: text
+        text: Ein **Comicstreifen** (Comicstrip) ist eine kurze Reihe von wenigen Panels. Ein **Comicheft** ist ein Comic als dünnes Heft.
+      - type: definition
+        term: Graphic Novel
+        explanation: Ein Comic als Buch, der eine abgeschlossene, vielschichtige Geschichte erzählt.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: „Graphic Novel heißt Comic für Erwachsene.“ Es geht um Buchform und eine abgeschlossene, vielschichtige Geschichte.
+  - type: section
+    id: pruefen
+    title: Fülle und ordne
+    blocks:
+      - type: vue-component
+        id: luecke
+        component: ComicStelle
+        props:
+          begriffe: { data: comicbegriffe }
+          bilder: { data: comicbilder }
+          luecken: { data: comicluecken }
+          meldungen: { data: meldungen }
+          art: luecke
+        examples:
+          accepted:
+            - { seed: 1, answer: { wahl: Der Ball hat die Scheibe getroffen. } }
+          rejected:
+            - { seed: 1, answer: { wahl: Das Kind hat vorher das Fenster geöffnet. } }
+      - type: vue-component
+        id: panels-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen }
+          auswahl: drachen
+          texte:
+            frage: Bring die Panels mit den Pfeilen in die richtige Reihenfolge.
+            hoch: Nach oben
+            runter: Nach unten
+            falsch: "Zu früh steht: {karte} – {hinweis}"
+            unbeantwortet: Verschieb die Panels, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - { seed: 1, answer: [d1, d2, d3, d4, d5] }
+          rejected:
+            - { seed: 1, answer: [d5, d2, d4, d3, d1] }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: single-choice
+        id: welches-ist-gn
+        text: "Ein dickes Comicbuch für Kinder erzählt von einem Umzug, von Heimweh und neuen Freunden. Am Ende ist die Geschichte zu Ende. Ist das eine Graphic Novel?"
+        options:
+          - text: Nein, denn Graphic Novels sind nur für Erwachsene.
+            correct: false
+            info: Es kommt auf Buchform und Geschichte an, nicht auf das Alter.
+          - text: Ja, denn es ist ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte.
+            correct: true
+            info: Das passt zur Beschreibung einer Graphic Novel.
+          - text: Nein, denn Graphic Novels haben keine Sprechblasen.
+            correct: false
+            info: "Auch Graphic Novels arbeiten mit Sprechblasen."
+        explanation: Comics als Buch mit abgeschlossener, vielschichtiger Geschichte nennt man Graphic Novel.
+      - type: matching
+        id: formen
+        text: Was ist was?
+        explanation: Form und Umfang der Geschichte unterscheiden die drei.
+        pairs:
+          - { left: "Drei Panels nebeneinander mit einem Witz", right: Comicstreifen }
+          - { left: "Dünnes Heft, Fortsetzung folgt im nächsten", right: Comicheft }
+          - { left: "Dickes Buch, eine Geschichte bis zum Ende", right: Graphic Novel }
+      - type: open-task
+        id: eigener-streifen
+        task: "Plane einen eigenen Comicstreifen (eine Reihe aus drei Panels) zum Thema „Ein Tier in unserer Ausstellung tut etwas Unerwartetes“. Schreibe für jedes Panel, was man sieht, und den Text in Blase oder Kasten."
+        points:
+          - {
+              text: "Drei Panels mit klarer Reihenfolge, und zwischen ihnen bleibt etwas zum Dazudenken.",
+              source: /comic/zwischen-den-bildern/#regel,
+            }
+          - {
+              text: "Du benutzt mindestens zwei Bausteine, zum Beispiel Blocktext und Lautmalerei.",
+              source: /comic/bausteine/#regel,
+            }
+          - {
+              text: "Mindestens einmal ergänzt das Bild den Text oder widerspricht ihm.",
+              source: /comic/bild-und-text/#regel,
+            }
+        solution: |
+          Panel 1: Blocktext „Mittags im Tierpark.“ Ein Koala schläft im Baum. Panel 2: Gedankenblase „Nur noch kurz …“,
+          die Augen sind zu. Panel 3: „PLUMPS!“ Der Koala sitzt im Gras, mit Sprechblase „Ich war gar nicht eingeschlafen.“
