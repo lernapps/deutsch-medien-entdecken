@@ -34,7 +34,7 @@
         titel: Beuteltiere,
         art: Sachbuch,
         inhalt: ["Wie Koalas leben, ab Seite 8", "Essen und Trinken, ab Seite 20", "Ein Tag im Baum, ab Seite 30"],
-        register: ["Eukalyptus 22", "Schlaf 34", "Jungtier 12", "Krallen 9"],
+        register: ["Eukalyptus 22", "Jungtier 12", "Krallen 9", "Schlaf 34"],
       }
     geschichte:
       {
@@ -85,7 +85,7 @@
         titel: Elefanten verstehen,
         art: Sachbuch,
         inhalt: ["Familienleben, ab Seite 6", "Der Rüssel, ab Seite 16", "Lebensraum, ab Seite 30"],
-        register: ["Herde 8", "Rüssel 18", "Stoßzähne 24", "Ohren 12"],
+        register: ["Herde 8", "Ohren 12", "Rüssel 18", "Stoßzähne 24"],
       }
     geschichte:
       {
@@ -149,7 +149,7 @@
         titel: Vögel vor dem Fenster,
         art: Sachbuch,
         inhalt: ["Meisen, ab Seite 4", "Amseln, ab Seite 14", "Winterfutter, ab Seite 26"],
-        register: ["Amsel 14", "Meise 4", "Futter 26"],
+        register: ["Amsel 14", "Futter 26", "Meise 4"],
       }
 - id: kaninchen
   frage: Welches Gewicht hat das größte Kaninchen?
@@ -195,5 +195,5 @@
         titel: Haustiere pflegen,
         art: Sachbuch,
         inhalt: ["Hunde, ab Seite 6", "Katzen, ab Seite 22", "Hamster, ab Seite 38"],
-        register: ["Hund 6", "Katze 22", "Hamster 38"],
+        register: ["Hamster 38", "Hund 6", "Katze 22"],
       }

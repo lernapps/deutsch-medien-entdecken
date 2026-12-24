@@ -180,3 +180,7 @@
 - { id: k.gleichFalsch, text: "Vergleich: Steht im Text etwas, das man im Bild nicht sieht, oder umgekehrt?" }
 - { id: k.lueckeFalsch, text: "Vergleich beide Panels: Was hat sich verändert, und was kann das bewirken?" }
 - { id: k.unbeantwortet, text: "Wähle erst eine Antwort." }
+- {
+    id: r.urteil.nochSchlechter,
+    text: "Deine Antworten stimmen, das Urteil ist zu gut. Zähl nach: Fallen drei Antworten schlecht aus? Fehlt ein Beleg, und dazu ist niemand bekannt, oder die Quelle verkauft?",
+  }

@@ -232,7 +232,9 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     const ausschlag = task.aktiv.filter(
       (f) => q.werte[f] !== { wer: "fach", wann: "passt", wozu: "informieren", belege: "genannt" }[f],
     );
-    return m(q.urteil === "nicht" || ausschlag.length > 0 ? "r.urteil.zuGut" : "r.urteil.mitte", {
+    // „mit Vorsicht“ statt „nicht verlässlich“ braucht die Regel für „nicht verlässlich“, nicht die für „verlässlich“.
+    if (answer.urteil === "vorsicht") return m("r.urteil.nochSchlechter");
+    return m(ausschlag.length > 0 ? "r.urteil.zuGut" : "r.urteil.mitte", {
       fragen: ausschlag.map((f) => `„${m(`frage.${f}`)}“`).join(" und "),
     });
   }

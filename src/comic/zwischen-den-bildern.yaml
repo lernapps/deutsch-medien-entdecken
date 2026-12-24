@@ -69,7 +69,7 @@ blocks:
             frage: Bring die Panels mit den Pfeilen in die richtige Reihenfolge.
             hoch: Nach oben
             runter: Nach unten
-            falsch: "Zu früh steht: {karte}. {hinweis}"
+            falsch: "Zu früh steht: {karte} – {hinweis}"
             unbeantwortet: Verschieb die Panels, bis die Reihenfolge stimmt. Dann kannst du prüfen.
         examples:
           accepted:

@@ -62,7 +62,7 @@ blocks:
           anzahl: 7
           texte:
             karte: Wähle zu jeder Karte den Zweck.
-            falsch: "Falsche Karten: {n}. Die erste: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: {karte} – „{gewaehlt}“ passt hier nicht. {hinweis}"
             unbeantwortet: Wähle zu jeder Karte einen Zweck. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Karten
         examples:

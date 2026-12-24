@@ -102,7 +102,7 @@ blocks:
             info: Es nennt, wer verantwortlich ist.
           - text: In der Überschrift
             correct: false
-            info: Sie nennt, woher das Wissen stammt, nicht wer die Seite macht.
+            info: Sie sagt, worum es geht, nicht wer die Seite macht.
           - text: In der Werbung am Rand
             correct: false
             info: Werbung will etwas verkaufen.
@@ -134,9 +134,9 @@ blocks:
           - text: Die 5000 Freunde
             correct: false
             info: Viele Freunde heißt nur, dass viele den Beitrag sehen.
-          - text: Nichts davon
+          - text: Weder Name noch Freunde noch Liebe zu Koalas
             correct: true
-            info: Nichts davon zeigt, was jemand gelernt hat.
+            info: Keine dieser Angaben zeigt, was jemand gelernt hat.
           - text: Dass die Person Koalas liebt
             correct: false
             info: Lieben kann man Koalas auch, ohne viel über sie zu wissen.

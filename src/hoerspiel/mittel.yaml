@@ -59,7 +59,7 @@ blocks:
           anzahl: 5
           texte:
             karte: Wähle zu jeder Zeile das Mittel.
-            falsch: "Falsche Karten: {n}. Die erste: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: {karte} – „{gewaehlt}“ passt hier nicht. {hinweis}"
             unbeantwortet: Wähle zu jeder Karte ein Mittel. Dann kannst du prüfen.
             grenzfall: Knifflig war
         examples:
@@ -76,7 +76,7 @@ blocks:
           anzahl: 5
           texte:
             karte: Wähle zu jeder Beschreibung eine Stimmung.
-            falsch: "Falsche Karten: {n}. Die erste: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: {karte} – „{gewaehlt}“ passt hier nicht. {hinweis}"
             unbeantwortet: Wähle zu jeder Karte eine Stimmung. Dann kannst du prüfen.
             grenzfall: Knifflig war
         examples:

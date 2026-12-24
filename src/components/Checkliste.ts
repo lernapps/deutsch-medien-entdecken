@@ -94,7 +94,13 @@ export function generate(seed: number, props: Props): Task {
   const maengel: Record<string, Rolle[]> = {};
   if (schlecht.has("treffer")) maengel["treffer"] = ["kopf", "text"];
   for (const f of FRAGEN as FrageId[]) if (schlecht.has(f)) maengel[f] = quelle.orte[f];
-  const offen = schlecht.has("treffer") && !schlecht.has("wer") ? ["wer"] : [];
+  // Passt der Treffer nicht, ist offen, ob „Wer?“ und „Wann?“ zur Suchfrage oder zur Quelle gemeint sind. Eine Seite,
+  // die verkauft, darf man auch als Treffer ablehnen.
+  const offen = schlecht.has("treffer")
+    ? [...(schlecht.has("wer") ? [] : ["wer"]), ...(plan.datum === "kein" ? [] : ["wann"])]
+    : plan.wozu === "verkaufen"
+      ? ["treffer"]
+      : [];
   return { fragen, quelle, suchfrage, maengel, offen };
 }
 
@@ -127,7 +133,7 @@ export const solution = (task: Task): Answer =>
 /** Die typische falsche Antwort: ein Mangel wird übersehen. */
 export function wrong(task: Task): Answer {
   const a = solution(task);
-  const f = task.fragen.find((x) => task.maengel[x.id]);
+  const f = task.fragen.find((x) => task.maengel[x.id] && !task.offen.includes(x.id));
   if (f) a[f.id] = { urteil: "erfuellt" };
   return a;
 }
