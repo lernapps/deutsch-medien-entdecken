@@ -13,15 +13,38 @@ Auftrag: lernapps/apps#1488. Gemeinsame Konzepte K-11 (Quellen-Check) und K-02 (
 
 ## Competencies
 
-`recherchieren` (Kapitel 1), `quellen-pruefen` (Kapitel 2), `eigene-mediennutzung` (Kapitel 3),
-`comic-und-graphic-novel` (Kapitel 4, recap `handlung-erschliessen`), `hoerspiel` (Kapitel 5). Die Seiten stehen im Plan
-`.vibe/plans/01-*.md`.
+Fünf Kapitel, 16 Seiten (Reihenfolge in `src/app.yaml`):
+
+| Ordner | Baustein | Seiten | Übung |
+|---|---|---|---|
+| `recherchieren` | `recherchieren` | suchen, bibliothek | `SuchSimulation` (`suchwoerter`, `treffer`, `bibliothek`) |
+| `quellen` | `quellen-pruefen` | wer, wann, wozu, belege, urteil, vergleichen | `QuellenCheck`, auf `urteil` auch `Checkliste` |
+| `mediennutzung` | `eigene-mediennutzung` | zwecke, medientag | `Sortieren` (Runde `medienwoche`), `Medientag` |
+| `comic` | `comic-und-graphic-novel`, Wiederholung `handlung-erschliessen` | das-brauchst-du, bausteine, bild-und-text, zwischen-den-bildern | `ComicStelle` (`begriffe`, `zusammenspiel`, `luecke`), `Ordnen` |
+| `hoerspiel` | `hoerspiel` | mittel, szene | `Sortieren` (Runde `stimmungen`), `Ordnen` (Runde `szene-fenster`) |
+
+Kein Ton: Die Hörspielszenen stehen als Skript mit Regieanweisungen.
 
 ## Content structure
 
-Geschichte: Die Klasse baut die Ausstellung „Rekorde der Tierwelt“. Jede Seite: Einstiegsaufgabe, Regel mit Beispiel,
-Gegenbeispiel und typischem Fehler, Übung mit Komponente, weitere Aufgaben von leicht zu schwer. Am Kapitelende eine
-offene Aufgabe (`open-task`) mit Selbstkontrolle. Jede Seite und die App haben `scope`.
+Geschichte: Die Klasse baut die Ausstellung „Rekorde der Tierwelt“. Jede Seite: Einstiegsfrage, Regel mit Tabelle oder
+Definition und typischem Fehler, Übung mit Komponente, weitere Aufgaben. Am Kapitelende eine offene Aufgabe
+(`open-task`) mit Selbstkontrolle (auf urteil, vergleichen, bibliothek, medientag, zwischen-den-bildern, szene).
+Jede Seite und die App haben `scope`. Die Wiederholungsseite hat `recap` statt `competencies`.
+
+## Components and data
+
+| Komponente | Daten in `src/data/` | Herkunft |
+|---|---|---|
+| `QuellenCheck`, `QuelleAnzeige`, `Quellenbaukasten` | quellenthemen, quellentypen, meldungen, checkfragen | neu (K-11) |
+| `Checkliste`, `ChecklisteAnzeige` | checkfragen | K-02, Kopie aus deutsch-vortragen-und-szenen-spielen |
+| `Sortieren`, `Ordnen` | sortieren, ordnen | Kopie aus deutsch-schreiben-planen-beschreiben; Sortieren kann `auch` (mehrere richtige Fächer) |
+| `SuchSimulation` | suchthemen | neu |
+| `ComicStelle` (Zeichnungen als SVG in der Komponente) | comicbegriffe, comicbilder, comicluecken | neu |
+| `Medientag` (Anzeige ohne Antwort, speichert nichts) | medientag (Liste mit einem Eintrag) | neu |
+
+Jede Komponente hat einen Test; `Zufall.ts` ist aus deutsch-vortragen-und-szenen-spielen. Texte für Kinder kommen aus
+den Daten.
 
 ## Terminology
 
@@ -30,16 +53,19 @@ Impressum (Glossar), Fachbezug. Keine echten Seiten, Marken, Personen; Adressen 
 
 ## Exercise patterns
 
-- Quellen-Check (Komponente `QuellenCheck`, Daten `quellenthemen`, `quellentypen`, `meldungen`, `checkfragen`): aktive
-  Fragen je Seite wachsen (`aktiv`, `bisKapitel`), dazu `urteil` und `modus: vergleichen`.
-- Fragen der Runtime (single/multiple choice, true/false): je Seite mindestens zwei, gleich viele Optionen, richtige
-  Option an wechselnder Stelle, Ablenker aus demselben Thema.
+- Quellen-Check: aktive Fragen je Seite wachsen (`aktiv`, `bisKapitel`), dazu `urteil` und `modus: vergleichen`.
+- Suchsimulation: Suchwörter stehen in der Frage; Füllwörter und zu weite Wörter sind die Fehler.
+- Fragen der Runtime: je Seite mindestens zwei, gleich viele Optionen, plausible Ablenker aus demselben Thema. Die
+  Runtime mischt die Optionen.
+- Rückmeldungen nennen die Lösung nicht. Bei mehreren richtigen Fächern nennt die Erklärung beide mit Grund.
 
 ## Figures
 
 Eigene Zeichnungen (SVG) oder Komponenten; Alt-Text und Bildunterschrift; nichts Fremdes.
 
 ## Sources
+
+Ungeprüft an einer Textquelle: Begriffe Panel, Blocktext, Lautmalerei; die Tierangaben in Beispielen sind allgemein gehalten.
 
 Karte lernapps.net (Kartenseiten der Bausteine). Koala-Schlaf 18–22 h (Australian Koala Foundation, über Websuche).
 Impressum: § 5 DDG (IHK-Merkblätter). Übrige Sachsätze sind allgemein bekannt oder erfunden (Musterstadt).
@@ -51,5 +77,7 @@ wiederverwenden, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
+- In YAML-Flow-Listen und -Maps (`[a, b]`, `{ … }`) trennt jedes Komma: Texte mit Komma in Anführungszeichen.
+- Jede Komponentendatei braucht eine Testdatei; eine Komponente ohne Antwort braucht `nojs`.
 - Platzhalter in Meldungen nur aus Buchstaben (`{sAutor}`): Die Füllfunktion kennt keinen Unterstrich; ein Test prüft
   jede Meldung auf übrig gebliebene Klammern.
