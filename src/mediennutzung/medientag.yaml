@@ -73,9 +73,9 @@ blocks:
           - text: Mein Abend war total schlecht und völlig sinnlos.
             correct: false
             info: Das ist nur ein Urteil. Was Mia getan hat, fehlt.
-          - text: Spiele sind immer schlecht für alle Menschen auf der Welt.
+          - text: Ich habe wie immer viel zu lange gespielt.
             correct: false
-            info: Das ist eine Behauptung über alle, nicht Mias Tag.
+            info: „Viel zu lange“ bewertet nur. Dauer und Befinden fehlen.
         explanation: Erst beschreiben, dann überlegen, was du ändern willst.
   - type: section
     id: pruefen

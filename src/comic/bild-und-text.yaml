@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: single-choice
         id: chaos
-        text: "Ein Panel zeigt ein Kind, dem die Haare wild nach allen Seiten stehen. Darunter steht: „Meine Frisur sitzt perfekt.“ Warum ist das lustig?"
+        text: "Ein Bildfeld im Comic (Panel) zeigt ein Kind, dem die Haare wild nach allen Seiten stehen. Darunter steht: „Meine Frisur sitzt perfekt.“ Warum ist das lustig?"
         options:
           - text: Weil das Bild genau das zeigt, was im Text steht
             correct: false
@@ -20,9 +20,9 @@ blocks:
           - text: Weil Text und Bild Gegenteiliges sagen
             correct: true
             info: Der Widerspruch macht die Stelle komisch.
-          - text: Weil der Text sehr kurz ist
+          - text: Weil das Bild etwas Neues zum Text ergänzt
             correct: false
-            info: Kurze Texte sind nicht von selbst lustig.
+            info: Das Bild fügt nicht nur etwas hinzu. Es sagt das Gegenteil.
         explanation: Comics spielen oft damit, dass Text und Bild nicht übereinstimmen.
   - type: section
     id: regel
@@ -80,7 +80,7 @@ blocks:
           - text: Vielleicht geht es ihr in Wahrheit nicht gut
             correct: true
             info: Das Bild zeigt das Gefühl und widerspricht dem Satz.
-          - text: Die Figur ist sehr groß
+          - text: Die Figur ist heute sehr zufrieden
             correct: false
-            info: Hängende Schultern sagen nichts über die Größe.
+            info: Hängende Schultern und gesenkter Blick passen nicht zu Zufriedenheit.
         explanation: Körperhaltung und Blick erzählen mit.

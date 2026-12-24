@@ -21,9 +21,9 @@ blocks:
           - text: Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt.
             correct: true
             info: Das passt zu beiden Bildern.
-          - text: Das Kind hat den Schrank verschenkt.
+          - text: Jemand hat dem Kind vorher gesagt, der Schrank sei leer.
             correct: false
-            info: Im zweiten Bild hält das Kind ein Geschenk, keinen Schrank.
+            info: Dann hätte das Kind im zweiten Bild kein Geschenk.
         explanation: Zwischen zwei Panels vergeht Zeit. Du füllst sie selbst.
   - type: section
     id: regel
@@ -33,6 +33,8 @@ blocks:
         text: |
           Ein Comic zeigt nur einzelne Augenblicke. Das Dazwischen denkst du dazu. Darum ist die **Reihenfolge**
           wichtig: Vertauschst du zwei Panels, erzählt die Seite etwas anderes.
+      - type: text
+        text: Ein **Comicstreifen** ist eine kurze Reihe von wenigen Panels. Ein **Comicheft** ist dünn und erscheint oft in Folgen.
       - type: definition
         term: Graphic Novel
         explanation: Eine längere, meist abgeschlossene Geschichte in Comicform, oft als Buch.

@@ -165,6 +165,7 @@ const alt = computed(
           <circle cx="140" cy="130" r="14" />
           <path d="M135 128 l6 0 M148 128 l4 0 M154 130 q20 -6 44 10" />
           <circle cx="50" cy="96" r="20" />
+          <path d="M42 90 h2 M56 90 h2 M50 116 l34 22 l-26 -12 l-6 -12 v-12" />
           <path d="M50 116 v46 M58 96 v30 M50 162 l-12 34 M50 162 l12 34" />
           <path d="M196 80 h10 l-10 12 h10" />
         </template>
@@ -195,9 +196,12 @@ const alt = computed(
       <figure class="co-panel">
         <svg viewBox="0 0 160 120" aria-hidden="true" class="co-strich co-mini">
           <template v-if="task.luecke.id === 'glas'">
-            <path d="M10 70 h120 M30 70 v45 M110 70 v45" />
-            <path d="M108 70 l-5 -32 h22 l-5 32" />
-            <path d="M40 70 q0 -26 20 -26 q20 0 20 26 M46 48 l-4 -14 l12 8 M74 48 l4 -14 l-12 8" />
+            <path d="M10 70 h120 M30 70 v45 M110 70 v45 M106 70 l-6 -34 h24 l-6 34 M102 46 h20" />
+            <circle cx="56" cy="52" r="18" />
+            <path d="M40 43 l-2 -18 l14 10 M72 43 l2 -18 l-14 10" />
+            <circle cx="50" cy="48" r="1.5" />
+            <circle cx="62" cy="48" r="1.5" />
+            <path d="M53 55 l3 3 l3 -3 M48 58 l-16 -3 M48 62 l-15 3 M64 58 l16 -3 M64 62 l15 3 M73 64 q22 0 14 -30" />
           </template>
           <template v-if="task.luecke.id === 'ball'">
             <circle cx="32" cy="44" r="10" />
@@ -207,15 +211,21 @@ const alt = computed(
             <path d="M46 96 h10" />
           </template>
           <template v-if="task.luecke.id === 'kuchen'">
-            <path d="M14 66 h130 M34 66 v50 M122 66 v50" />
-            <path d="M54 66 v-22 h52 v22 M54 52 h52" />
-            <circle cx="80" cy="36" r="5" />
-            <path d="M66 112 q-4 -22 14 -24 q18 -2 18 16 v8 z M72 90 l-6 -8 M94 90 l8 -6" />
+            <path
+              d="M14 66 h130 M34 66 v50 M122 66 v50 M54 66 v-22 h52 v22 M54 52 q7 8 13 0 q7 8 13 0 q7 8 13 0 q7 8 13 0"
+            />
+            <circle cx="80" cy="37" r="6" />
+            <circle cx="80" cy="90" r="15" />
+            <path d="M69 79 q-18 -4 -12 22 q8 4 10 -10 M91 79 q18 -4 12 22 q-8 4 -10 -10" />
+            <circle cx="75" cy="86" r="1.5" />
+            <circle cx="85" cy="86" r="1.5" />
+            <ellipse cx="80" cy="94" rx="4" ry="3" />
+            <path d="M72 104 v14 h16 v-14 M88 114 q18 0 14 -16" />
           </template>
           <template v-if="task.luecke.id === 'pflanze'">
             <path d="M56 80 h48 l-8 36 h-32 z M54 80 h52" />
-            <circle cx="80" cy="56" r="4" />
-            <path d="M80 62 v8 M76 66 l4 4 l4 -4" />
+            <ellipse cx="80" cy="50" rx="4" ry="6" />
+            <path d="M80 60 v12 M75 68 l5 5 l5 -5" />
           </template>
         </svg>
         <figcaption>{{ task.luecke.vorher }}</figcaption>
@@ -225,9 +235,13 @@ const alt = computed(
         <svg viewBox="0 0 160 120" aria-hidden="true" class="co-strich co-mini">
           <template v-if="task.luecke.id === 'glas'">
             <path d="M10 60 h100 M30 60 v55 M90 60 v55" />
-            <path d="M42 60 q0 -26 20 -26 q20 0 20 26 M48 38 l-4 -14 l12 8 M76 38 l4 -14 l-12 8" />
-            <ellipse cx="128" cy="108" rx="26" ry="7" />
-            <path d="M118 104 l8 -10 l4 12 z M136 108 l12 -8 l-2 12 z" />
+            <circle cx="62" cy="42" r="18" />
+            <path d="M46 33 l-2 -18 l14 10 M78 33 l2 -18 l-14 10" />
+            <circle cx="56" cy="38" r="1.5" />
+            <circle cx="68" cy="38" r="1.5" />
+            <path d="M59 45 l3 3 l3 -3 M54 48 l-16 -3 M54 52 l-15 3 M70 48 l16 -3 M70 52 l15 3 M79 54 q22 0 14 -30" />
+            <ellipse cx="130" cy="110" rx="26" ry="7" />
+            <path d="M120 106 l8 -12 l4 14 z M138 110 l14 -8 l-2 12 z" />
           </template>
           <template v-if="task.luecke.id === 'ball'">
             <circle cx="36" cy="44" r="10" />
@@ -237,17 +251,30 @@ const alt = computed(
           </template>
           <template v-if="task.luecke.id === 'kuchen'">
             <path d="M14 66 h130 M34 66 v50 M122 66 v50" />
-            <ellipse cx="80" cy="63" rx="30" ry="3" />
-            <path d="M62 112 q-4 -22 14 -24 q18 -2 18 16 v8 z M68 90 l-6 -8 M90 90 l8 -6" />
-            <circle cx="78" cy="96" r="3" />
-            <path d="M100 60 l3 -2 M56 60 l-3 -2" />
+            <ellipse cx="80" cy="62" rx="32" ry="4" />
+            <path d="M68 62 l2 -3 M90 62 l3 -2" />
+            <circle cx="80" cy="90" r="15" />
+            <path d="M69 79 q-18 -4 -12 22 q8 4 10 -10 M91 79 q18 -4 12 22 q-8 4 -10 -10" />
+            <circle cx="75" cy="86" r="1.5" />
+            <circle cx="85" cy="86" r="1.5" />
+            <ellipse cx="80" cy="94" rx="4" ry="3" />
+            <path d="M72 104 v14 h16 v-14 M88 114 q18 0 14 -16" />
+            <circle cx="83" cy="93" r="6" />
           </template>
           <template v-if="task.luecke.id === 'pflanze'">
-            <path d="M36 80 h48 l-8 36 h-32 z M34 80 h52" />
-            <path d="M60 80 v-44 M60 64 l-16 -8 M60 56 l16 -8" />
-            <circle cx="60" cy="24" r="8" />
-            <path d="M60 4 v8 M60 36 v8 M40 24 h8 M72 24 h8 M46 10 l6 6 M68 32 l6 6 M46 38 l6 -6 M68 16 l6 -6" />
-            <path d="M108 70 h26 v24 h-26 z M108 76 l-14 -8 M134 72 q14 4 0 18" />
+            <path
+              d="M36 80 h48 l-8 36 h-32 z M34 80 h52 M60 80 v-44 M60 66 q-18 2 -20 -14 q18 0 20 14 M60 56 q18 2 20 -14 q-18 0 -20 14"
+            />
+            <ellipse cx="60" cy="14" rx="4" ry="8" transform="rotate(0 60 26)" />
+            <ellipse cx="60" cy="14" rx="4" ry="8" transform="rotate(45 60 26)" />
+            <ellipse cx="60" cy="14" rx="4" ry="8" transform="rotate(90 60 26)" />
+            <ellipse cx="60" cy="14" rx="4" ry="8" transform="rotate(135 60 26)" />
+            <ellipse cx="60" cy="14" rx="4" ry="8" transform="rotate(180 60 26)" />
+            <ellipse cx="60" cy="14" rx="4" ry="8" transform="rotate(225 60 26)" />
+            <ellipse cx="60" cy="14" rx="4" ry="8" transform="rotate(270 60 26)" />
+            <ellipse cx="60" cy="14" rx="4" ry="8" transform="rotate(315 60 26)" />
+            <circle cx="60" cy="26" r="7" />
+            <path d="M110 80 h30 v34 h-30 z M110 90 l-18 -14 M96 72 l-6 8 M140 86 q18 6 0 22" />
           </template>
         </svg>
         <figcaption>{{ task.luecke.nachher }}</figcaption>

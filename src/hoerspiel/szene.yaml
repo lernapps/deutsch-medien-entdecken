@@ -93,9 +93,9 @@ blocks:
           - text: "(Schritte, die näher kommen)"
             correct: true
             info: Näherkommen erzeugt Erwartung.
-          - text: "(Ein Radio spielt ein Tanzlied.)"
+          - text: "(Lautes Türenschlagen, dann ist alles hell und ruhig.)"
             correct: false
-            info: Das nimmt die Spannung.
+            info: Wird alles hell und ruhig, ist die Spannung vorbei.
           - text: "(Herzklopfen wird schneller)"
             correct: true
             info: Daran hört man, wie aufgeregt das Kind ist.

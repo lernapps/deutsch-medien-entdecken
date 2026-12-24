@@ -30,12 +30,12 @@
       "Der Hund hat nur kurz am Teller geschnuppert.",
     ]
 - id: pflanze
-  vorher: "Panel 1: Ein Kind steckt einen Kern in einen Topf mit Erde."
-  nachher: "Panel 2: Aus dem Topf wächst eine hohe Sonnenblume, das Kind hält eine Gießkanne."
+  vorher: "Panel 1: Ein Kern fällt in einen Topf mit Erde."
+  nachher: "Panel 2: Aus dem Topf wächst eine hohe Sonnenblume, daneben steht eine Gießkanne."
   antworten:
     [
-      "Wochen sind vergangen, das Kind hat gegossen.",
-      "Das Kind hat die Blume gerade eben eingepflanzt.",
+      "Wochen sind vergangen, und jemand hat gegossen.",
+      "Jemand hat die Blume gerade eben eingepflanzt.",
       "Ein Vogel hat den Kern aus dem Topf geholt.",
       "Die Blume ist in wenigen Minuten gewachsen.",
     ]

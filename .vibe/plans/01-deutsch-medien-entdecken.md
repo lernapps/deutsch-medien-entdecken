@@ -37,6 +37,12 @@ Kinder recherchieren zu einer Suchfrage, prüfen Quellen mit vier Fragen (Wer? W
 
 ## Notes
 
+Fable-Prüfer und zweite Runde (Kind, Deutsch) behoben: Urteilsregel (drei Mängel: nicht verlässlich), Sortierrunde zu den
+Mitteln, Mias Beispieltag, Speicherhinweis bei der offenen Aufgabe, Register je Buch und alphabetisch, Einstiegsfragen
+ohne vorweggenommene Lösung, deutlichere Zeichnungen, offene Fälle der Checkliste. Offen: wenig Varianz in den
+Quellen-Bausteinen; Suchwörter stehen wörtlich in der Frage; Impressum-Stelle bei genannter Person zählt nicht (dort
+steht kein Beruf); einzelne leichte Ablenker; Wahr/Falsch-Rückmeldung und KI-Tutor-Kasten kommen aus der Vorlage.
+
 Prüfung der ganzen App (Kind- und Deutsch-Unteragent), behoben: Urteil zählt „Fachleute sagen“ nicht als Beleg;
 Checkliste wertet „Wer?“ nicht, wenn der Treffer nicht passt; zwei Adressen beim Vergleichen; Profil statt Autorzeile in
 Hinweisen; Stimmungen mit zwei richtigen Fächern; Comic-Lücken gezeichnet, Gedankenblase als Wolke; doppelte Namen;
