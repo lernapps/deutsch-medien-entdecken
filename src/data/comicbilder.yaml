@@ -1,0 +1,43 @@
+# Bilder für „Wie passen Bild und Text zusammen?“. alt beschreibt die Zeichnung, text steht im Bild.
+- {
+    id: regen,
+    art: gleich,
+    text: "Es regnet.",
+    alt: "Ein Kind steht unter einer Regenwolke, Tropfen fallen.",
+    grund: "Der Text sagt genau das, was man sieht.",
+  }
+- {
+    id: hund,
+    art: gleich,
+    text: "Der Hund bellt.",
+    alt: "Ein Hund mit offenem Maul, davor Schallstriche.",
+    grund: "Der Text nennt nur, was das Bild zeigt.",
+  }
+- {
+    id: vase,
+    art: ergaenzt,
+    text: "Oh nein!",
+    alt: "Ein Kind sieht auf eine zerbrochene Vase am Boden.",
+    grund: "Erst das Bild sagt, was „Oh nein“ auslöst.",
+  }
+- {
+    id: baby,
+    art: ergaenzt,
+    text: "Psst!",
+    alt: "Ein Finger vor dem Mund, daneben ein schlafendes Baby in der Wiege.",
+    grund: "Erst das Bild zeigt, warum leise sein wichtig ist.",
+  }
+- {
+    id: zimmer,
+    art: widerspricht,
+    text: "Mein Zimmer ist aufgeräumt.",
+    alt: "Ein Zimmer voller Kleider, Bälle und Bücher auf dem Boden.",
+    grund: "Das Bild zeigt das Gegenteil. Das macht die Stelle lustig.",
+  }
+- {
+    id: sommer,
+    art: widerspricht,
+    text: "Endlich Sommer!",
+    alt: "Ein Kind mit Mütze steht im Schnee neben einem Schneemann.",
+    grund: "Schnee und Schneemann passen nicht zum Sommer. Das überrascht.",
+  }

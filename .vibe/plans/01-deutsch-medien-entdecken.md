@@ -210,7 +210,7 @@ page, which a link. -->
       Creator: Ja zum Muster; drei Korrekturen: Impressum im Netzwerk nennt den Betreiber (Test für alle Typen); stärkere Ablenker in der Einstiegsfrage; Runden der Seite Wer entscheiden nur über Wer, keine Anzeigen. Danach weiter.
 - [x] Kapitel 2: wann, wozu, belege, urteil, vergleichen; Checkliste mit simulierter Quelle
 - [x] Kapitel 1: SuchSimulation, Seiten suchen und bibliothek
-- [ ] Kapitel 3: Sortieren (Kopie), Medientag, Seiten zwecke und medientag
+- [x] Kapitel 3: Sortieren (Kopie), Medientag, Seiten zwecke und medientag
 - [ ] Kapitel 4: Wiederholung, ComicStelle, Ordnen (Kopie), drei Seiten
 - [ ] Kapitel 5: Seiten mittel und szene
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->

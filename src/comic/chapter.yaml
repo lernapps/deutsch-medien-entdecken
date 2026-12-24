@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Comic und Graphic Novel
+summary: Wie Bild und Text zusammen eine Geschichte erzählen.
+pages: [das-brauchst-du, bausteine, bild-und-text, zwischen-den-bildern]

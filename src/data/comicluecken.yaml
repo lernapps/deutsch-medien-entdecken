@@ -1,0 +1,41 @@
+# Zwei Panels und was dazwischen passiert sein muss. Die erste Antwort ist richtig, die Komponente mischt.
+- id: glas
+  vorher: "Panel 1: Ein volles Glas steht am Rand des Tisches."
+  nachher: "Panel 2: Auf dem Boden liegen Scherben in einer Pfütze."
+  antworten:
+    [
+      "Das Glas ist vom Tisch gefallen.",
+      "Jemand hat das Glas ausgetrunken und in den Schrank gestellt.",
+      "Das Glas wurde größer.",
+      "Es hat geschneit.",
+    ]
+- id: ball
+  vorher: "Panel 1: Ein Kind schießt einen Ball in Richtung eines Fensters."
+  nachher: "Panel 2: Im Fenster ist ein Loch, das Kind hält sich die Hand vor den Mund."
+  antworten:
+    [
+      "Der Ball hat die Scheibe getroffen.",
+      "Das Kind hat das Fenster geputzt.",
+      "Der Ball ist in der Luft stehen geblieben.",
+      "Jemand hat den Ball gekauft.",
+    ]
+- id: kuchen
+  vorher: "Panel 1: Ein ganzer Kuchen steht auf dem Tisch, darunter sitzt ein Hund."
+  nachher: "Panel 2: Der Teller ist leer, der Hund hat Sahne an der Nase."
+  antworten:
+    [
+      "Der Hund hat den Kuchen gefressen.",
+      "Der Hund hat den Kuchen gebacken.",
+      "Der Kuchen wurde in den Ofen gestellt.",
+      "Der Hund ist eingeschlafen.",
+    ]
+- id: pflanze
+  vorher: "Panel 1: Ein Kind sät einen Kern in einen Topf."
+  nachher: "Panel 2: Aus dem Topf wächst eine hohe Sonnenblume."
+  antworten:
+    [
+      "Viel Zeit ist vergangen, und die Pflanze ist gewachsen.",
+      "Das Kind hat die Blume gemalt.",
+      "Der Kern ist verschwunden, weil ihn ein Vogel holte.",
+      "Der Topf wurde kleiner.",
+    ]

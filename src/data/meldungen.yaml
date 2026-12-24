@@ -169,3 +169,14 @@
     text: "Schau im Register nach, welches Wort zu deiner Frage passt, und nimm die Zahl dahinter.",
   }
 - { id: r.s.unbeantwortet, text: "Triff erst deine Wahl." }
+- { id: k.frage, text: "Was ist bei Nr. {n}?" }
+- { id: k.zusammen, text: "Wie passen Bild und Text zusammen?" }
+- { id: k.gleich, text: "Sie sagen dasselbe" }
+- { id: k.ergaenzt, text: "Das Bild ergänzt den Text" }
+- { id: k.widerspricht, text: "Sie widersprechen sich" }
+- { id: k.luecke, text: "Was ist zwischen den beiden Panels passiert?" }
+- { id: k.loesungBegriff, text: "Nr. {n}: {name}." }
+- { id: k.loesungBild, text: "{name}. {grund}" }
+- { id: k.gleichFalsch, text: "Vergleich: Steht im Text etwas, das man im Bild nicht sieht, oder umgekehrt?" }
+- { id: k.lueckeFalsch, text: "Vergleich beide Panels: Was hat sich verändert, und was kann das bewirken?" }
+- { id: k.unbeantwortet, text: "Wähle erst eine Antwort." }

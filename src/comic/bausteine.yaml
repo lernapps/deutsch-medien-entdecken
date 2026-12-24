@@ -1,0 +1,95 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Bausteine eines Comics
+description: "Panel, Sprechblase, Gedankenblase, Blocktext, Lautmalerei und Bewegungslinien."
+competencies: [comic-und-graphic-novel]
+scope: |
+  Die Seite führt die Fachwörter ein: Panel (ein Bildfeld), Sprechblase (gesprochen), Gedankenblase (gedacht),
+  Blocktext (Erzähltext im Kasten), Lautmalerei (Geräuschwörter wie HATSCHI) und Bewegungslinien.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Kühlschrank niest
+    blocks:
+      - type: single-choice
+        id: woran-erkennst
+        text: "In einem Comic steht in großen Buchstaben „HATSCHI!“ neben einem Kühlschrank. Was zeigt das?"
+        options:
+          - text: Ein Geräusch, das du dir beim Lesen vorstellen sollst
+            correct: true
+            info: Die großen Buchstaben machen das Niesen hörbar.
+          - text: Den Namen des Kühlschranks
+            correct: false
+            info: Namen stehen nicht so groß und schräg in der Luft. Lies das Wort laut.
+          - text: Was eine Figur denkt
+            correct: false
+            info: Gedanken stehen in einer Blase. Hier steht das Wort frei im Bild.
+        explanation: Comics zeigen Geräusche mit Wörtern.
+  - type: section
+    id: regel
+    title: Sechs Fachwörter
+    blocks:
+      - type: table
+        caption: Woran du sie erkennst
+        header: [Fachwort, Erkennen]
+        rows:
+          - [Panel, "ein Bildfeld mit Rahmen"]
+          - [Sprechblase, "Blase mit Spitze zum Mund: gesprochen"]
+          - [Gedankenblase, "Wolke mit kleinen Kreisen: gedacht"]
+          - [Blocktext, "Kasten mit Erzähltext, z. B. „Später …“"]
+          - [Lautmalerei, "Wörter, die wie Geräusche klingen"]
+          - [Bewegungslinien, "Striche, die Bewegung zeigen"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: Gedankenblase und Sprechblase sehen ähnlich aus. Die anderen Figuren hören nur die Sprechblase.
+  - type: section
+    id: pruefen
+    title: Was ist bei der Nummer?
+    blocks:
+      - type: vue-component
+        id: begriffe
+        component: ComicStelle
+        props:
+          begriffe: { data: comicbegriffe }
+          bilder: { data: comicbilder }
+          luecken: { data: comicluecken }
+          meldungen: { data: meldungen }
+          art: begriffe
+        examples:
+          accepted:
+            - { seed: 1, answer: { wahl: block } }
+          rejected:
+            - { seed: 1, answer: { wahl: panel } }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: matching
+        id: was-wohin
+        text: Was schreibst du wohin?
+        explanation: Erzählen, sprechen, denken und Geräusche haben verschiedene Formen.
+        pairs:
+          - { left: "„Drei Tage später.“", right: Blocktext }
+          - { left: "Ben ruft: „Komm her!“", right: Sprechblase }
+          - { left: "Ben überlegt: Ob sie noch wartet?", right: Gedankenblase }
+          - { left: "Eine Tür fällt zu: RUMMS!", right: Lautmalerei }
+      - type: true-false
+        id: nur-laut
+        text: Alles, was in einer Gedankenblase steht, hören auch die anderen Figuren.
+        answer: false
+        explanation: Gedanken hört niemand außer der Leserin oder dem Leser.
+      - type: single-choice
+        id: fallen
+        text: "Du willst zeigen, dass ein Glas vom Tisch kippt. Womit machst du die Bewegung sichtbar?"
+        options:
+          - text: Mit Bewegungslinien neben dem Glas
+            correct: true
+            info: Striche zeigen, dass sich das Glas bewegt.
+          - text: Mit einem Blocktext „Tisch“
+            correct: false
+            info: Das nennt den Ort, aber keine Bewegung.
+          - text: Mit einer Gedankenblase über dem Glas
+            correct: false
+            info: Ein Glas denkt normalerweise nicht, und Bewegung zeigt sie auch nicht.
+        explanation: Bewegungslinien lassen ein stilles Bild bewegt wirken.

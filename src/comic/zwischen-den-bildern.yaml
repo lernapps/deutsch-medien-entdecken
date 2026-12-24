@@ -1,0 +1,114 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwischen den Bildern
+description: "Was zwischen zwei Panels passiert, denkst du selbst dazu. Ordne Panels und erzähle weiter."
+competencies: [comic-und-graphic-novel]
+scope: |
+  Die Seite zeigt, dass ein Comic nur einzelne Augenblicke zeigt: Was dazwischen passiert, ergänzt man beim Lesen.
+  Die Reihenfolge der Panels trägt die Handlung. Eine Graphic Novel ist eine längere, meist abgeschlossene Geschichte
+  in Comicform.
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Lücke
+    blocks:
+      - type: single-choice
+        id: luecke-einstieg
+        text: "Panel 1: Ein Kind steht vor einem Schrank mit geschlossener Tür. Panel 2: Das Kind hält ein großes Geschenk. Was ist passiert?"
+        options:
+          - text: Nichts, es gibt ja kein Bild davon.
+            correct: false
+            info: Du kannst es dir erschließen. Vergleich die beiden Bilder.
+          - text: Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt.
+            correct: true
+            info: Das passt zu beiden Bildern.
+          - text: Das Kind hat den Schrank verschenkt.
+            correct: false
+            info: Im zweiten Bild hält das Kind ein Geschenk, keinen Schrank.
+        explanation: Zwischen zwei Panels vergeht Zeit. Du füllst sie selbst.
+  - type: section
+    id: regel
+    title: Augenblicke, die du verbindest
+    blocks:
+      - type: text
+        text: |
+          Ein Comic zeigt nur einzelne Augenblicke. Das Dazwischen denkst du dazu. Darum ist die **Reihenfolge**
+          wichtig: Vertauschst du zwei Panels, erzählt die Seite etwas anderes.
+      - type: definition
+        term: Graphic Novel
+        explanation: Eine längere, meist abgeschlossene Geschichte in Comicform, oft als Buch.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: „Graphic Novel heißt Comic für Erwachsene.“ Es geht vor allem um Länge und eine abgeschlossene Geschichte.
+  - type: section
+    id: pruefen
+    title: Fülle und ordne
+    blocks:
+      - type: vue-component
+        id: luecke
+        component: ComicStelle
+        props:
+          begriffe: { data: comicbegriffe }
+          bilder: { data: comicbilder }
+          luecken: { data: comicluecken }
+          meldungen: { data: meldungen }
+          art: luecke
+        examples:
+          accepted:
+            - { seed: 1, answer: { wahl: Der Ball hat die Scheibe getroffen. } }
+          rejected:
+            - { seed: 1, answer: { wahl: Der Ball ist in der Luft stehen geblieben. } }
+      - type: vue-component
+        id: panels-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen }
+          texte:
+            frage: Bring die Panels mit den Pfeilen in die richtige Reihenfolge.
+            hoch: Nach oben
+            runter: Nach unten
+            falsch: "„{karte}“ steht zu früh. {hinweis}"
+            unbeantwortet: Verschieb die Panels, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - { seed: 1, answer: [d1, d2, d3, d4, d5] }
+          rejected:
+            - { seed: 1, answer: [d5, d2, d4, d3, d1] }
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: single-choice
+        id: welches-ist-gn
+        text: Welches Buch ist eher eine Graphic Novel?
+        options:
+          - text: "Ein Heft mit zehn kurzen Witz-Streifen, jeder für sich"
+            correct: false
+            info: Das sind viele kleine Comics, keine lange Geschichte.
+          - text: "Ein dickes Buch, das eine Geschichte von Anfang bis Ende in Bildern erzählt"
+            correct: true
+            info: Lang und abgeschlossen, in Comicform.
+          - text: "Ein Roman mit drei Zeichnungen"
+            correct: false
+            info: Dort erzählt der Text, nicht die Bildfolge.
+        explanation: Lange, abgeschlossene Bildgeschichten nennt man oft Graphic Novel.
+      - type: open-task
+        id: eigener-streifen
+        task: "Plane einen eigenen Streifen mit drei Panels zum Thema „Ein Tier in unserer Ausstellung tut etwas Unerwartetes“. Schreibe für jedes Panel, was man sieht, und den Text in Blase oder Kasten."
+        points:
+          - {
+              text: "Drei Panels mit klarer Reihenfolge, und zwischen ihnen bleibt etwas zum Dazudenken.",
+              source: /comic/zwischen-den-bildern/#regel,
+            }
+          - {
+              text: "Du benutzt mindestens zwei Bausteine, zum Beispiel Blocktext und Lautmalerei.",
+              source: /comic/bausteine/#regel,
+            }
+          - {
+              text: "Mindestens einmal ergänzt das Bild den Text oder widerspricht ihm.",
+              source: /comic/bild-und-text/#regel,
+            }
+        solution: |
+          Panel 1: Blocktext „Mittags im Tierpark.“ Ein Koala schläft im Baum. Panel 2: Gedankenblase „Nur noch kurz …“,
+          die Augen sind zu. Panel 3: „PLUMPS!“ Der Koala sitzt im Gras, mit Sprechblase „Ich war gar nicht eingeschlafen.“
