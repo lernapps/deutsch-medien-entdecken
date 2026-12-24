@@ -52,7 +52,7 @@ Was zwischen zwei Panels passiert, denkst du selbst dazu. Ordne Panels und erzä
 Ein Comic zeigt nur einzelne Augenblicke. Das Dazwischen denkst du dazu. Darum ist die **Reihenfolge**
 wichtig: Vertauschst du zwei Panels, erzählt die Seite etwas anderes.
 
-Ein **Comicstreifen** ist eine kurze Reihe von wenigen Panels. Ein **Comicheft** ist dünn und erscheint oft in Folgen.
+Ein **Comicstreifen** ist eine kurze Reihe von wenigen Panels. Ein **Comicheft** ist ein Comic als dünnes Heft.
 
 - **Graphic Novel**: Eine längere, meist abgeschlossene Geschichte in Comicform, oft als Buch.
 
@@ -79,7 +79,7 @@ Ein **Comicstreifen** ist eine kurze Reihe von wenigen Panels. Ein **Comicheft**
 - Aufgabe: Panel 1: Ein Kind steht vor einem Schrank mit geschlossener Tür. Panel 2: Das Kind hält ein großes Geschenk. Was ist passiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nichts, es gibt ja kein Bild davon. – Du kannst es dir erschließen. Vergleich die beiden Bilder.
+  - ✗ Das Kind hat das Geschenk in den Schrank gelegt und die Tür geschlossen. – Dann müsste dieses Bild zuletzt kommen.
   - ✓ Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt. – Das passt zu beiden Bildern.
   - ✗ Jemand hat dem Kind vorher gesagt, der Schrank sei leer. – Dann hätte das Kind im zweiten Bild kein Geschenk.
 - Lösung: Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt.
@@ -209,7 +209,7 @@ Ein **Comicstreifen** ist eine kurze Reihe von wenigen Panels. Ein **Comicheft**
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Nein, denn Graphic Novels sind nur für Erwachsene. – Es kommt auf Länge und abgeschlossene Geschichte an, nicht auf das Alter.
   - ✓ Ja, denn die Geschichte ist lang und abgeschlossen. – Das passt zur Beschreibung einer Graphic Novel.
-  - ✗ Nein, denn Bücher mit Bildern sind immer Bilderbücher. – Eine Bildfolge mit Panels ist ein Comic, auch als Buch.
+  - ✗ Nein, denn Graphic Novels haben keine Sprechblasen. – Auch Graphic Novels arbeiten mit Sprechblasen.
 - Lösung: Ja, denn die Geschichte ist lang und abgeschlossen.
 - Erklärung: Lange, abgeschlossene Geschichten in Comicform nennt man oft Graphic Novel.
 - Link: [../?via=tutor#welches-ist-gn](../?via=tutor#welches-ist-gn)

@@ -84,7 +84,7 @@ Ordne jede Karte dem Zweck zu. Bei manchen passen zwei.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein Video hat für alle denselben Zweck. – Mia und Ole wollen verschiedene Dinge von demselben Video.
   - ✓ Der Zweck hängt davon ab, wozu jemand es nutzt. – Mia informiert sich, Ole unterhält sich.
-  - ✗ Ein Tablet oder Video dient immer zum Spielen. – Mit beidem kann man auch nachschlagen oder lernen.
+  - ✗ Der Zweck ist Unterhalten, weil Videos dafür gemacht sind. – Mia nutzt dasselbe Video für ihr Referat.
 - Lösung: Der Zweck hängt davon ab, wozu jemand es nutzt.
 - Erklärung: Frag immer, wozu du etwas nutzt, nicht nur, was du nutzt.
 - Link: [../?via=tutor#tablet](../?via=tutor#tablet)

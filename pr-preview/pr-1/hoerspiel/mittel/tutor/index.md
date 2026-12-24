@@ -82,9 +82,9 @@ Womit ein Hörspiel arbeitet:
 - Aufgabe: In einem Hörspiel hörst du Schritte auf knarrendem Holz und jemanden, der leise flüstert. Was macht das mit dir?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es klingt vor allem lustig – Knarren und Flüstern klingen eher, als ob jemand heimlich unterwegs ist.
+  - ✗ Es klingt gemütlich, wie ein Nachmittag zu Hause – Knarren und Flüstern lassen eher aufhorchen.
   - ✓ Es macht neugierig und etwas unheimlich – Leises Flüstern und knarrendes Holz lassen dich lauschen.
-  - ✗ Es macht gar nichts, denn man sieht nichts – Gerade weil du nichts siehst, hörst du genauer hin.
+  - ✗ Es macht traurig, wie bei einem Abschied – Nichts in den Geräuschen spricht von Trauer.
 - Lösung: Es macht neugierig und etwas unheimlich
 - Erklärung: Im Hörspiel erzählen auch die Klänge.
 - Link: [../?via=tutor#knarren](../?via=tutor#knarren)

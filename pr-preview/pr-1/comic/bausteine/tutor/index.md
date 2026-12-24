@@ -84,7 +84,7 @@ Gedankenblase und Sprechblase sehen ähnlich aus. Die anderen Figuren hören nur
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ein Geräusch, das du dir beim Lesen vorstellen sollst – Die großen Buchstaben machen das Niesen hörbar.
-  - ✗ Den Namen des Kühlschranks – Namen stehen nicht so groß und schräg in der Luft. Lies das Wort laut.
+  - ✗ Ein Wort, das Ben laut sagt – Dann stünde es in einer Sprechblase mit Spitze zu Ben.
   - ✗ Was eine Figur denkt – Gedanken stehen in einer Blase. Hier steht das Wort frei im Bild.
 - Lösung: Ein Geräusch, das du dir beim Lesen vorstellen sollst
 - Erklärung: Comics zeigen Geräusche mit Wörtern.
@@ -195,7 +195,7 @@ Gedankenblase und Sprechblase sehen ähnlich aus. Die anderen Figuren hören nur
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Mit Bewegungslinien neben dem Glas – Striche zeigen, dass sich das Glas bewegt.
-  - ✗ Mit einem Blocktext „Tisch“ – Das nennt den Ort, aber keine Bewegung.
+  - ✗ Mit einem Blocktext „Kurz darauf“ – Der Blocktext erzählt von der Zeit. Er zeigt keine Bewegung.
   - ✗ Mit einer Gedankenblase über dem Glas – Ein Glas denkt normalerweise nicht, und Bewegung zeigt sie auch nicht.
 - Lösung: Mit Bewegungslinien neben dem Glas
 - Erklärung: Bewegungslinien lassen ein stilles Bild bewegt wirken.

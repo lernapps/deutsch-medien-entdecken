@@ -134,7 +134,7 @@ Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: D
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist – In der Stille fällt ein einzelnes Geräusch besonders auf.
-  - ✗ Damit die Szene kürzer wird – Stille braucht Zeit. Kürzer wird nichts.
+  - ✗ Damit man erfährt, wo die Szene spielt, mehr nicht – Ein Tropfen verrät etwas vom Ort, soll aber vor allem gespannt machen.
   - ✗ Weil ein Hörspiel immer so anfangen muss – Es gibt viele Anfänge. Hier soll es unheimlich beginnen.
 - Lösung: Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist
 - Erklärung: Stille schafft Erwartung.
