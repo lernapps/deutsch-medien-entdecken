@@ -55,7 +55,7 @@ das viel zu weit ist. Danach zeigt die Suche **Treffer**: Titel, Adresse und ein
 Frage und Suchwörter:
 - Deine Frage | Gute Suchwörter
 - Wie alt wird eine Schildkröte? | Schildkröte Alter
-- Was frisst ein Igel im Winter? | Igel Winter Futter
+- Was frisst ein Igel im Herbst? | Igel Herbst Futter
 
 **Merke: Typischer Fehler**
 
@@ -157,8 +157,7 @@ Erst die Wörter, dann die Treffer. Deine Checkliste beginnt mit der Frage „Pa
   - Nr. 56: Wähle genau drei Suchwörter. Deine Frage: Wie trinkt ein Elefant mit dem Rüssel? - mit - Elefant - Tiere - Spielzeug - Rüssel - trinkt - Wie → Lösung: Passende Suchwörter: Elefant, trinkt, Rüssel.
   - Nr. 57: Wähle genau drei Suchwörter. Deine Frage: Wie viele Stunden schläft ein Koala? - Wie - schläft - viele - Zoo - Stunden - Tiere - Koala → Lösung: Passende Suchwörter: Koala, schläft, Stunden.
   - Nr. 58: Wähle genau drei Suchwörter. Deine Frage: Wie schnell läuft ein Strauß? - Wie - schnell - Vögel - läuft - ein - Strauß - Blumen → Lösung: Passende Suchwörter: Strauß, läuft, schnell.
-  - Nr. 59: Wähle genau drei Suchwörter. Deine Frage: Wie schnell läuft ein Strauß? - ein - Vögel - Blumen - schnell - Wie - Strauß - läuft → Lösung: Passende Suchwörter: Strauß, läuft, schnell.
-- Hier stehen die Nummern 1 bis 59 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe treffer-wahl
 
@@ -229,21 +228,28 @@ Erst die Wörter, dann die Treffer. Deine Checkliste beginnt mit der Frage „Pa
   - Nr. 56: Die Suche hat vier Treffer. Welcher beantwortet deine Frage? Deine Frage: Wie trinkt ein Elefant mit dem Rüssel? - Anzeige: Elefanten-Trinkhalm – jetzt nur 4,50 € (halm-shop.example): So trinkst du wie ein Elefant! - So trinkt der Elefant mit dem Rüssel (zoo-musterstadt.example/elefant): Eine Tierpflegerin erklärt, wie das Wasser ins Maul kommt. - Wie alt wird ein Elefant? (zoo-musterstadt.example/elefant-alter): Elefanten werden sehr alt. - Die schönsten Tierfotos (foto-tiere.example): Bilder von Tieren aus aller Welt. → Lösung: Der passende Treffer ist „So trinkt der Elefant mit dem Rüssel“.
   - Nr. 57: Die Suche hat vier Treffer. Welcher beantwortet deine Frage? Deine Frage: Wie viele Stunden schläft ein Koala? - Koala: So lange schläft er am Tag (zoo-musterstadt.example/koala): Unsere Tierpflegerin erklärt, wie viele Stunden ein Koala schläft. - Anzeige: Schlafen wie ein Koala – Kissen jetzt kaufen (kissen-laden.example): Nur heute 9,99 €. Wie viele Stunden schläfst du? - Tiere aus aller Welt (tier-allerlei.example): Fotos und Spiele zu vielen Tieren. - Was frisst ein Koala? (zoo-musterstadt.example/koala-futter): Alles über die Blätter, die Koalas am liebsten haben. → Lösung: Der passende Treffer ist „Koala: So lange schläft er am Tag“.
   - Nr. 58: Die Suche hat vier Treffer. Welcher beantwortet deine Frage? Deine Frage: Wie schnell läuft ein Strauß? - Laufvogel Strauß: So schnell ist er (vogelwarte.example/strauss): Eine Biologin beschreibt, wie schnell der Strauß läuft. - Anzeige: Blumenstrauß schnell geliefert (blumen-bote.example): Heute bestellt, morgen da. Ab 12 €. - Wie groß ist ein Straußenei? (vogelwarte.example/ei): Das größte Ei der Vogelwelt. - Vögel im Garten (garten-voegel.example): Amsel, Meise und Fink erkennen. → Lösung: Der passende Treffer ist „Laufvogel Strauß: So schnell ist er“.
-  - Nr. 59: Die Suche hat vier Treffer. Welcher beantwortet deine Frage? Deine Frage: Wie schnell läuft ein Strauß? - Wie groß ist ein Straußenei? (vogelwarte.example/ei): Das größte Ei der Vogelwelt. - Anzeige: Blumenstrauß schnell geliefert (blumen-bote.example): Heute bestellt, morgen da. Ab 12 €. - Laufvogel Strauß: So schnell ist er (vogelwarte.example/strauss): Eine Biologin beschreibt, wie schnell der Strauß läuft. - Vögel im Garten (garten-voegel.example): Amsel, Meise und Fink erkennen. → Lösung: Der passende Treffer ist „Laufvogel Strauß: So schnell ist er“.
-- Hier stehen die Nummern 1 bis 59 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe erster-treffer
 
-- Aufgabe: Der oberste Treffer beantwortet deine Frage am besten, weil er oben steht.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Die Reihenfolge sagt nicht, ob eine Seite passt. Anzeigen stehen oft oben.
+- Aufgabe: Tom will wissen, was ein Igel im Herbst frisst. Er klickt sofort auf den obersten Treffer: „Anzeige: Igel-Häuschen, jetzt kaufen“. Was war sein Fehler?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Er hat nicht gelesen, dass es eine Anzeige ist – Die Anzeige verkauft etwas. Seine Frage beantwortet sie nicht.
+  - ✗ Er hätte den untersten Treffer nehmen müssen – Auch der unterste Platz sagt nichts darüber, ob eine Seite passt.
+  - ✗ Er hätte mehr Wörter eintippen müssen – Entscheidend ist hier, dass er Titel und Anzeige nicht gelesen hat.
+- Lösung: Er hat nicht gelesen, dass es eine Anzeige ist
+- Erklärung: Lies Titel und Vorschau, und achte auf das Wort „Anzeige“.
 - Link: [../?via=tutor#erster-treffer](../?via=tutor#erster-treffer)
 
 ### Aufgabe frage-woerter
 
-- Aufgabe: Welche Suchwörter passen zu welcher Frage?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Wie alt wird ein Igel? – Igel Alter; Was frisst ein Igel? – Igel Futter; Wo schläft ein Igel im Winter? – Igel Winterschlaf Nest; Wie schwer ist ein Igel? – Igel Gewicht
-- Erklärung: Gute Suchwörter nennen das Tier und genau das, was du wissen willst.
+- Aufgabe: Du suchst „Igel“ und bekommst sehr viele Seiten. Du willst wissen, wo ein Igel den Winter verbringt. Welche Suche hilft am meisten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Igel Tier Natur – Diese Wörter sagen nichts über den Winter. Die Suche bleibt weit.
+  - ✓ Igel Winterschlaf Nest – Die Wörter nennen genau, was du wissen willst.
+  - ✗ Igel Winter Geschenk – Mit „Geschenk“ findest du eher Dinge zum Kaufen.
+- Lösung: Igel Winterschlaf Nest
+- Erklärung: Füge das Wort hinzu, das zu deiner Frage gehört.
 - Link: [../?via=tutor#frage-woerter](../?via=tutor#frage-woerter)

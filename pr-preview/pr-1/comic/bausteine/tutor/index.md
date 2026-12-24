@@ -175,10 +175,14 @@ Gedankenblase und Sprechblase sehen ähnlich aus. Die anderen Figuren hören nur
 
 ### Aufgabe nur-laut
 
-- Aufgabe: Alles, was in einer Gedankenblase steht, hören auch die anderen Figuren.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Gedanken hört niemand außer der Leserin oder dem Leser.
+- Aufgabe: In einem Panel steht über Ben eine Gedankenblase: „Ich mag dich.“ Lea antwortet darauf: „Ich dich auch!“ Was stimmt daran nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Lea kann Bens Gedanken gar nicht hören. – Gedanken hört nur, wer liest. Dafür müsste Ben es aussprechen.
+  - ✗ Lea müsste auch in einer Gedankenblase antworten. – Sie darf sprechen. Das Problem ist, dass sie Bens Gedanken nicht kennen kann.
+  - ✗ Eine Gedankenblase darf keinen Satz enthalten. – In Gedankenblasen stehen oft ganze Sätze.
+- Lösung: Lea kann Bens Gedanken gar nicht hören.
+- Erklärung: Die anderen Figuren hören nur, was in Sprechblasen steht.
 - Link: [../?via=tutor#nur-laut](../?via=tutor#nur-laut)
 
 ### Aufgabe fallen

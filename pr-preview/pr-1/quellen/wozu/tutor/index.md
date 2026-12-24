@@ -167,10 +167,10 @@ Jetzt sind es drei Fragen. Achte auf Anzeigen am Rand.
 
 ### Aufgabe zweck-saetze
 
-- Aufgabe: Welcher Satz verrät welchen Zweck?
+- Aufgabe: Welcher Satz verrät welchen Zweck? Achte darauf, was der Satz von dir will.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Ein Elefant saugt Wasser in den Rüssel.“ – informieren; „Strohhalm vergessen? Der Elefant hat ihn angewachsen.“ – unterhalten; „Jetzt nur 4,50 € – bestell deinen Riesentrinkhalm!“ – verkaufen; „Alle müssen Elefanten schützen, das ist doch klar!“ – überzeugen
-- Erklärung: Meinung und Befehl überzeugen, Preis und Aufforderung verkaufen.
+- Lösung: „Forscher staunen: Mit unserem Halm trinkst du wie ein Elefant, nur 4,50 €.“ – verkaufen; „Ein Elefant beim Friseur: Rüssel schneiden oder nur föhnen?“ – unterhalten; „Der Elefant saugt Wasser in den Rüssel und spritzt es dann ins Maul.“ – informieren; „Wer Tiere mag, kann gar nicht anders, als Elefanten zu schützen.“ – überzeugen
+- Erklärung: Auch ein Satz, der nach Wissen klingt, kann verkaufen.
 - Link: [../?via=tutor#zweck-saetze](../?via=tutor#zweck-saetze)
 
 ### Aufgabe grenzfall

@@ -77,9 +77,9 @@ Jetzt prüfst du alle vier Fragen. Such die Quellenzeile.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Forscher haben das herausgefunden.“ – Welche Forscher? Du kannst nirgends nachsehen.
   - ✗ „Das steht überall im Internet.“ – Vieles steht oft im Netz und ist trotzdem falsch. Du hast keine Stelle.
-  - ✓ „Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34“ – Du kannst das Buch holen und Seite 34 lesen.
+  - ✓ „Quelle: Buch ‚Beuteltiere‘, Wolkenverlag, Seite 34“ – Du kannst das Buch holen und Seite 34 lesen.
   - ✗ „Alle wissen das.“ – Damit nennt niemand eine Stelle zum Nachsehen.
-- Lösung: „Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34“
+- Lösung: „Quelle: Buch ‚Beuteltiere‘, Wolkenverlag, Seite 34“
 - Erklärung: Ein Beleg sagt, wo du nachsehen kannst.
 - Link: [../?via=tutor#nachpruefen](../?via=tutor#nachpruefen)
 
@@ -159,15 +159,15 @@ Jetzt prüfst du alle vier Fragen. Such die Quellenzeile.
 
 ### Aufgabe welche-belege
 
-- Aufgabe: Welche Angaben sind Belege?
+- Aufgabe: Welche Angaben kannst du nachprüfen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Wiegeliste des Tierparks Musterstadt“ – Man kann im Tierpark nach der Liste fragen.
-  - ✗ „Experten zufolge“ – Keine Person und keine Stelle zum Nachsehen.
+  - ✓ „Wiegeliste des Tierparks Musterstadt, März“ – Man kann im Tierpark nach dieser Liste fragen.
+  - ✗ „Laut einem Buch“ – Welches Buch, welche Seite? So kannst du nicht nachsehen.
   - ✓ „Infotafel am Elefantengehege, Zoo Musterstadt“ – Die Tafel kann man selbst ansehen.
-  - ✗ „Ich bin mir ganz sicher.“ – Sicherheit ist kein Beleg.
-- Lösung: „Wiegeliste des Tierparks Musterstadt“; „Infotafel am Elefantengehege, Zoo Musterstadt“
-- Erklärung: Belege nennen eine prüfbare Stelle.
+  - ✗ „Quelle: Internet“ – Das Internet ist keine Stelle. Welche Seite ist gemeint?
+- Lösung: „Wiegeliste des Tierparks Musterstadt, März“; „Infotafel am Elefantengehege, Zoo Musterstadt“
+- Erklärung: Ein Beleg nennt eine Stelle, die man finden kann.
 - Link: [../?via=tutor#welche-belege](../?via=tutor#welche-belege)
 
 ### Aufgabe zwei-fachleute

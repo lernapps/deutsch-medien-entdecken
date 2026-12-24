@@ -53,7 +53,7 @@ zu fragen: **Wer steht dahinter?** Danach weißt du, an welchen Stellen du die A
 ### Zwei Stellen, eine Frage
 
 Wer hinter einer Seite steckt, steht meist an zwei Stellen. Die **Autorzeile** nennt, wer den Text
-geschrieben hat, und oft auch den Beruf. Sie steht oft über dem Text. Das **Impressum** steht oft ganz unten.
+geschrieben hat, und oft auch den Beruf. Sie steht oft über dem Text. Das **Impressum** steht oft ganz unten, oder unten führt ein Link dorthin.
 
 - **Impressum**: Die Angaben dazu, wer für eine Seite verantwortlich ist, mit Name und Anschrift.
 

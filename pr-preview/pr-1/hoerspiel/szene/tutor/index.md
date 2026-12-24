@@ -107,14 +107,14 @@ Viele Geräusche gleichzeitig machen eine Szene nicht spannender. Jedes Mittel s
 
 ### Aufgabe aufloesung
 
-- Aufgabe: Welche Änderung macht die Auflösung am Ende hörbar?
+- Aufgabe: Stell dir vor, am Ende wird die fröhliche Flöte gestrichen. Nur der Schalter klickt, die tiefe Musik spielt weiter. Wie wirkt der Schluss?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die tiefe Musik wird noch lauter – Dann klänge es noch bedrohlicher.
-  - ✓ Nach dem Klick spielt eine fröhliche Flöte und Ben lacht – Die Stimmung wechselt von unheimlich zu fröhlich.
-  - ✗ Mia flüstert weiter wie vorher – Dann bleibt die Stimmung wie sie war.
-- Lösung: Nach dem Klick spielt eine fröhliche Flöte und Ben lacht
-- Erklärung: Wechselt die Stimmung, wechseln die Mittel.
+  - ✓ Noch immer unheimlich, obwohl Ben lacht. – Die tiefe Musik hält die Stimmung fest und widerspricht dem Lachen.
+  - ✗ Genauso fröhlich wie vorher. – Ohne den Wechsel der Musik fehlt die Entwarnung im Ohr.
+  - ✗ Ganz ohne Stimmung, weil es um ein Licht geht. – Musik erzeugt immer eine Stimmung, auch beim Lichtschalten.
+- Lösung: Noch immer unheimlich, obwohl Ben lacht.
+- Erklärung: Wechselt die Musik nicht, wechselt auch die Stimmung kaum.
 - Link: [../?via=tutor#aufloesung](../?via=tutor#aufloesung)
 
 ### Aufgabe welche-regie

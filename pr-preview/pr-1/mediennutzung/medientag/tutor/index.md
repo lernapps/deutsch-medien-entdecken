@@ -68,14 +68,14 @@ Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **
 
 ### Aufgabe beschreibung
 
-- Aufgabe: Welcher Satz beschreibt eine Mediennutzung genau?
+- Aufgabe: In welchem Satz fehlt, wozu das Medium genutzt wurde?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich war den ganzen Tag am Gerät. – Das sagt weder was du getan hast noch wozu.
-  - ✓ Ich habe eine halbe Stunde ein Hörspiel gehört, um mich zu entspannen. – Medium, Dauer und Zweck stehen da.
-  - ✗ Medien sind schlecht. – Das ist eine Meinung. Es beschreibt nicht, was du getan hast.
-- Lösung: Ich habe eine halbe Stunde ein Hörspiel gehört, um mich zu entspannen.
-- Erklärung: Eine gute Beschreibung nennt Medium, Dauer und Zweck.
+  - ✓ Ich habe eine halbe Stunde lang am Tablet ein Video angeschaut. – Medium und Dauer stehen da, der Zweck fehlt.
+  - ✗ Ich habe eine halbe Stunde ein Hörspiel gehört, um mich auszuruhen. – Der Zweck steht da, um sich auszuruhen.
+  - ✗ Ich habe zehn Minuten meiner Oma geschrieben, um von der Schule zu erzählen. – Der Zweck steht da, um zu erzählen.
+- Lösung: Ich habe eine halbe Stunde lang am Tablet ein Video angeschaut.
+- Erklärung: Eine genaue Beschreibung nennt Medium, Dauer und Zweck.
 - Link: [../?via=tutor#beschreibung](../?via=tutor#beschreibung)
 
 ### Aufgabe lang-schlecht

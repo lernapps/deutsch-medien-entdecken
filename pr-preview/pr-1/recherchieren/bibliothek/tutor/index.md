@@ -76,14 +76,14 @@ Nimm das passende Buch, schau ins Register und wähle die Seite.
 
 ### Aufgabe welches-buch
 
-- Aufgabe: Du willst wissen, wie ein Elefant trinkt. Drei Bücher stehen im Regal. Welches nimmst du zuerst?
+- Aufgabe: Du willst wissen, wie ein Elefant trinkt. Zwei Sachbücher: In „Tiere Afrikas“ steht im Register nur „Elefant 12“. In „Elefanten verstehen“ steht im Inhalt das Kapitel „Der Rüssel“. Welches nimmst du zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Ella, die freche Elefantin“ (Geschichte) – Geschichten erzählen Erfundenes. Sie sind nicht dafür gemacht, dir Tatsachen zu erklären.
-  - ✓ „Elefanten verstehen“ (Sachbuch) – Ein Sachbuch zum Thema erklärt Tatsachen.
-  - ✗ „Reisen mit dem Zug“ (Sachbuch) – Ein Sachbuch, aber zu einem anderen Thema.
-- Lösung: „Elefanten verstehen“ (Sachbuch)
-- Erklärung: Nimm ein Sachbuch zu deinem Thema.
+  - ✗ „Tiere Afrikas“, weil es mehr Tiere enthält – Mehr Tiere heißt oft weniger über jedes einzelne.
+  - ✓ „Elefanten verstehen“, weil ein Kapitel zu deiner Frage passt – Das Inhaltsverzeichnis zeigt, dass dort über den Rüssel geschrieben wird.
+  - ✗ Egal, denn beide sind Sachbücher – Schau ins Inhaltsverzeichnis und ins Register, ehe du wählst.
+- Lösung: „Elefanten verstehen“, weil ein Kapitel zu deiner Frage passt
+- Erklärung: Inhaltsverzeichnis und Register zeigen, welches Buch deine Frage beantwortet.
 - Link: [../?via=tutor#welches-buch](../?via=tutor#welches-buch)
 
 ### Aufgabe buch-wahl
