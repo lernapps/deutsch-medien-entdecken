@@ -101,7 +101,7 @@ export const unanswered = (props: Props, _lang?: string): string => text(props.m
 export const STELLEN: Record<string, string> = {
   panel: "der Rahmen um das erste Bild",
   block: "der Kasten mit „Spät am Abend.“",
-  gedanke: "die Wolke mit „Ein Joghurt wäre gut.“ und kleinen Kreisen zu Ella",
+  gedanke: "die Wolke mit „Ein Joghurt wäre jetzt gut.“ und kleinen Kreisen zu Ella",
   laut: "das große Wort „HATSCHI!“",
   linien: "die Striche neben dem wackelnden Kühlschrank",
   sprech: "die Blase mit Spitze und „Gesundheit!“",

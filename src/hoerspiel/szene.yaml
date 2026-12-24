@@ -34,7 +34,7 @@ blocks:
 
           (Stille. Dann: ein Tropfen.)
           MIA (flüstert): Hörst du das?
-          BEN (zittert): Das kommt aus dem Raum mit den Wirbeltieren.
+          BEN (zittert): Das kommt aus dem Raum mit den Fischen.
           (Schritte auf dem Holzboden. Die Musik wird tiefer.)
           MIA (schnell): Licht an, sofort!
           (Schalter klickt. Fröhliche Flöte.)
@@ -121,6 +121,8 @@ blocks:
     id: uebung
     title: Deine Szene
     blocks:
+      - type: text
+        text: "Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: Du hast gesucht, geprüft und selbst erzählt."
       - type: open-task
         id: eigene-szene
         task: "Schreib eine kurze Hörspielszene (4 bis 8 Zeilen) zu „Ein Tier in unserer Ausstellung bewegt sich“. Lege vorher die Stimmung fest. Nutze Regieanweisungen."

@@ -9,8 +9,12 @@ scope: |
 blocks:
   - type: section
     id: einstieg
-    title: Augen zu
+    title: Stell es dir vor
     blocks:
+      - type: text
+        text: |
+          Ein Hörspiel kennt keine Bilder. Hier hörst du nichts: Du liest, was zu hören wäre, und stellst es dir mit
+          geschlossenen Augen vor.
       - type: single-choice
         id: knarren
         text: "In einem Hörspiel hörst du Schritte auf knarrendem Holz und jemanden, der leise flüstert. Was macht das mit dir?"

@@ -89,7 +89,7 @@
       }
     geschichte:
       {
-        titel: "Ella, die freche Elefantin",
+        titel: "Elli, die freche Elefantin",
         art: Geschichte,
         inhalt: ["Der erste Schultag", "Das große Wettrennen", "Nach Hause"],
         register: [],

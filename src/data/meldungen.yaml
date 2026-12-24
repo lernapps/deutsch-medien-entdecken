@@ -45,7 +45,7 @@
 # Rückmeldungen: nennen, was nicht passt und wo man nachschaut, nie die Lösung.
 - {
     id: r.wer.fach,
-    text: "Wer? Du sagst: Name mit Fachbezug. Schau bei „{sAutor}“ und „{sFuss}“ nach: Steht dort ein Name? Und was arbeitet die Person – hat das mit der Frage zu tun?",
+    text: "Wer? Du sagst: Name mit Fachbezug. Schau bei „{sAutor}“ nach, bei einer Internetseite auch im Impressum: Steht dort ein Name? Und was arbeitet die Person – hat das mit der Frage zu tun?",
   }
 - {
     id: r.wer.ohne,
@@ -53,7 +53,7 @@
   }
 - {
     id: r.wer.unbekannt,
-    text: "Wer? Du sagst: unbekannt. Schau bei „{sAutor}“ und „{sFuss}“ nach: Steht dort wirklich nirgends ein Name?",
+    text: "Wer? Du sagst: unbekannt. Schau bei „{sAutor}“ nach, bei einer Internetseite auch im Impressum: Steht dort wirklich nirgends ein Name?",
   }
 - {
     id: r.wann.passt,

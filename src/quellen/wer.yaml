@@ -41,6 +41,9 @@ blocks:
           Wer hinter einer Seite steckt, steht meist an zwei Stellen. Die **Autorzeile** nennt, wer den Text
           geschrieben hat, und oft auch den Beruf. Sie steht oft über dem Text. Das **Impressum** steht oft ganz unten, oder unten führt ein Link dorthin.
       - type: definition
+        term: Fachbezug
+        explanation: Jemand hat durch Beruf oder Aufgabe mit dem Thema zu tun.
+      - type: definition
         term: Impressum
         explanation: Die Angaben dazu, wer für eine Seite verantwortlich ist, mit Name und Anschrift.
       - type: text
@@ -56,7 +59,7 @@ blocks:
         caption: Was bedeutet das, was du findest?
         header: [Du findest, Wer?]
         rows:
-          - ["„Von Dr. Lea Brück, Tierärztin im Zoo“", Name mit Fachbezug]
+          - ["„Von Dr. Anke Brück, Tierärztin im Zoo“", Name mit Fachbezug]
           - ["„Von Herrn Ott, verkauft Autos“", Name ohne Fachbezug]
           - ["„Thema: Tiere“, unten nur „Datenschutz“, kein Impressum", unbekannt]
           - ["Beitrag: nur das Profil „tierfan_77“", unbekannt]
@@ -111,7 +114,7 @@ blocks:
         explanation: Fehlt die Autorzeile, hilft das Impressum.
       - type: multiple-choice
         id: fachbezug
-        text: Jonas Feld ist Biologe im Museum und forscht über Spinnen. Für welche Suchfragen hat er Fachbezug?
+        text: Karl Feld ist Biologe im Museum und forscht über Spinnen. Für welche Suchfragen hat er Fachbezug?
         options:
           - text: Wie spinnt eine Spinne ihr Netz?
             correct: true

@@ -96,7 +96,7 @@ blocks:
         explanation: Lange, abgeschlossene Geschichten in Comicform nennt man oft Graphic Novel.
       - type: open-task
         id: eigener-streifen
-        task: "Plane einen eigenen Streifen mit drei Panels zum Thema „Ein Tier in unserer Ausstellung tut etwas Unerwartetes“. Schreibe für jedes Panel, was man sieht, und den Text in Blase oder Kasten."
+        task: "Plane einen eigenen Comicstreifen (eine Reihe aus drei Panels) zum Thema „Ein Tier in unserer Ausstellung tut etwas Unerwartetes“. Schreibe für jedes Panel, was man sieht, und den Text in Blase oder Kasten."
         points:
           - {
               text: "Drei Panels mit klarer Reihenfolge, und zwischen ihnen bleibt etwas zum Dazudenken.",

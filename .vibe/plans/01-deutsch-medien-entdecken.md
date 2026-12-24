@@ -37,6 +37,13 @@ Kinder recherchieren zu einer Suchfrage, prüfen Quellen mit vier Fragen (Wer? W
 
 ## Notes
 
+Prüfung der ganzen App (Kind- und Deutsch-Unteragent), behoben: Urteil zählt „Fachleute sagen“ nicht als Beleg;
+Checkliste wertet „Wer?“ nicht, wenn der Treffer nicht passt; zwei Adressen beim Vergleichen; Profil statt Autorzeile in
+Hinweisen; Stimmungen mit zwei richtigen Fächern; Comic-Lücken gezeichnet, Gedankenblase als Wolke; doppelte Namen;
+Figuren eingeführt; Hörspiel ohne Ton erklärt; leichte Aufgaben ersetzt. Offen: Ordnen-Aufgaben bleiben Sätze; die
+Rückmeldung der Runtime bei Wahr/Falsch und Zuordnen nennt keinen Grund (Fund an der Vorlage); Überblicksgeschichte
+„Rekorde“ trägt nicht in jede Frage.
+
 <!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
 
 Aufgabe: lernapps/apps#1488 (gelesen im Spiegel `docs/konzepte/epic/` von lernapps/app-templates, Branch `konzepte/deutsch`; lernapps/apps ist in dieser Session gesperrt). Regeln des Epics mit Nachträgen 1–5.

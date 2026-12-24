@@ -10,6 +10,8 @@ blocks:
     id: einstieg
     title: Ein Kühlschrank niest
     blocks:
+      - type: text
+        text: "Ella, 10 Jahre alt, schleicht spät am Abend in die Küche. Ihr Abenteuer mit dem Kühlschrank wird dein erster Comic."
       - type: single-choice
         id: woran-erkennst
         text: "In einem Comic steht in großen Buchstaben „HATSCHI!“ neben einem Kühlschrank. Was zeigt das?"
@@ -28,6 +30,9 @@ blocks:
     id: regel
     title: Sechs Fachwörter
     blocks:
+      - type: definition
+        term: Panel
+        explanation: Ein einzelnes Bildfeld eines Comics.
       - type: table
         caption: Woran du sie erkennst
         header: [Fachwort, Erkennen]

@@ -29,6 +29,9 @@ blocks:
     title: Inhalt und Register
     blocks:
       - type: definition
+        term: Sachbuch
+        explanation: Ein Buch, das Tatsachen erklärt. Es erzählt keine erfundene Geschichte.
+      - type: definition
         term: Inhaltsverzeichnis
         explanation: Liste der Kapitel am Anfang eines Buches, mit den Seitenzahlen.
       - type: definition

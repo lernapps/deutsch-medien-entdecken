@@ -29,6 +29,9 @@ blocks:
     id: regel
     title: Aus der Frage werden Suchwörter
     blocks:
+      - type: definition
+        term: Suchwörter
+        explanation: Die wichtigen Wörter deiner Frage, die du in die Suche tippst.
       - type: text
         text: |
           **Suchwörter** sind die wichtigen Wörter deiner Frage. Lass Füllwörter weg (wie, ein, bitte). Nimm kein Wort,
@@ -51,7 +54,7 @@ blocks:
     title: Jetzt suchst du
     blocks:
       - type: text
-        text: Erst die Wörter, dann die Treffer. Deine Checkliste beginnt mit der Frage „Passt der Treffer zu deiner Frage?“
+        text: "Erst die Wörter, dann die Treffer. Dafür gibt es später eine Checkliste. Ihre erste Frage lautet: „Passt der Treffer zu meiner Suchfrage?“"
       - type: vue-component
         id: woerter-wahl
         component: SuchSimulation

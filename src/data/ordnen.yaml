@@ -28,7 +28,7 @@
         hinweis: "„Gesundheit“ sagt man nach einem Niesen.",
       }
 - id: drachen
-  auftrag: Auch diese Geschichte ist durcheinander.
+  auftrag: Diese Geschichte ist durcheinander.
   saetze:
     - {
         id: d1,

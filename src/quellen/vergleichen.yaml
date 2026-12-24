@@ -63,7 +63,7 @@ blocks:
           rejected:
             - { seed: 1, answer: { wahl: A } }
       - type: text
-        text: Jetzt ist es schwerer. Sie unterscheiden sich nur in **einer** Antwort.
+        text: Jetzt ist es schwerer. Nur bei **einer** der vier Fragen fällt die Antwort anders aus.
       - type: vue-component
         id: vergleich-eine
         component: QuellenCheck

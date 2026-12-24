@@ -106,8 +106,8 @@ const alt = computed(
         <circle cx="200" cy="108" r="14" />
         <path d="M200 122 v22 M200 130 l-14 10 M200 130 l14 10" />
       </g>
-      <text x="242" y="39" text-anchor="middle">Ein Joghurt</text>
-      <text x="242" y="55" text-anchor="middle">wäre gut.</text>
+      <text x="242" y="39" text-anchor="middle">Ein Joghurt wäre</text>
+      <text x="242" y="55" text-anchor="middle">jetzt gut.</text>
       <!-- Bild 3: Niesen -->
       <text x="80" y="192" text-anchor="middle" class="co-laut">HATSCHI!</text>
       <g class="co-strich">
@@ -189,9 +189,66 @@ const alt = computed(
     </svg>
 
     <div v-else class="co-luecke">
-      <p class="co-panel">{{ task.luecke.vorher }}</p>
+      <figure class="co-panel">
+        <svg viewBox="0 0 160 120" aria-hidden="true" class="co-strich co-mini">
+          <template v-if="task.luecke.id === 'glas'">
+            <path d="M10 70 h120 M30 70 v45 M110 70 v45" />
+            <path d="M108 70 l-5 -32 h22 l-5 32" />
+            <path d="M40 70 q0 -26 20 -26 q20 0 20 26 M46 48 l-4 -14 l12 8 M74 48 l4 -14 l-12 8" />
+          </template>
+          <template v-if="task.luecke.id === 'ball'">
+            <circle cx="32" cy="44" r="10" />
+            <path d="M32 54 v30 M32 62 l-14 10 M32 62 l16 6 M32 84 l-10 24 M32 84 l20 16" />
+            <circle cx="68" cy="96" r="8" />
+            <path d="M100 20 h48 v60 h-48 z M124 20 v60 M100 50 h48" />
+            <path d="M46 96 h10" />
+          </template>
+          <template v-if="task.luecke.id === 'kuchen'">
+            <path d="M14 66 h130 M34 66 v50 M122 66 v50" />
+            <path d="M54 66 v-22 h52 v22 M54 52 h52" />
+            <circle cx="80" cy="36" r="5" />
+            <path d="M66 112 q-4 -22 14 -24 q18 -2 18 16 v8 z M72 90 l-6 -8 M94 90 l8 -6" />
+          </template>
+          <template v-if="task.luecke.id === 'pflanze'">
+            <path d="M56 80 h48 l-8 36 h-32 z M54 80 h52" />
+            <circle cx="80" cy="56" r="4" />
+            <path d="M80 62 v8 M76 66 l4 4 l4 -4" />
+          </template>
+        </svg>
+        <figcaption>{{ task.luecke.vorher }}</figcaption>
+      </figure>
       <p class="co-zwischen" aria-hidden="true">?</p>
-      <p class="co-panel">{{ task.luecke.nachher }}</p>
+      <figure class="co-panel">
+        <svg viewBox="0 0 160 120" aria-hidden="true" class="co-strich co-mini">
+          <template v-if="task.luecke.id === 'glas'">
+            <path d="M10 60 h100 M30 60 v55 M90 60 v55" />
+            <path d="M42 60 q0 -26 20 -26 q20 0 20 26 M48 38 l-4 -14 l12 8 M76 38 l4 -14 l-12 8" />
+            <ellipse cx="128" cy="108" rx="26" ry="7" />
+            <path d="M118 104 l8 -10 l4 12 z M136 108 l12 -8 l-2 12 z" />
+          </template>
+          <template v-if="task.luecke.id === 'ball'">
+            <circle cx="36" cy="44" r="10" />
+            <path d="M36 54 v30 M36 62 l16 -8 l-8 -6 M36 62 l-14 10 M36 84 l-10 24 M36 84 l10 24" />
+            <path d="M90 20 h58 v68 h-58 z M119 20 v68 M90 54 h58" />
+            <path d="M126 30 l8 6 l8 -6 l-3 10 l6 6 l-9 0 l-3 8 l-4 -9 l-9 -1 l8 -6 z" />
+          </template>
+          <template v-if="task.luecke.id === 'kuchen'">
+            <path d="M14 66 h130 M34 66 v50 M122 66 v50" />
+            <ellipse cx="80" cy="63" rx="30" ry="3" />
+            <path d="M62 112 q-4 -22 14 -24 q18 -2 18 16 v8 z M68 90 l-6 -8 M90 90 l8 -6" />
+            <circle cx="78" cy="96" r="3" />
+            <path d="M100 60 l3 -2 M56 60 l-3 -2" />
+          </template>
+          <template v-if="task.luecke.id === 'pflanze'">
+            <path d="M36 80 h48 l-8 36 h-32 z M34 80 h52" />
+            <path d="M60 80 v-44 M60 64 l-16 -8 M60 56 l16 -8" />
+            <circle cx="60" cy="24" r="8" />
+            <path d="M60 4 v8 M60 36 v8 M40 24 h8 M72 24 h8 M46 10 l6 6 M68 32 l6 6 M46 38 l6 -6 M68 16 l6 -6" />
+            <path d="M108 70 h26 v24 h-26 z M108 76 l-14 -8 M134 72 q14 4 0 18" />
+          </template>
+        </svg>
+        <figcaption>{{ task.luecke.nachher }}</figcaption>
+      </figure>
     </div>
 
     <p>
@@ -258,6 +315,12 @@ const alt = computed(
   margin: 0;
   padding: 0.75rem;
   border: 3px solid var(--page-text);
+}
+.co-mini {
+  display: block;
+  width: 100%;
+  max-width: 16rem;
+  margin: 0 auto 0.5rem;
 }
 .co-zwischen {
   margin: 0.25rem 0;

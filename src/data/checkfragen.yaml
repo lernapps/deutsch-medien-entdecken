@@ -12,7 +12,7 @@
     nr: 2,
     kapitel: 2,
     text: "Wer? Weiß ich, wer dahintersteht, und kennt er sich aus?",
-    hinweis: "Suche die Autorzeile und das Impressum. Was arbeitet die Person?",
+    hinweis: "Suche die Autorzeile oder das Profil, bei einer Internetseite auch das Impressum. Was arbeitet die Person?",
   }
 - {
     id: wann,

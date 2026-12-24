@@ -136,12 +136,10 @@ export function generate(seed: number, props: Props): Task {
           });
     const schlecht = einer(kandidaten, next);
     const paar = [bau(gut, typ), bau(schlecht, typ)];
-    return {
-      modus,
-      aktiv,
-      urteilVerlangt: false,
-      quellen: next() < 0.5 ? paar : [paar[1] as Quelle, paar[0] as Quelle],
-    };
+    const [a, b] = next() < 0.5 ? paar : [paar[1] as Quelle, paar[0] as Quelle];
+    // Zwei Seiten haben zwei Adressen. Die zweite Stelle bekommt sie, damit die Adresse nichts verrät.
+    const zweite = b!.adresse ? { ...b!, adresse: b!.adresse.replace(".example", "-portal.example") } : b!;
+    return { modus, aktiv, urteilVerlangt: false, quellen: [a as Quelle, zweite] };
   }
 
   const typ = einer(typen, next).id;
