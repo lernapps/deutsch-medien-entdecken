@@ -5,59 +5,51 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Lernlandkarte Deutsch, Strang `deutsch/texte-medien`, Richtstufe 5-6 (intern; keine Klassenstufe in Texten der App).
+Auftrag: lernapps/apps#1488. Gemeinsame Konzepte K-11 (Quellen-Check) und K-02 (Checkliste), Beschreibungen im Branch
+`konzepte/deutsch` von lernapps/app-templates.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+`recherchieren` (Kapitel 1), `quellen-pruefen` (Kapitel 2), `eigene-mediennutzung` (Kapitel 3),
+`comic-und-graphic-novel` (Kapitel 4, recap `handlung-erschliessen`), `hoerspiel` (Kapitel 5). Die Seiten stehen im Plan
+`.vibe/plans/01-*.md`.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Geschichte: Die Klasse baut die Ausstellung „Rekorde der Tierwelt“. Jede Seite: Einstiegsaufgabe, Regel mit Beispiel,
+Gegenbeispiel und typischem Fehler, Übung mit Komponente, weitere Aufgaben von leicht zu schwer. Am Kapitelende eine
+offene Aufgabe (`open-task`) mit Selbstkontrolle. Jede Seite und die App haben `scope`.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„du“. Quellen-Check, Wer? Wann? Wozu? Belege?, „verlässlich / mit Vorsicht / nicht verlässlich“, Suchwörter, Treffer,
+Impressum (Glossar), Fachbezug. Keine echten Seiten, Marken, Personen; Adressen enden auf `.example`.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Quellen-Check (Komponente `QuellenCheck`, Daten `quellenthemen`, `quellentypen`, `meldungen`, `checkfragen`): aktive
+  Fragen je Seite wachsen (`aktiv`, `bisKapitel`), dazu `urteil` und `modus: vergleichen`.
+- Fragen der Runtime (single/multiple choice, true/false): je Seite mindestens zwei, gleich viele Optionen, richtige
+  Option an wechselnder Stelle, Ablenker aus demselben Thema.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Eigene Zeichnungen (SVG) oder Komponenten; Alt-Text und Bildunterschrift; nichts Fremdes.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Karte lernapps.net (Kartenseiten der Bausteine). Koala-Schlaf 18–22 h (Australian Koala Foundation, über Websuche).
+Impressum: § 5 DDG (IHK-Merkblätter). Übrige Sachsätze sind allgemein bekannt oder erfunden (Musterstadt).
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+Ordner mit `chapter.yaml` und Seiten, in `src/app.yaml` eintragen, Wortlisten nur in `src/data/`, Komponenten
+wiederverwenden, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Platzhalter in Meldungen nur aus Buchstaben (`{sAutor}`): Die Füllfunktion kennt keinen Unterstrich; ein Test prüft
+  jede Meldung auf übrig gebliebene Klammern.
