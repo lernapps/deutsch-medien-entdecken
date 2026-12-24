@@ -53,7 +53,7 @@ Regieanweisungen sagen, was man hört. So richtest du eine Szene ein und begrün
 
 (Stille. Dann: ein Tropfen.)
 MIA (flüstert): Hörst du das?
-BEN (zittert): Das kommt aus dem Raum mit den Wirbeltieren.
+BEN (zittert): Das kommt aus dem Raum mit den Fischen.
 (Schritte auf dem Holzboden. Die Musik wird tiefer.)
 MIA (schnell): Licht an, sofort!
 (Schalter klickt. Fröhliche Flöte.)
@@ -78,6 +78,8 @@ Viele Geräusche gleichzeitig machen eine Szene nicht spannender. Jedes Mittel s
 - Aufgabe `szene-ordnen` (unten)
 
 ### Deine Szene
+
+Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: Du hast gesucht, geprüft und selbst erzählt.
 
 - Aufgabe `eigene-szene` (unten)
 

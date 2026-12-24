@@ -43,7 +43,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Stimme, Geräusch, Musik und Stille: So entsteht im Ohr eine Stimmung.
 
-### Augen zu
+### Stell es dir vor
+
+Ein Hörspiel kennt keine Bilder. Hier hörst du nichts: Du liest, was zu hören wäre, und stellst es dir mit
+geschlossenen Augen vor.
 
 - Aufgabe `knarren` (unten)
 

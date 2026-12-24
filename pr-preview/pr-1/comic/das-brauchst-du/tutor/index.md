@@ -52,7 +52,7 @@ Fünf Fragen an jede Geschichte:
 - Frage | Beispiel
 - Wo spielt sie? (Ort) | in der Küche
 - Wann spielt sie? (Zeit) | spät am Abend
-- Wer kommt vor? (Figuren) | Ella und ein Kühlschrank
+- Wer kommt vor? (Figuren) | Ella, 10 Jahre alt, und ein Kühlschrank
 - Was passiert der Reihe nach? (Handlungsschritte) | Ella hat Hunger, öffnet die Tür, der Kühlschrank niest
 - Wo ist es am spannendsten? (Höhepunkt) | der Joghurt fliegt durch die Luft
 

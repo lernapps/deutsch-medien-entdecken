@@ -49,6 +49,8 @@ Aus deiner Frage werden Suchwörter, und aus der Trefferliste wählst du, was pa
 
 ### Aus der Frage werden Suchwörter
 
+- **Suchwörter**: Die wichtigen Wörter deiner Frage, die du in die Suche tippst.
+
 **Suchwörter** sind die wichtigen Wörter deiner Frage. Lass Füllwörter weg (wie, ein, bitte). Nimm kein Wort,
 das viel zu weit ist. Danach zeigt die Suche **Treffer**: Titel, Adresse und eine kurze Vorschau.
 
@@ -64,7 +66,7 @@ Lies Titel und Vorschau, bevor du klickst.
 
 ### Jetzt suchst du
 
-Erst die Wörter, dann die Treffer. Deine Checkliste beginnt mit der Frage „Passt der Treffer zu deiner Frage?“
+Erst die Wörter, dann die Treffer. Dafür gibt es später eine Checkliste. Ihre erste Frage lautet: „Passt der Treffer zu meiner Suchfrage?“
 
 - Aufgabe `woerter-wahl` (unten)
 
@@ -160,8 +162,7 @@ Erst die Wörter, dann die Treffer. Deine Checkliste beginnt mit der Frage „Pa
   - Nr. 57: Wähle genau drei Suchwörter. Deine Frage: Wie viele Stunden schläft ein Koala? - Wie - schläft - viele - Zoo - Stunden - Tiere - Koala → Lösung: Passende Suchwörter: Koala, schläft, Stunden.
   - Nr. 58: Wähle genau drei Suchwörter. Deine Frage: Wie schnell läuft ein Strauß? - Wie - schnell - Vögel - läuft - ein - Strauß - Blumen → Lösung: Passende Suchwörter: Strauß, läuft, schnell.
   - Nr. 59: Wähle genau drei Suchwörter. Deine Frage: Wie schnell läuft ein Strauß? - ein - Vögel - Blumen - schnell - Wie - Strauß - läuft → Lösung: Passende Suchwörter: Strauß, läuft, schnell.
-  - Nr. 60: Wähle genau drei Suchwörter. Deine Frage: Wie viele Stunden schläft ein Koala? - Koala - viele - Stunden - Zoo - Wie - Tiere - schläft → Lösung: Passende Suchwörter: Koala, schläft, Stunden.
-- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 59 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe treffer-wahl
 

@@ -45,6 +45,10 @@ Medien haben verschiedene Zwecke. Ein Gerät kann viele davon erfüllen.
 
 ### Ein Gerät, viele Zwecke
 
+Für die Ausstellung fragt sich die Klasse auch: Wie nutzen wir selbst Medien? Bei Quellen hast du gefragt,
+wozu jemand etwas **geschrieben** hat. Jetzt fragst du, wozu **du** ein Medium nutzt. Mia ist 11 Jahre alt.
+Ole, Ben, Lea und Jonas sind aus ihrer Klasse.
+
 - Aufgabe `tablet` (unten)
 
 ### Fünf Zwecke
