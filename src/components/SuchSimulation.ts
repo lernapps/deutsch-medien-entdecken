@@ -40,6 +40,16 @@ export interface Suchthema {
     geschichte: Buch;
     allgemein: Buch;
   };
+  /** Zweite Stufe: eine Frage mit zwei Bedingungen. anderes und allgemein erfüllen je nur eine. */
+  schwer?: {
+    frage: string;
+    woerter: string[];
+    zuWeit: string;
+    zuEng: string;
+    fuellwoerter: string[];
+    nebenbei: string;
+    treffer: Suchthema["treffer"];
+  };
 }
 
 export interface Props {
@@ -47,6 +57,7 @@ export interface Props {
   meldungen: Text[];
   /** @verbatim */
   art: string;
+  stufe?: number | undefined;
 }
 
 export interface Task {
@@ -68,7 +79,8 @@ const zahlen = (b: Buch): number[] => b.register.map((r) => Number(r.match(/\d+$
 export function generate(seed: number, props: Props): Task {
   const next = zufall(seed);
   next();
-  const thema = props.themen[Math.floor(next() * props.themen.length)] as Suchthema;
+  const basis = props.themen[Math.floor(next() * props.themen.length)] as Suchthema;
+  const thema = props.stufe === 2 ? { ...basis, ...basis.schwer } : basis;
   const art = props.art as Art;
   const karten = anders([...thema.woerter, thema.zuWeit, thema.zuEng, thema.nebenbei, ...thema.fuellwoerter], next);
   const treffer = anders<TrefferArt>(["passt", "anderes", "anzeige", "allgemein"], next);
@@ -114,7 +126,10 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     if (w.includes(t.nebenbei)) return m("r.s.neben", { wort: t.nebenbei });
     return m("r.s.fehlt");
   }
-  if (task.art === "treffer") return answer.treffer ? m(`r.s.${answer.treffer}`) : undefined;
+  if (task.art === "treffer") {
+    const halb = props.stufe === 2 && (answer.treffer === "anderes" || answer.treffer === "allgemein");
+    return answer.treffer ? m(halb ? "r.s.halb" : `r.s.${answer.treffer}`) : undefined;
+  }
   if (answer.buch === "geschichte") return m("r.s.geschichte");
   if (answer.buch === "allgemein") return m("r.s.keinStichwort");
   return m("r.s.falscheSeite");
@@ -172,6 +187,7 @@ export const about = {
   mistakes: [
     "Füllwörter, ein zu weites, zu enges oder nebensächliches Wort in die Suche geschrieben.",
     "Die Anzeige oder einen Treffer zu einer anderen Frage gewählt.",
+    "Bei zwei Bedingungen einen Treffer gewählt, der nur eine erfüllt.",
     "Eine Geschichte statt eines Sachbuchs genommen.",
   ],
 };

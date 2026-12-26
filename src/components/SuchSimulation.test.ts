@@ -22,6 +22,26 @@ test("jede Art: Lösung richtig, typische Fehler falsch, Rückmeldung ohne Lösu
   }
 });
 
+test("Stufe 2: zwei Bedingungen, ein halber Treffer ist falsch und wird so benannt", () => {
+  for (const t of basis.themen) {
+    const s = t.schwer!;
+    expect(s.woerter).toHaveLength(3);
+    for (const w of s.woerter.slice(1)) expect(s.frage).not.toContain(w);
+    for (const w of s.fuellwoerter) expect(s.frage).toContain(w);
+  }
+  for (const art of ["suchwoerter", "treffer"]) {
+    const props: Props = { ...basis, art, stufe: 2 };
+    for (let seed = 1; seed <= 200; seed++) {
+      const task = generate(seed, props);
+      expect(check(task, solution(task))).toBe(true);
+      expect(check(task, wrong(task))).toBe(false);
+      expect(reason(task, wrong(task), props)).not.toMatch(/[{}]|^r\./);
+    }
+  }
+  const props: Props = { ...basis, art: "treffer", stufe: 2 };
+  expect(reason(generate(1, props), { treffer: "anderes" }, props)).toContain("zwei Bedingungen");
+});
+
 test("die Seite aus dem Register ist eine der angebotenen Seiten", () => {
   for (const t of basis.themen) {
     expect(t.buch.richtig.register).toContain(`${t.buch.stichwort} ${t.buch.seite}`);

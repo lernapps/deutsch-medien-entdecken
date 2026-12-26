@@ -1,63 +1,65 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wozu nutzt du das?
-description: "Medien haben verschiedene Zwecke. Ein Gerät kann viele davon erfüllen."
-competencies: [eigene-mediennutzung]
+description: Medien haben verschiedene Zwecke. Ein Gerät kann viele davon erfüllen.
+competencies:
+  - eigene-mediennutzung
 scope: |
   Die Seite zeigt fünf Zwecke, für die Kinder Medien nutzen: sich informieren, lernen, sich unterhalten, Kontakt
   halten, etwas gestalten. Das gleiche Gerät dient verschiedenen Zwecken, und eine Tätigkeit kann zwei Zwecke haben.
 blocks:
+  - type: text
+    text:
+      "Bei den Quellen hast du gefragt, wozu jemand etwas geschrieben hat. Jetzt fragst du, wozu **du** ein Gerät in die
+      Hand nimmst. Das hilft dir, wenn zu Hause jemand sagt: „Immer dieses Tablet!“ Dann kannst du genauer antworten als
+      nur „Ich mache doch nichts“."
   - type: section
     id: einstieg
-    title: Ein Gerät, viele Zwecke
+    title: Dasselbe Video
+    blocks:
+      - type: example
+        title: Nach der Schule (ausgedacht)
+        blocks:
+          - type: text
+            text:
+              Mia und Ole aus derselben Klasse, beide 11 Jahre alt, schauen dasselbe Video über Biber. Mia braucht es, weil sie
+              morgen ein Referat hält. Ole findet Biber einfach lustig.
+      - type: single-choice
+        id: tablet
+        text: Gerät und Video sind gleich. Was ist verschieden?
+        options:
+          - text: Nichts, denn ein Video hat für alle denselben Zweck
+            correct: false
+            info: Mia und Ole wollen verschiedene Dinge davon.
+          - text: Was die beiden mit dem Video erreichen wollen
+            correct: true
+            info: Mia will etwas erfahren, Ole will Spaß haben.
+          - text: Nur wie gut die beiden sich mit Bibern auskennen
+            correct: false
+            info: Darum geht es nicht. Schau darauf, warum sie zuschauen.
+        explanation: Der Zweck steckt nicht im Gerät, sondern in dem, was du gerade willst.
+  - type: section
+    id: regel
+    title: Fünf Zwecke, die sich überschneiden
     blocks:
       - type: text
         text: |
-          Für die Ausstellung fragt sich die Klasse auch: Wie nutzen wir selbst Medien? Bei Quellen hast du gefragt,
-          wozu jemand etwas **geschrieben** hat. Jetzt fragst du, wozu **du** ein Medium nutzt. Mia ist 11 Jahre alt.
-          Ole, Ben, Lea und Jonas sind aus ihrer Klasse.
-      - type: single-choice
-        id: tablet
-        text: "Mia und Ole schauen dasselbe Video über Biber. Mia braucht es für ein Referat, Ole findet Biber einfach lustig. Was stimmt?"
-        options:
-          - text: Ein Video hat für alle denselben Zweck.
-            correct: false
-            info: Mia und Ole wollen verschiedene Dinge von demselben Video.
-          - text: Der Zweck hängt davon ab, wozu jemand es nutzt.
-            correct: true
-            info: Mia informiert sich, Ole unterhält sich.
-          - text: Der Zweck ist Unterhalten, weil Videos dafür gemacht sind.
-            correct: false
-            info: "Mia nutzt dasselbe Video für ihr Referat."
-        explanation: Frag immer, wozu du etwas nutzt, nicht nur, was du nutzt.
-  - type: section
-    id: regel
-    title: Fünf Zwecke
-    blocks:
-      - type: table
-        caption: Wozu Medien?
-        header: [Zweck, Beispiel]
-        rows:
-          - [sich informieren, "nachsehen, wann der Film beginnt"]
-          - [lernen, "eine Rechenregel üben"]
-          - [sich unterhalten, "eine Geschichte hören"]
-          - [Kontakt halten, "einer Freundin eine Nachricht schicken"]
-          - [etwas gestalten, "eigene Fotos zu einer Collage kleben"]
-      - type: note
-        title: Manchmal zwei
-        blocks:
-          - type: text
-            text: "Informieren heißt: Du brauchst gerade eine Auskunft. Lernen heißt: Du willst etwas können oder verstehen. Eine Sache kann zwei Zwecke haben: Eine Doku kann unterhalten und dir etwas beibringen."
+          Mia und Ole zeigen: Frag nicht nur, **was** du nutzt, sondern **wozu**. Vielleicht willst du **dich informieren**, also eine Auskunft holen, die du gerade brauchst, etwa wann der Film beginnt. Du willst **lernen**, wenn du etwas können oder verstehen möchtest, etwa eine Rechenregel. Du willst **dich unterhalten** und hast Spaß an einer Geschichte. Du willst **Kontakt halten** und schreibst einer Freundin. Oder du willst **etwas gestalten** und machst selbst etwas, etwa eine Collage aus eigenen Fotos.
+
+          Diese fünf liegen nicht wie getrennte Schubladen nebeneinander. Ein Film über Pinguine kann unterhalten und dir zugleich etwas beibringen. Dann stimmen beide Antworten, wenn du sagen kannst, woran du jeden Zweck merkst.
+
+          **Merke: Frag, was du gerade erreichen willst. Eine Sache kann mehr als einen Zweck haben.**
   - type: section
     id: pruefen
     title: Mias Medienwoche
     blocks:
       - type: text
-        text: Ordne jede Karte dem Zweck zu. Bei manchen passen zwei.
+        text: Ordne jede Karte einem Zweck zu. Bei manchen passen zwei oder drei. Dann zählt jeder passende.
       - type: vue-component
         id: medienwoche
         component: Sortieren
         props:
-          runden: { data: sortieren }
+          runden:
+            data: sortieren
           auswahl: medienwoche
           anzahl: 7
           texte:
@@ -67,60 +69,59 @@ blocks:
             grenzfall: Knifflig waren diese Karten
         examples:
           accepted:
-            - {
-                seed: 1,
-                answer:
-                  {
-                    i2: informieren,
-                    g2: gestalten,
-                    u1: unterhalten,
-                    l1: lernen,
-                    k1: kontakt,
-                    g1: gestalten,
-                    u3: unterhalten,
-                  },
-              }
+            - seed: 1
+              answer:
+                i2: informieren
+                g2: gestalten
+                u1: unterhalten
+                l1: lernen
+                k1: kontakt
+                g1: gestalten
+                u3: unterhalten
           rejected:
-            - {
-                seed: 1,
-                answer:
-                  {
-                    i2: gestalten,
-                    g2: gestalten,
-                    u1: unterhalten,
-                    l1: lernen,
-                    k1: kontakt,
-                    g1: gestalten,
-                    u3: unterhalten,
-                  },
-              }
+            - seed: 1
+              answer:
+                i2: gestalten
+                g2: gestalten
+                u1: unterhalten
+                l1: lernen
+                k1: kontakt
+                g1: gestalten
+                u3: unterhalten
   - type: section
     id: uebung
-    title: Jetzt du
+    title: Begründe
     blocks:
-      - type: matching
+      - type: multiple-choice
         id: zweck-beispiele
-        text: Welcher Zweck passt zu welchem Beispiel?
-        explanation: Der Zweck hängt davon ab, was du gerade erreichen willst.
-        pairs:
-          - { left: "Du schreibst ein Gedicht und setzt es auf ein Plakat.", right: etwas gestalten }
-          - { left: "Du schaust nach, ob morgen Ferien beginnen.", right: sich informieren }
-          - { left: "Du schickst deinem Cousin eine Sprachnachricht.", right: Kontakt halten }
-          - { left: "Du übst Kopfrechnen mit einem Programm.", right: lernen }
+        text: "Ben sagt: „Ein Spiel ist immer nur zur Unterhaltung da.“ Welche Beispiele widerlegen das?"
+        options:
+          - text: Ben spielt mit einer Freundin und redet dabei mit ihr
+            correct: true
+            info: Er hält dabei auch Kontakt.
+          - text: Ben spielt ein Rennspiel und freut sich über den Sieg
+            correct: false
+            info: Das ist Unterhaltung. Es passt zu Bens Satz.
+          - text: Ben übt mit einem Rechenspiel jeden Tag das Einmaleins
+            correct: true
+            info: Er will dabei etwas können, also lernt er.
+          - text: Ben spielt ein Rennspiel viel länger, als er wollte
+            correct: false
+            info: Die Dauer sagt nichts über einen anderen Zweck.
+        explanation: Ein Spiel kann neben dem Spaß noch etwas anderes leisten.
       - type: single-choice
         id: zwei-zwecke
-        text: "Ole kocht mit seinem Papa nach einem Rezeptvideo und hat dabei viel Spaß. Welche Zwecke hat das Video?"
+        text:
+          Ole kocht mit seinem Papa nach einem Rezeptvideo. Der Koch im Video macht dabei Witze, über die Ole lacht. Wozu
+          nutzt Ole das Video?
         options:
-          - text: Nur sich unterhalten, weil Ole Spaß hat
+          - text: Kontakt halten und sich informieren
             correct: false
-            info: Ole braucht das Video auch, um zu erfahren, was zu tun ist.
-          - text: Nur sich informieren, weil ein Rezept darin steht
-            correct: false
-            info: Spaß hat Ole auch. Das ist ein zweiter Zweck.
+            info: Mit dem Koch hat Ole keinen Kontakt, der Papa steht neben ihm.
           - text: Sich informieren und sich unterhalten
             correct: true
-            info: Das Video sagt, was zu tun ist, und macht Spaß.
-          - text: Kontakt halten, weil der Papa dabei ist
+            info: Das Video sagt, was zu tun ist, und bringt ihn zum Lachen.
+          - text: Etwas gestalten und sich unterhalten
             correct: false
-            info: Der Papa steht neben Ole. Das Video verbindet sie nicht über die Ferne.
+            info: Ole kocht zwar selbst, aber am Video gestaltet er nichts.
         explanation: Eine Sache kann mehr als einen Zweck haben.

@@ -16,7 +16,7 @@
 - { id: q.quelleB, text: "Quelle B" }
 - { id: q.adresse, text: "Adresse:" }
 - { id: q.kaufen, text: "In den Warenkorb" }
-- { id: q.werbung, text: "Anzeige" }
+- { id: q.werbung, text: "Unser Angebot" }
 - { id: frage.wer, text: "Wer?" }
 - { id: frage.wann, text: "Wann?" }
 - { id: frage.wozu, text: "Wozu?" }
@@ -43,7 +43,7 @@
 - { id: datum.neu, text: "vor 2 Wochen" }
 - { id: datum.alt, text: "vor 6 Jahren" }
 - { id: datum.neu.1, text: "vor 3 Tagen" }
-- { id: datum.neu.2, text: "letzten Monat" }
+- { id: datum.neu.2, text: "vor 10 Tagen" }
 - { id: datum.alt.1, text: "vor 9 Jahren" }
 - { id: datum.alt.2, text: "vor 4 Jahren" }
 - { id: vage.1, text: "Das hört man oft." }
@@ -167,7 +167,8 @@
 - { id: r.s.eng, text: "„{wort}“ ist zu eng. Damit findest du nur einen kleinen Teil davon." }
 - { id: r.s.fehlt, text: "Ein wichtiges Wort fehlt noch. Was genau willst du wissen?" }
 - { id: r.s.anderes, text: "Dieser Treffer geht um dasselbe Tier, aber um eine andere Frage." }
-- { id: r.s.anzeige, text: "Das ist eine Anzeige. Sie will dir etwas verkaufen." }
+- { id: r.s.anzeige, text: "Hier bietet die Seite selbst etwas an. Sie will dir etwas verkaufen." }
+- { id: r.s.halb, text: "Dieser Treffer erfüllt nur eine deiner zwei Bedingungen." }
 - { id: r.s.allgemein, text: "Diese Seite ist zu allgemein. Ob sie deine Frage beantwortet, steht da nicht." }
 - { id: r.s.geschichte, text: "Eine Geschichte erzählt Erfundenes. Für deine Frage brauchst du ein Sachbuch." }
 - {

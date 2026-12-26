@@ -27,10 +27,23 @@ Kein Ton: Die Hörspielszenen stehen als Skript mit Regieanweisungen.
 
 ## Content structure
 
-Geschichte: Die Klasse baut die Ausstellung „Rekorde der Tierwelt“. Jede Seite: Einstiegsfrage, Regel mit Tabelle oder
-Definition und typischem Fehler, Übung mit Komponente, weitere Aufgaben. Am Kapitelende eine offene Aufgabe
-(`open-task`) mit Selbstkontrolle (auf urteil, vergleichen, bibliothek, medientag, zwischen-den-bildern, szene).
-Jede Seite und die App haben `scope`. Die Wiederholungsseite hat `recap` statt `competencies`.
+Geschichte: Die Klasse baut die Ausstellung „Rekorde der Tierwelt“. Jede Seite hat denselben roten Faden:
+
+1. Erster Absatz: Anschluss an die vorige Seite und ein Satz, wozu man das braucht, an einer Lage aus dem Alltag.
+   Nie „Hier lernst du …“.
+2. Fund: ausgedachtes Material (`example`, Tabelle) und eine Frage, an der das Kind selbst etwas bemerkt. Der Fund
+   verrät keine Lösung der Übungen danach (keine Namen, Suchwörter oder Sätze aus den generierten Aufgaben).
+3. Eine Erklärung als Fließtext, die diesen Fund erklärt, mit höchstens einem `**Merke:**`. Keine Box, die dasselbe
+   noch einmal sagt („Typischer Fehler“, Tabelle). `definition` nur für ein neues Fachwort.
+4. Komponente, danach Fragen, die begründen oder anwenden.
+
+Am Ende jedes Kapitels eine offene Aufgabe (`open-task`) auf urteil, vergleichen, bibliothek, medientag,
+zwischen-den-bildern, szene: Lage mit Adressat, abgedrucktes Material (als Absätze, Markdown erlaubt keine Zitate),
+Transfer oder Urteil, 3–4 Punkte mit dem Inhalt, der an diesem Material stimmen muss, Musterlösung mit genau diesen
+Punkten. Jede Seite und die App haben `scope`. Die Wiederholungsseite hat `recap` statt `competencies`.
+
+Kategorien: Zwecke der Mediennutzung überschneiden sich; die Seite sagt das und lässt es begründen. Stimmungen im
+Hörspiel sind unheimlich, fröhlich, traurig. Spannung (Warten auf etwas) ist eine andere Ebene und kein Fach.
 
 ## Components and data
 
@@ -72,7 +85,7 @@ Eigene Zeichnungen (SVG) oder Komponenten; Alt-Text und Bildunterschrift; nichts
 
 Karte lernapps.net (Kartenseiten der Bausteine).
 
-Sachangaben, geprüft am 24.12.2026. Neue Tatsachen nur mit Quelle; was nicht belegt ist, wird ersetzt.
+Sachangaben, geprüft am 24.12.2026 (Texte in Funden und offenen Aufgaben sind ausgedacht). Neue Tatsachen nur mit Quelle; was nicht belegt ist, wird ersetzt.
 
 - Koala schläft meist 18 bis 22 Stunden, frisst Eukalyptus, der wenig Energie gibt:
   https://www.edinburghzoo.org.uk/animals-and-experiences/animals/koala (Zoo Leipzig nennt 18 bis 20 mit Ruhen).
@@ -86,6 +99,28 @@ Sachangaben, geprüft am 24.12.2026. Neue Tatsachen nur mit Quelle; was nicht be
   https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/der-igel-im-portraet
 - Kaninchen-, Zoo- und Tierparkangaben sind erfunden (Tierpark Musterstadt), so auch alle Namen und Bücher.
 
+Wortbedeutungen (belegen den Begriff, nicht die Einteilung):
+
+- informieren, unterhalten, lernen, Kontakt, gestalten (die fünf Zwecke): https://www.dwds.de/wb/informieren,
+  https://www.dwds.de/wb/unterhalten, https://www.dwds.de/wb/lernen, https://www.dwds.de/wb/Kontakt,
+  https://www.dwds.de/wb/gestalten
+- Regieanweisung: https://www.duden.de/rechtschreibung/Regieanweisung; Hörspiel:
+  https://www.duden.de/rechtschreibung/Hoerspiel
+- Mittel des Tons: Bundeszentrale für politische Bildung, „Tongestaltung – Hörkino“. Sie schreibt über den Filmton,
+  nennt Sprache, Musik, Geräusche und Atmo als Ebenen und Stille als Mittel; die Vierteilung der App belegt sie nicht: https://www.bpb.de/lernen/filmbildung/56063/tongestaltung-hoerkino/
+
+Ohne Fachquelle (eigene Einteilung nach der Karte): dass es genau fünf Zwecke und vier Mittel sind.
+
+Offene Aufgaben nehmen keine Themen aus `quellenthemen.yaml`, und die Funde auch nicht.
+
+Auswahlfragen: Die Antworten einer Frage sind gleich gebaut und etwa gleich lang (höchstens 8 Zeichen Unterschied); die
+richtige ist nicht meist die längste oder kürzeste. Ablenker nicht mit Füllwörtern („ganz“, „sicher“) auffüllen.
+`Antwortlaenge.test.ts` prüft Länge und Satzschlusszeichen, den Satzbau liest man selbst.
+
+Suchsimulation in zwei Stufen: `stufe: 2` stellt eine Frage mit zwei Bedingungen (`schwer` je Thema in
+`suchthemen.yaml`). `passt` erfüllt beide erkennbar, `anderes` und `allgemein` je genau eine (Rückmeldung `r.s.halb`),
+`anzeige` ist eine Anzeige. Die Länge (Titel und Vorschau) des passenden Treffers streut über die Themen.
+
 Comic-Begriffe:
 
 - Panel, Soundwords/Lautmalerei, Sprech- und Denkblasen, Speedlines/Bewegungslinien: Fachbegriffe zur Analyse von
@@ -97,7 +132,6 @@ Comic-Begriffe:
   https://www.duden.de/rechtschreibung/Graphic_Novel
 - „Gedankenblase“ heißt in den Quellen „Denkblase“; die App nennt beide. Nachtgeräusche (Grillen, Eule) sind
   Allgemeinwissen.
-- „Comicheft“ ist Alltagssprache (Comic als Heft), ohne Fachquelle.
 
 Impressum: § 5 DDG (IHK-Merkblätter). Übrige Sachsätze sind allgemein bekannt oder erfunden (Musterstadt).
 
@@ -110,6 +144,9 @@ wiederverwenden, 1 bis 3 ihrer Übungen in `selfAssessment` des `chapter.yaml` a
 ## Rules learned from mistakes
 
 - In YAML-Flow-Listen und -Maps (`[a, b]`, `{ … }`) trennt jedes Komma: Texte mit Komma in Anführungszeichen.
+- Kein Sortieren, bei dem die Antwort im Wortlaut steht (früher „Welches Mittel?“ mit „(flüstert)“).
+- Jede Runde von `Sortieren` braucht mindestens eine Karte mit `grenzfall` (Test und Ziehung verlangen sie).
+- Zeilen eines Skripts in einem `text`-Block mit Leerzeilen trennen, sonst laufen sie zusammen.
 - Jede Komponentendatei braucht eine Testdatei; eine Komponente ohne Antwort braucht `nojs`.
 - Platzhalter in Meldungen nur aus Buchstaben (`{sAutor}`): Die Füllfunktion kennt keinen Unterstrich; ein Test prüft
   jede Meldung auf übrig gebliebene Klammern.

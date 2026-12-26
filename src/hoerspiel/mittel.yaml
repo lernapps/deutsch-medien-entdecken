@@ -1,77 +1,63 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Die Mittel des Hörspiels
 description: "Stimme, Geräusch, Musik und Stille: So entsteht im Ohr eine Stimmung."
-competencies: [hoerspiel]
+competencies:
+  - hoerspiel
 scope: |
-  Die Seite zeigt vier Mittel des Hörspiels: die Stimme (laut, leise, schnell, langsam, zitternd), Geräusche, Musik
-  und Stille. Sie erzeugen eine Stimmung, zum Beispiel unheimlich, fröhlich, spannend oder traurig. Ton hört man auf
-  der Seite nicht; die Klänge stehen als Beschreibung da.
+  Die Seite zeigt vier Mittel des Hörspiels: die Stimme (laut, leise, schnell, langsam, zitternd), Geräusche, Musik und Stille. Sie erzeugen eine Stimmung, zum Beispiel unheimlich, fröhlich oder traurig. Spannung ist davon getrennt: das Warten darauf, was kommt. Ton hört man auf der Seite nicht; die Klänge stehen als Beschreibung da.
 blocks:
+  - type: text
+    text:
+      "Comics erzählen mit Bild und Text. Für Besucher der Ausstellung soll es auch eine Hörstation geben, an der man
+      die Augen schließen kann. Dort gibt es kein Bild: Alles muss über das Ohr ankommen. Du liest hier, was man hören
+      würde, und stellst es dir vor."
   - type: section
     id: einstieg
-    title: Stell es dir vor
+    title: Derselbe Satz
+    blocks:
+      - type: example
+        title: Zwei Hörproben (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Probe 1:** Der Boden knarrt. Eine Stimme flüstert: „Komm her.“
+
+              **Probe 2:** Eine Flöte spielt schnell und hell. Eine Stimme lacht: „Komm her.“
+      - type: single-choice
+        id: knarren
+        text: Die Wörter sind gleich. Warum klingt Probe 1 unheimlich und Probe 2 fröhlich?
+        options:
+          - text: Weil Probe 2 die Wörter deutlicher ausspricht
+            correct: false
+            info: Davon steht nichts da.
+          - text: Weil sich ändert, was zu den Wörtern zu hören ist
+            correct: true
+            info: Knarren und Flüstern lassen dich lauschen, Flöte und Lachen klingen leicht.
+          - text: Weil „Komm her“ je nach Ort etwas anderes heißt
+            correct: false
+            info: Die Wörter bedeuten beide Male dasselbe.
+        explanation: Ein Hörspiel erzählt mit allem, was man hört, nicht nur mit Wörtern.
+  - type: section
+    id: regel
+    title: Vier Mittel, eine Stimmung
     blocks:
       - type: text
         text: |
-          Ein Hörspiel kennt keine Bilder. Hier hörst du nichts: Du liest, was zu hören wäre, und stellst es dir mit
-          geschlossenen Augen vor.
-      - type: single-choice
-        id: knarren
-        text: "In einem Hörspiel hörst du Schritte auf knarrendem Holz und jemanden, der leise flüstert. Was macht das mit dir?"
-        options:
-          - text: Es klingt gemütlich, wie ein Nachmittag zu Hause
-            correct: false
-            info: "Knarren und Flüstern lassen eher aufhorchen."
-          - text: Es macht neugierig und etwas unheimlich
-            correct: true
-            info: Leises Flüstern und knarrendes Holz lassen dich lauschen.
-          - text: Es macht traurig, wie bei einem Abschied
-            correct: false
-            info: "Nichts in den Geräuschen spricht von Trauer."
-        explanation: Im Hörspiel erzählen auch die Klänge.
-  - type: section
-    id: regel
-    title: Vier Mittel
-    blocks:
-      - type: table
-        caption: Womit ein Hörspiel arbeitet
-        header: [Mittel, Beispiel, Wirkung]
-        rows:
-          - [Stimme, "leise und zitternd", "Angst"]
-          - [Geräusch, "Donner, Schritte", "zeigt, was passiert und wo"]
-          - [Musik, "schnell und hell", "gute Laune"]
-          - [Stille, "plötzlich nichts", "Spannung"]
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: „Die Wörter erzählen alles.“ Derselbe Satz klingt geflüstert ganz anders als gerufen.
+          In den Hörproben haben sich drei Dinge geändert: die **Stimme** (flüstern oder lachen), das **Geräusch** (Knarren) und die **Musik** (Flöte). Dazu kommt als viertes Mittel die **Stille**: Plötzlich nichts ist auch etwas zu hören. Geräusche verraten außerdem, wo und wann etwas spielt: Grillen klingen nach Nacht. Zusammen bringen die vier Mittel eine **Stimmung**, zum Beispiel unheimlich, fröhlich oder traurig.
+
+          **Spannung** ist etwas anderes: Du wartest darauf, was kommt. Sie kann zu jeder Stimmung dazukommen, etwa beim unheimlichen Knarren oder wenn jemand langsam ein Geschenk auspackt, das ihm Freude macht.
+
+          **Merke: Frag, was du hörst, wie du dich dabei fühlst und ob du auf etwas wartest.**
   - type: section
     id: pruefen
     title: Welche Stimmung?
     blocks:
       - type: vue-component
-        id: mittel-erkennen
-        component: Sortieren
-        props:
-          runden: { data: sortieren }
-          auswahl: mittel
-          anzahl: 5
-          texte:
-            karte: Wähle zu jeder Zeile das Mittel.
-            falsch: "Falsche Karten: {n}. Die erste: {karte} – „{gewaehlt}“ passt hier nicht. {hinweis}"
-            unbeantwortet: Wähle zu jeder Karte ein Mittel. Dann kannst du prüfen.
-            grenzfall: Knifflig war
-        examples:
-          accepted:
-            - { seed: 1, answer: { m7: stille, m3: geraeusch, m2: stimme, m8: stille, m5: musik } }
-          rejected:
-            - { seed: 1, answer: { m7: geraeusch, m3: geraeusch, m2: stimme, m8: stille, m5: musik } }
-      - type: vue-component
         id: stimmungen
         component: Sortieren
         props:
-          runden: { data: sortieren }
+          runden:
+            data: sortieren
           auswahl: stimmungen
           anzahl: 5
           texte:
@@ -81,50 +67,79 @@ blocks:
             grenzfall: Knifflig war
         examples:
           accepted:
-            - { seed: 1, answer: { h8: traurig, h4: froehlich, h3: froehlich, h6: spannend, h9: unheimlich } }
+            - seed: 1
+              answer:
+                h2: unheimlich
+                h5: unheimlich
+                h9: unheimlich
+                h8: traurig
+                h3: froehlich
           rejected:
-            - { seed: 1, answer: { h8: froehlich, h4: froehlich, h3: froehlich, h6: spannend, h9: unheimlich } }
+            - seed: 1
+              answer:
+                h2: traurig
+                h5: unheimlich
+                h9: unheimlich
+                h8: traurig
+                h3: froehlich
   - type: section
     id: uebung
-    title: Jetzt du
+    title: Begründe
     blocks:
       - type: single-choice
         id: mittel-arten
-        text: "In einer Szene ist plötzlich alles still, nur eine Uhr tickt. Statt der Stille spielt jetzt laute, fröhliche Musik. Was passiert mit der Spannung?"
+        text:
+          "Eine Szene: Alles ist still, nur eine Uhr tickt, und man wartet, wer kommt. Stell dir die Stelle anders vor:
+          Statt der Stille läuft die ganze Zeit laute, fröhliche Musik. Was passiert mit der Spannung?"
         options:
-          - text: Sie sinkt, weil die Musik Entwarnung klingen lässt.
-            correct: true
-            info: Fröhliche Musik passt nicht zu Gefahr. Das Warten ist vorbei.
-          - text: Sie steigt, weil mehr zu hören ist.
+          - text: Sie steigt, weil jetzt viel mehr zu hören ist als vorher
             correct: false
-            info: Mehr Klang ist nicht mehr Spannung. Es kommt auf die Stimmung an.
-          - text: Sie bleibt gleich, weil die Wörter dieselben sind.
+            info: Mehr Klang heißt nicht, dass man gespannter wartet.
+          - text: Sie sinkt, weil man nicht mehr lauscht, was gleich kommt
+            correct: true
+            info: Die Stille hat das Warten getragen. Die Musik füllt sie.
+          - text: Sie bleibt gleich, weil die Uhr und die Wörter dieselben sind
             correct: false
             info: Musik und Stille wirken auch ohne neue Wörter.
-        explanation: Stille und Musik ändern die Stimmung, ohne dass ein Wort fällt.
+        explanation: Spannung lebt vom Warten. Stille lässt lauschen, laute Musik nimmt das weg.
       - type: single-choice
         id: gleicher-satz
-        text: "Der Satz „Du bist wieder da!“ soll erschrocken klingen. Wie spricht man ihn am besten?"
+        text: Der Satz „Du bist wieder da!“ soll erschrocken klingen. Wie spricht man ihn am besten?
         options:
-          - text: Langsam und fröhlich singend
+          - text: Langsam und fröhlich, fast wie gesungen
             correct: false
             info: So klingt Freude, nicht Schreck.
+          - text: Gleichmäßig wie beim Vorlesen einer Liste
+            correct: false
+            info: Ohne Veränderung hört man kein Gefühl.
           - text: Schnell, hoch und mit kurzem Luftholen
             correct: true
             info: Schreck macht die Stimme schnell und hoch.
-          - text: Ganz gleichmäßig wie beim Vorlesen einer Liste
-            correct: false
-            info: Ohne Veränderung hört man kein Gefühl.
-          - text: Laut lachend
-            correct: false
-            info: Lachen klingt nach Spaß.
         explanation: Die Stimme macht den Satz zu einem Gefühl.
+      - type: single-choice
+        id: spannung-stimmung
+        text: Eine Uhr tickt, Papier raschelt ganz langsam, dann jubelt eine Stimme und fröhliche Musik beginnt. Was stimmt?
+        options:
+          - text: Erst ist es spannend, dann fröhlich
+            correct: true
+            info: Man wartet zuerst, dann löst sich das Warten in Freude.
+          - text: Erst ist es traurig, dann spannend
+            correct: false
+            info: Ticken und Rascheln klingen nicht nach Trauer, und beim Jubel wartet man nicht mehr.
+          - text: Alles bleibt gleich, nur wird es lauter
+            correct: false
+            info: Die Musik und der Jubel ändern auch, wie man sich fühlt.
+        explanation: Spannung ist das Warten, die Stimmung ist das Gefühl dabei.
       - type: matching
         id: was-erzaehlt
         text: Was erzählt dir das Gehörte, ohne dass jemand es sagt?
         explanation: Geräusche und Stimmen verraten Ort, Zeit und Gefühl.
         pairs:
-          - { left: "Schulgong, dann viele Schritte und Rufe", right: eine Pause beginnt }
-          - { left: "Grillen zirpen, eine Eule ruft", right: es ist Nacht }
-          - { left: "Hallende Schritte und Tropfen", right: "eine Höhle oder ein großer leerer Raum" }
-          - { left: "Eine Stimme bricht ab und schluckt", right: jemand ist traurig }
+          - left: Schulgong, dann viele Schritte und Rufe
+            right: eine Pause beginnt
+          - left: Grillen zirpen, eine Eule ruft
+            right: es ist Nacht
+          - left: Hallende Schritte und Tropfen
+            right: eine Höhle oder ein großer leerer Raum
+          - left: Eine Stimme bricht ab und schluckt
+            right: jemand ist traurig

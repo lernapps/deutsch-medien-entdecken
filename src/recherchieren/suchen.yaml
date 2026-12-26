@@ -1,130 +1,211 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Gezielt suchen
-description: "Aus deiner Frage werden Suchwörter, und aus der Trefferliste wählst du, was passt."
-competencies: [recherchieren]
+description: Aus deiner Frage werden Suchwörter, und aus der Trefferliste wählst du, was passt.
+competencies:
+  - recherchieren
 scope: |
   Die Seite zeigt, wie man eine Frage in Suchwörter zerlegt (die wichtigen Wörter, ohne Füllwörter, nicht zu weit) und
   wie man aus einer Trefferliste den passenden Treffer wählt: Titel und Vorschau lesen, Anzeigen erkennen, Treffer zu
   einer anderen Frage übergehen.
+  Danach folgt die schwerere Stufe: Die Frage hat zwei Bedingungen, und ein Treffer muss beide erfüllen.
 blocks:
+  - type: text
+    text:
+      "Die Ausstellung „Rekorde der Tierwelt“ braucht Antworten, die auf Plakate passen. Vielleicht kennst du das: Du
+      tippst eine Frage ein, und es kommt alles Mögliche, nur nicht die Antwort. Oft liegt das an den Wörtern, die du
+      der Suche gibst, und daran, welchen **Treffer** du öffnest."
   - type: section
     id: einstieg
-    title: Was tippst du ein?
+    title: Zweimal gesucht
     blocks:
-      - type: single-choice
-        id: ganzer-satz
-        text: "Du willst wissen, wie viele Monate ein Igel die kalte Zeit verschläft. Was tippst du in die Suche?"
-        options:
-          - text: Winterschlaf Tiere
-            correct: false
-            info: Das findet alle Tiere mit Winterschlaf. Der Igel geht darin unter.
-          - text: Igel Winterschlaf Dauer
-            correct: true
-            info: Diese Wörter nennen das Tier und das, was du wissen willst.
-          - text: Igel Garten Winter
-            correct: false
-            info: Das führt zu Gartentipps. Nach der Dauer fragt es nicht.
-        explanation: Gute Suchwörter nennen das Tier und das, was du wissen willst, oft mit anderen Wörtern als in deiner Frage.
-  - type: section
-    id: regel
-    title: Aus der Frage werden Suchwörter
-    blocks:
-      - type: definition
-        term: Suchwörter
-        explanation: Kurze Wörter, die nennen, was du wissen willst, und die du in die Suche tippst.
-      - type: text
-        text: |
-          **Suchwörter** nennen das Wichtige an deiner Frage. Oft passt ein anderes Wort besser: Aus „Wie schnell?“ wird
-          „Geschwindigkeit“. Lass Füllwörter weg. Nimm kein Wort, das viel zu weit, zu eng oder nebensächlich ist. Danach zeigt die Suche **Treffer**: Titel, Adresse und eine kurze Vorschau.
-      - type: table
-        caption: Frage und Suchwörter
-        header: [Deine Frage, Gute Suchwörter]
-        rows:
-          - [Wie alt wird eine Schildkröte?, "Schildkröte Alter"]
-          - [Was frisst ein Igel im Herbst?, "Igel Herbst Futter"]
-      - type: note
-        title: Typischer Fehler
+      - type: example
+        title: Jonas sucht für das Igel-Plakat (ausgedacht)
         blocks:
           - type: text
             text: |
-              „Der erste Treffer ist der richtige.“ Nein. Oben steht oft eine **Anzeige**, für die jemand bezahlt hat.
-              Lies Titel und Vorschau, bevor du klickst.
+              **Erste Suche:** „Igel“
+              1. Anzeige: Igel-Häuschen jetzt kaufen
+              2. Tiere im Garten
+              3. Was frisst ein Igel?
+
+              **Zweite Suche:** „Igel Winterschlaf Dauer“
+              1. Anzeige: Igel-Häuschen jetzt kaufen
+              2. Igel: So lange dauert sein Winterschlaf
+              3. Wo schläft ein Igel?
+      - type: single-choice
+        id: ganzer-satz
+        text: Was ist bei der zweiten Suche anders, und was ist gleich geblieben?
+        options:
+          - text: Die Wörter sagen mehr, die Anzeige steht trotzdem oben
+            correct: true
+            info: Jonas nennt, was er wissen will. Der erste Platz gehört weiter der Anzeige.
+          - text: Die Suche ist viel kürzer, darum verschwindet die Anzeige
+            correct: false
+            info: Sie ist länger, und die Anzeige steht noch da.
+          - text: Die Wörter sagen mehr, darum ist jetzt Platz 1 richtig
+            correct: false
+            info: Lies noch einmal, was auf Platz 1 steht.
+        explanation: Gute Wörter bringen passende Treffer. Lesen musst du sie trotzdem selbst.
+  - type: section
+    id: regel
+    title: Von der Frage zum Treffer
+    blocks:
+      - type: text
+        text: |
+          Jonas’ erste Suche nennt nur das Tier. Darum kommt alles über Igel und noch mehr. Die zweite nennt auch, was er wissen will. Solche Wörter heißen **Suchwörter**. Nimm die wichtigen Wörter deiner Frage und lass Füllwörter wie „wie“ oder „bitte“ weg. Manchmal passt ein anderes Wort besser: Aus „Wie schnell?“ wird „Geschwindigkeit“. Ein Wort, das viel zu weit, zu eng oder nur ein Nebenthema ist, führt dich weg.
+
+          Die Suche zeigt dann **Treffer** mit Titel, Adresse und einer kurzen Vorschau. Oben steht oft eine **Anzeige**: Dafür hat jemand bezahlt, damit du sie zuerst siehst.
+
+          **Merke: Such mit dem, was du wissen willst, und lies, bevor du klickst.**
+      - type: definition
+        term: Suchwörter
+        explanation: Wörter, die nennen, was du wissen willst, und die du in die Suche tippst.
   - type: section
     id: pruefen
     title: Jetzt suchst du
     blocks:
       - type: text
-        text: "Erst die Wörter, dann die Treffer. Dafür gibt es später eine Checkliste. Ihre erste Frage lautet: „Passt der Treffer zu meiner Suchfrage?“"
+        text: Erst wählst du die Wörter, dann den Treffer.
       - type: vue-component
         id: woerter-wahl
         component: SuchSimulation
         props:
-          themen: { data: suchthemen }
-          meldungen: { data: meldungen }
+          themen:
+            data: suchthemen
+          meldungen:
+            data: meldungen
           art: suchwoerter
         examples:
           accepted:
-            - { seed: 1, answer: { woerter: [Koala, Schlaf, Stunden] } }
+            - seed: 1
+              answer:
+                woerter:
+                  - Koala
+                  - Schlaf
+                  - Stunden
           rejected:
-            - { seed: 1, answer: { woerter: [Koala, Tiere, Wie] } }
+            - seed: 1
+              answer:
+                woerter:
+                  - Koala
+                  - Tiere
+                  - Wie
       - type: vue-component
         id: treffer-wahl
         component: SuchSimulation
         props:
-          themen: { data: suchthemen }
-          meldungen: { data: meldungen }
+          themen:
+            data: suchthemen
+          meldungen:
+            data: meldungen
           art: treffer
         examples:
           accepted:
-            - { seed: 1, answer: { treffer: passt } }
+            - seed: 1
+              answer:
+                treffer: passt
           rejected:
-            - { seed: 1, answer: { treffer: anzeige } }
+            - seed: 1
+              answer:
+                treffer: anzeige
+      - type: text
+        text:
+          "Schwerer wird es, wenn deine Frage zwei Bedingungen hat, zum Beispiel: was ein Vogel frisst, aber nur im Winter. Ein
+          Treffer, der nur eine davon erfüllt, sieht fast richtig aus. Prüfe beide, bevor du wählst."
+      - type: vue-component
+        id: woerter-zwei
+        component: SuchSimulation
+        props:
+          themen:
+            data: suchthemen
+          meldungen:
+            data: meldungen
+          art: suchwoerter
+          stufe: 2
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                woerter:
+                  - Koala
+                  - Jungtier
+                  - Schlaf
+          rejected:
+            - seed: 1
+              answer:
+                woerter:
+                  - Koala
+                  - Tiere
+                  - Schlaf
+      - type: vue-component
+        id: treffer-zwei
+        component: SuchSimulation
+        props:
+          themen:
+            data: suchthemen
+          meldungen:
+            data: meldungen
+          art: treffer
+          stufe: 2
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                treffer: passt
+          rejected:
+            - seed: 1
+              answer:
+                treffer: anderes
   - type: section
     id: uebung
-    title: Jetzt du
+    title: Begründe
     blocks:
       - type: single-choice
         id: erster-treffer
-        text: "Tom will wissen, was ein Igel im Herbst frisst. Er klickt sofort auf den obersten Treffer: „Anzeige: Igel-Häuschen, jetzt kaufen“. Was war sein Fehler?"
+        text:
+          "Mia sucht, wie alt eine Schildkröte wird. Ben rät: „Tipp nur ‚Tier Alter‘, dann findest du mehr.“ Was antwortest
+          du?"
         options:
-          - text: Er hat nicht gelesen, dass es eine Anzeige ist
+          - text: Mehr Treffer helfen nicht, wenn die Schildkröte fehlt
             correct: true
-            info: Die Anzeige verkauft etwas. Seine Frage beantwortet sie nicht.
-          - text: Er hätte den untersten Treffer nehmen müssen
+            info: Ohne das Tier kommen Seiten über alle möglichen Tiere.
+          - text: Er hat recht, denn mehr Treffer sind immer viel besser
             correct: false
-            info: Auch der unterste Platz sagt nichts darüber, ob eine Seite passt.
-          - text: Er hätte mehr Wörter eintippen müssen
+            info: Du willst nicht viele Treffer, sondern passende.
+          - text: Zwei Wörter sind zu wenig, es müssen ganze Sätze sein
             correct: false
-            info: Entscheidend ist hier, dass er Titel und Anzeige nicht gelesen hat.
-        explanation: Lies Titel und Vorschau, und achte auf das Wort „Anzeige“.
+            info: Auf die Zahl der Wörter kommt es nicht an, sondern darauf, was sie nennen.
+        explanation: Gute Suchwörter nennen das Tier und das, was du wissen willst.
       - type: single-choice
         id: frage-woerter
-        text: "Du suchst „Igel“ und bekommst sehr viele Seiten. Du willst wissen, wo ein Igel den Winter verbringt. Welche Suche hilft am meisten?"
+        text:
+          Du suchst „Fledermaus“ und bekommst sehr viele Seiten. Du willst wissen, wo eine Fledermaus den Winter verbringt.
+          Welche Suche hilft am meisten?
         options:
-          - text: Igel Tier Natur
+          - text: Fledermaus Tiere der Natur
             correct: false
             info: Diese Wörter sagen nichts über den Winter. Die Suche bleibt weit.
-          - text: Igel Winterschlaf Quartier
+          - text: Fledermaus Winter Schlafplatz
             correct: true
             info: Die Wörter nennen genau, was du wissen willst.
-          - text: Igel Winter Futter
+          - text: Fledermaus Futter im Winter
             correct: false
-            info: Mit „Futter“ findest du, was Igel fressen, nicht wo sie den Winter verbringen.
+            info: Mit „Futter“ findest du, was Fledermäuse fressen, nicht wo sie den Winter verbringen.
         explanation: Füge das Wort hinzu, das zu deiner Frage gehört.
       - type: multiple-choice
         id: anzeige-zeichen
-        text: "Du siehst einen Treffer. Was spricht dafür, dass er dir etwas verkaufen will?"
+        text: Über manchem Treffer steht nicht „Anzeige“, und doch will die Seite dir etwas verkaufen. Was spricht dafür?
         options:
-          - text: Über dem Titel steht „Anzeige“.
+          - text: Unter dem Text ist ein Knopf „In den Warenkorb“.
             correct: true
-            info: Dafür hat jemand bezahlt, damit du es zuerst siehst.
-          - text: In der Vorschau steht ein Preis.
+            info: Damit legst du etwas zum Kaufen bereit.
+          - text: "Am Ende steht: „Dieses Futter gibt es bei uns für 4 €.“"
             correct: true
-            info: Ein Preis zeigt, dass es etwas zu kaufen gibt.
-          - text: Der Titel enthält dein Suchwort.
+            info: Die Seite bietet etwas mit Preis an.
+          - text: Der Titel enthält das Wort, nach dem du gesucht hast.
             correct: false
             info: Das tun auch Seiten, die nichts verkaufen.
-          - text: Die Seite zeigt viele Bilder.
+          - text: Die Seite nennt, wie viel ein Igel im Herbst wiegt.
             correct: false
-            info: Bilder haben auch Seiten, die nichts verkaufen.
-        explanation: Achte auf das Wort „Anzeige“ und auf Preise.
+            info: Eine Zahl über ein Tier bietet nichts zum Kaufen an.
+        explanation: "Lies bis zum Ende: Knöpfe zum Kaufen und Preise verraten ein Angebot."

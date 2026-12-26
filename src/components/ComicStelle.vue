@@ -20,6 +20,7 @@ const props = defineProps<{
     text: string;
     alt: string;
     grund: string;
+    gesprochen?: boolean;
   }[];
   luecken: {
     /** @verbatim */
@@ -106,8 +107,9 @@ const alt = computed(
         <circle cx="200" cy="108" r="14" />
         <path d="M200 122 v22 M200 130 l-14 10 M200 130 l14 10" />
       </g>
-      <text x="242" y="39" text-anchor="middle">Ein Joghurt wäre</text>
-      <text x="242" y="55" text-anchor="middle">jetzt gut.</text>
+      <text x="242" y="34" text-anchor="middle">Ein Joghurt</text>
+      <text x="242" y="49" text-anchor="middle">wäre jetzt</text>
+      <text x="242" y="64" text-anchor="middle">gut.</text>
       <!-- Bild 3: Niesen -->
       <text x="80" y="192" text-anchor="middle" class="co-laut">HATSCHI!</text>
       <g class="co-strich">
@@ -138,7 +140,12 @@ const alt = computed(
       class="co-bild co-klein"
     >
       <rect x="4" y="4" width="232" height="212" class="co-strich" />
-      <rect x="12" y="10" width="216" height="28" class="co-kasten" />
+      <path
+        v-if="task.bild.gesprochen"
+        d="M20 10 h200 a8 8 0 0 1 8 8 v12 a8 8 0 0 1 -8 8 h-138 l-14 16 v-16 h-48 a8 8 0 0 1 -8 -8 v-12 a8 8 0 0 1 8 -8 z"
+        class="co-strich"
+      />
+      <rect v-else x="12" y="10" width="216" height="28" class="co-kasten" />
       <text x="120" y="29" text-anchor="middle">{{ task.bild.text }}</text>
       <g class="co-strich">
         <template v-if="task.bild.id === 'regen'">
@@ -170,6 +177,8 @@ const alt = computed(
           <path d="M196 80 h10 l-10 12 h10" />
         </template>
         <template v-else-if="task.bild.id === 'zimmer'">
+          <circle cx="70" cy="70" r="14" />
+          <path d="M70 84 v34 M70 94 l-18 12 M70 94 l18 12 M70 118 l-12 20 M70 118 l12 20" />
           <path d="M20 196 h200" />
           <path d="M26 196 v-60 M26 160 h70 v36 M26 150 h24 v10" />
           <path d="M34 146 q16 -22 30 0 q14 -20 30 10 l6 26" />

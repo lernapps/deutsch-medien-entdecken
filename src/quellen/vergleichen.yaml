@@ -1,43 +1,53 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Welche Quelle ist besser?
 description: "Zwei Quellen zur selben Frage: Vergleich sie und wähle die verlässlichere."
-competencies: [quellen-pruefen]
+competencies:
+  - quellen-pruefen
 scope: |
   Die Seite zeigt das Vergleichen: dieselben vier Fragen an beide Quellen stellen und die Antworten nebeneinander
   halten. Zuerst unterscheiden sich die Quellen in mehreren Antworten, dann nur in einer.
 blocks:
+  - type: text
+    text: "Ein Urteil über eine Seite kannst du jetzt fällen. Oft liegen aber zwei Seiten zur selben Frage vor dir, und
+      auf das Plakat passt nur eine Quelle. Wie wenn dir zwei Leute verschiedene Wege zum Bahnhof erklären: Du wählst,
+      wem du eher glaubst."
   - type: section
     id: einstieg
     title: Zwei für eine Frage
     blocks:
+      - type: example
+        title: Was frisst ein Igel im Herbst? Zwei Seiten (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Seite 1:** von einer Pflegerin der Igelstation, sachlich, mit Quelle, ohne Datum.
+
+              **Seite 2:** von heute, sachlich, ohne Namen und ohne Quelle.
       - type: single-choice
         id: welche-zuerst
-        text: "Wie trinkt ein Elefant? Seite 1: eine Pflegerin der Elefanten, sachlich, mit Quelle, ohne Datum. Seite 2: neu, sachlich, ohne Namen und ohne Quelle. Welche ist verlässlicher?"
+        text: Welche Seite ist verlässlicher?
         options:
-          - text: Seite 2, weil sie neu ist
+          - text: Seite 2, weil sie erst heute geschrieben wurde
             correct: false
-            info: Neu hilft nicht, wenn niemand bekannt ist und Belege fehlen. Seite 2 ist nicht verlässlich.
-          - text: Seite 1
+            info: Neu hilft wenig, wenn du weder Person noch Stelle prüfen kannst.
+          - text: Seite 1, weil du Person und Quelle prüfen kannst
             correct: true
-            info: Fachbezug ist da, nur das Datum fehlt. Das gibt „mit Vorsicht“, besser als „nicht verlässlich“.
-          - text: Beide gleich, denn jede hat einen Mangel
+            info: Ihr fehlt nur das Datum, und was Igel fressen, ändert sich nicht so schnell.
+          - text: Beide gleich, weil jeder von ihnen etwas fehlt
             correct: false
-            info: Die Mängel wiegen nicht gleich. Schau auf das Urteil.
-        explanation: Vergleich die Urteile, nicht die Zahl der Mängel.
+            info: Was fehlt, wiegt nicht gleich schwer. Schau, was du noch prüfen kannst.
+        explanation:
+          Beim Vergleichen zählt, was in den vier Antworten steht, nicht wie viel fehlt oder wie neu eine Seite
+          ist.
   - type: section
     id: regel
-    title: So vergleichst du
+    title: Dieselben Fragen an beide
     blocks:
       - type: text
         text: |
-          Stell an **beide** Quellen dieselben vier Fragen. Notiere die Antworten nebeneinander. Die Quelle mit dem
-          besseren Urteil ist verlässlicher.
-      - type: table
-        caption: "Beispiel zur Frage „Wie trinkt ein Elefant?“"
-        header: [Frage, Quelle A, Quelle B]
-        rows:
-          - ["Wer?", "Tierpflegerin", "niemand"]
-          - ["Belege?", "Infotafel im Zoo", "keine"]
+          Die zwei Igel-Seiten ließen sich vergleichen, weil du an **beide** dieselben vier Fragen gestellt hast: Wer? Wann? Wozu? Belege? Schreib dir die Antworten nebeneinander auf und lies dann die Unterschiede. Die Seite mit dem besseren Urteil nimmst du. Manchmal ist nur eine Antwort verschieden, und dann entscheidet genau diese.
+
+          **Merke: Vergleiche Antwort für Antwort, nicht, wie neu eine Seite ist.**
   - type: section
     id: pruefen
     title: Vergleiche
@@ -48,54 +58,82 @@ blocks:
         id: vergleich-mehr
         component: QuellenCheck
         props:
-          themen: { data: quellenthemen }
-          quellentypen: { data: quellentypen }
-          meldungen: { data: meldungen }
-          checkfragen: { data: checkfragen }
+          themen:
+            data: quellenthemen
+          quellentypen:
+            data: quellentypen
+          meldungen:
+            data: meldungen
+          checkfragen:
+            data: checkfragen
           bisKapitel: 5
-          aktiv: "wer,wann,wozu,belege"
+          aktiv: wer,wann,wozu,belege
           typen: seite,beitrag
           modus: vergleichen
           stufe: mehrere
         examples:
           accepted:
-            - { seed: 1, answer: { wahl: A } }
+            - seed: 1
+              answer:
+                wahl: A
           rejected:
-            - { seed: 1, answer: { wahl: B } }
+            - seed: 1
+              answer:
+                wahl: B
       - type: text
         text: Jetzt ist es schwerer. Nur bei **einer** der vier Fragen fällt die Antwort anders aus.
       - type: vue-component
         id: vergleich-eine
         component: QuellenCheck
         props:
-          themen: { data: quellenthemen }
-          quellentypen: { data: quellentypen }
-          meldungen: { data: meldungen }
-          checkfragen: { data: checkfragen }
+          themen:
+            data: quellenthemen
+          quellentypen:
+            data: quellentypen
+          meldungen:
+            data: meldungen
+          checkfragen:
+            data: checkfragen
           bisKapitel: 5
-          aktiv: "wer,wann,wozu,belege"
+          aktiv: wer,wann,wozu,belege
           typen: seite,beitrag
           modus: vergleichen
           stufe: eine
         examples:
           accepted:
-            - { seed: 1, answer: { wahl: B } }
+            - seed: 1
+              answer:
+                wahl: B
           rejected:
-            - { seed: 1, answer: { wahl: A } }
+            - seed: 1
+              answer:
+                wahl: A
   - type: section
     id: uebung
-    title: Deine eigene Quelle
+    title: Entscheide
     blocks:
       - type: open-task
-        id: eigene-quelle
-        task: "Schreib eine eigene erfundene Quelle zur Frage „Wie schnell läuft ein Strauß?“, die du „verlässlich“ nennen würdest: Überschrift, Autorzeile, Datum, ein Satz Text, Quellenangabe."
+        id: ben-strauss
+        task: |
+          Ihr braucht für ein Plakat, wie schnell ein Strauß läuft. Ben schreibt dir: „Ich nehme Seite B. Die ist von gestern, A ist ja schon sechs Jahre alt!“
+
+          **Seite A:** „Laufvögel: Wie schnell ist der Strauß?“ Von Dr. Nele Hain, Biologin im Zoo Musterstadt. Stand: vor 6 Jahren. „Ein Strauß läuft bis zu 70 Kilometer in der Stunde.“ Quelle: Buch „Laufvögel“, Wolkenverlag, Seite 12.
+
+          **Seite B:** „Strauß, der Turbo-Vogel!“ Profil „speedfan_9“. Stand: gestern. „Bis zu 70 Kilometer in der Stunde, sagen Fachleute.“ Daneben: „Strauß-Kostüm jetzt kaufen!“
+
+          Antworte Ben in vier Sätzen: Welche Seite nimmst du, und was sagst du zu seinem Grund?
         points:
-          - { text: Die Autorzeile nennt Name und Beruf mit Bezug zum Thema., source: /quellen/wer/#regel }
-          - {
-              text: "Ein Datum steht da, und der Text informiert ohne Werbung und Meinung.",
-              source: /quellen/wozu/#regel,
-            }
-          - { text: Die Quellenangabe nennt eine prüfbare Stelle., source: /quellen/belege/#regel }
-        solution: |
-          **Laufvögel: Wie schnell ist der Strauß?** Von Dr. Nele Hain, Biologin im Zoo Musterstadt. Stand: 3. März.
-          Ein Strauß läuft bis zu etwa 70 Kilometer in der Stunde. Quelle: Buch „Laufvögel“, Wolkenverlag, Seite 12.
+          - text:
+              Ich habe Ben erklärt, dass das Alter hier wenig ausmacht, weil sich nicht von Jahr zu Jahr ändert, wie schnell
+              ein Strauß läuft.
+            source: /quellen/wann/#regel
+          - text: Ich habe gesagt, dass bei A eine Biologin mit Namen schreibt und bei B nur ein Profilname steht.
+            source: /quellen/wer/#regel
+          - text: Ich habe gesagt, dass A ein Buch mit Seite nennt und „Fachleute sagen“ bei B kein Beleg ist.
+            source: /quellen/belege/#regel
+          - text: Ich habe A gewählt und dazu genannt, dass B mit dem Kostüm etwas verkaufen will.
+            source: /quellen/wozu/#regel
+        solution:
+          Nimm A, Ben. Dass A sechs Jahre alt ist, stört hier kaum, denn das Tempo eines Straußes ändert sich nicht
+          von Jahr zu Jahr. Bei A schreibt eine Biologin mit Namen und nennt ein Buch mit Seite. Bei B steht nur ein Profilname
+          und „Fachleute sagen“, und daneben will man uns ein Kostüm verkaufen.

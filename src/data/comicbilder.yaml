@@ -15,6 +15,7 @@
   }
 - {
     id: vase,
+    gesprochen: true,
     art: ergaenzt,
     text: "Oh nein!",
     alt: "Ein Kind sieht auf eine zerbrochene Vase am Boden.",
@@ -22,6 +23,7 @@
   }
 - {
     id: baby,
+    gesprochen: true,
     art: ergaenzt,
     text: "Psst!",
     alt: "Ein Finger vor dem Mund, daneben ein schlafendes Baby in der Wiege.",
@@ -29,6 +31,7 @@
   }
 - {
     id: zimmer,
+    gesprochen: true,
     art: widerspricht,
     text: "Mein Zimmer ist aufgeräumt.",
     alt: "Ein Zimmer voller Kleider, Bälle und Bücher auf dem Boden.",
@@ -36,6 +39,7 @@
   }
 - {
     id: sommer,
+    gesprochen: true,
     art: widerspricht,
     text: "Endlich Sommer!",
     alt: "Ein Kind mit Mütze steht im Schnee neben einem Schneemann.",
