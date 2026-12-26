@@ -50,7 +50,7 @@ Du weißt jetzt, wozu du Medien nutzt. Ob dir das guttut, sagt der Zweck allein 
 Mia schreibt einen Tag auf:
 - Medium und Dauer | Wozu | Danach
 - Video, eine halbe Stunde | Plätzchen backen lernen | gut
-- Nachrichten, zehn Minuten | mit Oma reden | gut
+- Sprachnachrichten, zehn Minuten | mit Oma reden | gut
 - Spiel, zwei Stunden bis spät | sich unterhalten | müde und gereizt
 
 - Aufgabe `beschreibung` (unten)
@@ -82,9 +82,9 @@ Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **
 - Aufgabe: Mia war am Abend müde und gereizt. Was in ihrer Liste hängt vermutlich damit zusammen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Dass sie überhaupt Medien genutzt hat – Nach dem Video und den Nachrichten ging es ihr gut.
+  - ✗ Dass sie an dem Tag Medien genutzt hat – Nach dem Video und den Sprachnachrichten ging es ihr gut.
   - ✓ Das lange Spiel, das bis spät dauerte – Bei diesem Eintrag steht, wie es ihr danach ging.
-  - ✗ Die Nachrichten an ihre Oma – Danach ging es Mia gut.
+  - ✗ Die Sprachnachrichten an ihre Oma – Danach ging es Mia gut.
 - Lösung: Das lange Spiel, das bis spät dauerte
 - Erklärung: Erst wenn Dauer, Zweck und Befinden nebeneinanderstehen, sieht man so einen Zusammenhang.
 - Link: [../?via=tutor#beschreibung](../?via=tutor#beschreibung)
@@ -94,9 +94,9 @@ Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **
 - Aufgabe: Welcher Vorsatz passt zu Mias Tag?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich nutze ab morgen gar keine Medien mehr. – Das Video und die Nachrichten haben Mia gutgetan.
+  - ✗ Ab morgen nutze ich überhaupt keine Medien mehr. – Das Video und die Nachrichten haben Mia gutgetan.
   - ✓ Beim Spielen nach dem Abendessen stelle ich einen Wecker. – Er setzt genau dort an, wo es Mia nicht gut ging.
-  - ✗ Ich schaue keine Backvideos mehr an. – Damit war Mia danach zufrieden.
+  - ✗ Ich schaue mir ab morgen keine Backvideos mehr an. – Damit war Mia danach zufrieden.
 - Lösung: Beim Spielen nach dem Abendessen stelle ich einen Wecker.
 - Erklärung: Nachdenken heißt, genau hinzusehen, was guttut und was nicht.
 - Link: [../?via=tutor#mia-vorsatz](../?via=tutor#mia-vorsatz)
@@ -107,8 +107,8 @@ Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Am Abend habe ich zwei Stunden gespielt und war danach gereizt. – Dauer, Tätigkeit und Befinden stehen da.
-  - ✗ Mein Abend war total schlecht und völlig sinnlos. – Das ist nur ein Urteil. Was Mia getan hat, fehlt.
-  - ✗ Ich habe wie immer viel zu lange gespielt. – „Viel zu lange“ bewertet nur. Dauer und Befinden fehlen.
+  - ✗ Mein ganzer Abend war total schlecht und völlig sinnlos. – Das ist nur ein Urteil. Was Mia getan hat, fehlt.
+  - ✗ Ich habe wie immer am Abend wieder viel zu lange gespielt. – „Viel zu lange“ bewertet nur. Dauer und Befinden fehlen.
 - Lösung: Am Abend habe ich zwei Stunden gespielt und war danach gereizt.
 - Erklärung: Erst beschreiben, dann überlegen, was du ändern willst.
 - Link: [../?via=tutor#mia-satz](../?via=tutor#mia-satz)

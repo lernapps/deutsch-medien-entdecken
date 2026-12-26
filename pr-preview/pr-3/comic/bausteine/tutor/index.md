@@ -45,17 +45,17 @@ Panel, Sprechblase, Gedankenblase, Blocktext, Lautmalerei und Bewegungslinien.
 
 Du weißt, welche Fragen du an eine Geschichte stellst. Ein Comic beantwortet viele davon nicht in ganzen Sätzen, sondern mit Kästen, Blasen und Strichen. Wer sie lesen kann, merkt, warum man bei manchen Bildern fast etwas hört.
 
-### Ein Kühlschrank niest
+### Eine Tür knallt
 
-**Beispiel: Ein Bild aus Ellas Comic (ausgedacht)**
+**Beispiel: Ein Bild aus Bens Comic (ausgedacht)**
 
-Ella, 10 Jahre alt, steht vor dem Kühlschrank. Oben in einem Kasten steht: „Spät am Abend.“ Über Ella schwebt eine Wolke: „Nur ein Joghurt …“ Neben dem Kühlschrank steht riesig: „HATSCHI!“
+Ben, 11 Jahre alt, schleicht zur Haustür hinaus. Oben in einem Kasten steht: „Sehr früh am Morgen.“ Über Ben schwebt eine Wolke: „Hoffentlich merkt es keiner.“ Neben der Tür steht riesig: „RUMMS!“
 
 - Aufgabe `woran-erkennst` (unten)
 
 ### Die Zeichen eines Comics
 
-Die drei Texte sehen verschieden aus, weil sie Verschiedenes tun. Jedes Bildfeld heißt **Panel**. Der Kasten ist ein **Blocktext**: Er erzählt dir, etwa wann oder wo. Die Wolke mit den kleinen Kreisen ist eine **Gedankenblase** (auch Denkblase): Sie zeigt, was Ella denkt. Gesprochenes steht in einer **Sprechblase** mit Spitze zum Mund. Wörter wie „HATSCHI“, die wie ein Geräusch klingen, heißen **Lautmalerei**. Striche, die eine Bewegung sichtbar machen, nennt man **Bewegungslinien**.
+Die drei Texte sehen verschieden aus, weil sie Verschiedenes tun. Jedes Bildfeld heißt **Panel**. Der Kasten ist ein **Blocktext**: Er erzählt dir, etwa wann oder wo. Die Wolke mit den kleinen Kreisen ist eine **Gedankenblase** (auch Denkblase): Sie zeigt, was Ben denkt. Gesprochenes steht in einer **Sprechblase** mit Spitze zum Mund. Wörter wie „RUMMS“, die wie ein Geräusch klingen, heißen **Lautmalerei**. Striche, die eine Bewegung sichtbar machen, nennt man **Bewegungslinien**.
 
 **Merke: Die Figuren hören, was gesprochen wird und was Geräusche macht, nicht die Gedanken und den Blocktext.**
 
@@ -75,13 +75,13 @@ Die drei Texte sehen verschieden aus, weil sie Verschiedenes tun. Jedes Bildfeld
 
 ### Aufgabe woran-erkennst
 
-- Aufgabe: Drei Texte stehen im Bild. Welchen könnte jemand in der Küche wirklich hören?
+- Aufgabe: Drei Texte stehen im Bild. Welchen könnte jemand im Haus wirklich hören?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Spät am Abend.“ – Das erzählt nur dir, wann es passiert. In der Küche sagt das niemand.
-  - ✗ „Nur ein Joghurt …“ – Das denkt Ella. In der Küche bleibt es still.
-  - ✓ „HATSCHI!“ – So klingt ein Niesen. Die großen Buchstaben machen es hörbar.
-- Lösung: „HATSCHI!“
+  - ✗ „Sehr früh am Morgen.“ – Das erzählt nur dir, wann es passiert. Im Haus sagt das niemand.
+  - ✗ „Hoffentlich merkt es keiner.“ – Das denkt Ben. Im Haus bleibt es still.
+  - ✓ „RUMMS!“ – So klingt eine Tür, die zufällt. Die großen Buchstaben machen es hörbar.
+- Lösung: „RUMMS!“
 - Erklärung: Die Form eines Textes verrät, wer ihn wahrnimmt.
 - Link: [../?via=tutor#woran-erkennst](../?via=tutor#woran-erkennst)
 

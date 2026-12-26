@@ -171,7 +171,7 @@ In den Hörproben haben sich drei Dinge geändert: die **Stimme** (flüstern ode
 - Aufgabe: In einer Szene ist plötzlich alles still, nur eine Uhr tickt. Statt der Stille spielt jetzt laute, fröhliche Musik. Was passiert mit der Spannung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie steigt, weil mehr zu hören ist. – Mehr Klang ist nicht mehr Spannung. Es kommt auf die Stimmung an.
+  - ✗ Sie steigt, weil jetzt viel mehr zu hören ist als vorher. – Mehr Klang ist nicht mehr Spannung. Es kommt auf die Stimmung an.
   - ✓ Sie sinkt, weil die Musik Entwarnung klingen lässt. – Fröhliche Musik passt nicht zu Gefahr. Das Warten ist vorbei.
   - ✗ Sie bleibt gleich, weil die Wörter dieselben sind. – Musik und Stille wirken auch ohne neue Wörter.
 - Lösung: Sie sinkt, weil die Musik Entwarnung klingen lässt.

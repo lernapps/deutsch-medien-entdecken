@@ -69,7 +69,7 @@ Die Suche zeigt dann **Treffer** mit Titel, Adresse und einer kurzen Vorschau. O
 
 **Merke: Such mit dem, was du wissen willst, und lies, bevor du klickst.**
 
-- **Suchwörter**: Kurze Wörter, die nennen, was du wissen willst, und die du in die Suche tippst.
+- **Suchwörter**: Wörter, die nennen, was du wissen willst, und die du in die Suche tippst.
 
 ### Jetzt suchst du
 
@@ -93,7 +93,7 @@ Erst wählst du die Wörter, dann den Treffer.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Wörter sagen mehr, die Anzeige steht trotzdem oben – Jonas nennt, was er wissen will. Der erste Platz gehört weiter der Anzeige.
-  - ✗ Die Suche ist kürzer, darum verschwindet die Anzeige – Sie ist länger, und die Anzeige steht noch da.
+  - ✗ Die Suche ist viel kürzer, darum verschwindet die Anzeige – Sie ist länger, und die Anzeige steht noch da.
   - ✗ Die Wörter sagen mehr, darum ist jetzt Platz 1 richtig – Lies noch einmal, was auf Platz 1 steht.
 - Lösung: Die Wörter sagen mehr, die Anzeige steht trotzdem oben
 - Erklärung: Gute Wörter bringen passende Treffer. Lesen musst du sie trotzdem selbst.
@@ -164,8 +164,7 @@ Erst wählst du die Wörter, dann den Treffer.
   - Nr. 52: Wähle genau drei Suchwörter. Deine Frage: Wie lange ruht ein Koala am Tag? - Schlaf - Wie - Koala - Futter - Stunden - Mittagsschlaf - Tiere → Lösung: Passende Suchwörter: Koala, Schlaf, Stunden.
   - Nr. 53: Wähle genau drei Suchwörter. Deine Frage: Wie viel bringt ein Riesenkaninchen auf die Waage? - Haustiere - Gewicht - Geburtsgewicht - Kilogramm - Wie - Stall - Riesenkaninchen → Lösung: Passende Suchwörter: Riesenkaninchen, Gewicht, Kilogramm.
   - Nr. 54: Wähle genau drei Suchwörter. Deine Frage: Welches Tempo erreicht ein Strauß zu Fuß? - Strauß - Vögel - Küken - Ei - Geschwindigkeit - Welches - laufen → Lösung: Passende Suchwörter: Strauß, Geschwindigkeit, laufen.
-  - Nr. 55: Wähle genau drei Suchwörter. Deine Frage: Wie viel bringt ein Riesenkaninchen auf die Waage? - Kilogramm - Haustiere - Gewicht - Stall - Riesenkaninchen - Wie - Geburtsgewicht → Lösung: Passende Suchwörter: Riesenkaninchen, Gewicht, Kilogramm.
-- Hier stehen die Nummern 1 bis 55 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe treffer-wahl
 
@@ -240,7 +239,7 @@ Erst wählst du die Wörter, dann den Treffer.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Mehr Treffer helfen nicht, wenn die Schildkröte fehlt – Ohne das Tier kommen Seiten über alle möglichen Tiere.
-  - ✗ Er hat recht, denn mehr Treffer sind immer besser – Du willst nicht viele Treffer, sondern passende.
+  - ✗ Er hat recht, denn mehr Treffer sind immer viel besser – Du willst nicht viele Treffer, sondern passende.
   - ✗ Zwei Wörter sind zu wenig, es müssen ganze Sätze sein – Auf die Zahl der Wörter kommt es nicht an, sondern darauf, was sie nennen.
 - Lösung: Mehr Treffer helfen nicht, wenn die Schildkröte fehlt
 - Erklärung: Gute Suchwörter nennen das Tier und das, was du wissen willst.
@@ -251,22 +250,22 @@ Erst wählst du die Wörter, dann den Treffer.
 - Aufgabe: Du suchst „Fledermaus“ und bekommst sehr viele Seiten. Du willst wissen, wo eine Fledermaus den Winter verbringt. Welche Suche hilft am meisten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Fledermaus Tier Natur – Diese Wörter sagen nichts über den Winter. Die Suche bleibt weit.
-  - ✓ Fledermaus Winter Quartier – Die Wörter nennen genau, was du wissen willst.
-  - ✗ Fledermaus Winter Futter – Mit „Futter“ findest du, was Fledermäuse fressen, nicht wo sie den Winter verbringen.
-- Lösung: Fledermaus Winter Quartier
+  - ✗ Fledermaus Tiere der Natur – Diese Wörter sagen nichts über den Winter. Die Suche bleibt weit.
+  - ✓ Fledermaus Winter Schlafplatz – Die Wörter nennen genau, was du wissen willst.
+  - ✗ Fledermaus Futter im Winter – Mit „Futter“ findest du, was Fledermäuse fressen, nicht wo sie den Winter verbringen.
+- Lösung: Fledermaus Winter Schlafplatz
 - Erklärung: Füge das Wort hinzu, das zu deiner Frage gehört.
 - Link: [../?via=tutor#frage-woerter](../?via=tutor#frage-woerter)
 
 ### Aufgabe anzeige-zeichen
 
-- Aufgabe: Du siehst einen Treffer. Was spricht dafür, dass er dir etwas verkaufen will?
+- Aufgabe: Über manchem Treffer steht nicht „Anzeige“, und doch will die Seite dir etwas verkaufen. Was spricht dafür?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Über dem Titel steht „Anzeige“. – Dafür hat jemand bezahlt, damit du es zuerst siehst.
-  - ✓ In der Vorschau steht ein Preis. – Ein Preis zeigt, dass es etwas zu kaufen gibt.
-  - ✗ Der Titel enthält dein Suchwort. – Das tun auch Seiten, die nichts verkaufen.
-  - ✗ Die Seite zeigt viele Bilder. – Bilder haben auch Seiten, die nichts verkaufen.
-- Lösung: Über dem Titel steht „Anzeige“.; In der Vorschau steht ein Preis.
-- Erklärung: Achte auf das Wort „Anzeige“ und auf Preise.
+  - ✓ Unter dem Text ist ein Knopf „In den Warenkorb“. – Damit legst du etwas zum Kaufen bereit.
+  - ✓ Am Ende steht: „Dieses Futter gibt es bei uns für 4 €.“ – Die Seite bietet etwas mit Preis an.
+  - ✗ Der Titel enthält genau dein Suchwort. – Das tun auch Seiten, die nichts verkaufen.
+  - ✗ Die Seite nennt, wie viel ein Igel wiegt. – Eine Zahl über ein Tier bietet nichts zum Kaufen an.
+- Lösung: Unter dem Text ist ein Knopf „In den Warenkorb“.; Am Ende steht: „Dieses Futter gibt es bei uns für 4 €.“
+- Erklärung: Lies bis zum Ende: Knöpfe zum Kaufen und Preise verraten ein Angebot.
 - Link: [../?via=tutor#anzeige-zeichen](../?via=tutor#anzeige-zeichen)

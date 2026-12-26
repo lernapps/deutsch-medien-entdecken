@@ -66,9 +66,9 @@ Im Comic stehen Ort, Zeit und Figuren oft nur im Bild. Schau dort genauso hin wi
 - Aufgabe: Ein Kind baut eine Sandburg, eine Welle kommt, die Burg stürzt fast ein, das Kind gräbt schnell einen Graben. Wo ist es am spannendsten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Als das Kind zu bauen beginnt – Das ist der Anfang. Da ist noch nichts in Gefahr.
+  - ✗ Als das Kind gerade anfängt, die Burg zu bauen – Das ist der Anfang. Da ist noch nichts in Gefahr.
   - ✓ Als die Welle kommt und die Burg fast einstürzt – Hier steht am meisten auf dem Spiel.
-  - ✗ Als der Graben fertig ist – Danach löst sich die Spannung schon.
+  - ✗ Als der Graben rund um die Burg fertig ist – Danach löst sich die Spannung schon.
 - Lösung: Als die Welle kommt und die Burg fast einstürzt
 - Erklärung: Der Höhepunkt ist die spannendste Stelle.
 - Link: [../?via=tutor#hoehepunkt](../?via=tutor#hoehepunkt)

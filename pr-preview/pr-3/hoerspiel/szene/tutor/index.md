@@ -93,14 +93,14 @@ Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: D
 
 ### Aufgabe klammer
 
-- Aufgabe: Was soll die Sprecherin von Mia mit „(flüstert)“ tun?
+- Aufgabe: Mia soll bei „Hörst du das?“ nicht ängstlich klingen, sondern freudig gespannt. Welche Anweisung passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Wort „flüstert“ zuerst laut vorlesen – Dann hörten alle ein Wort, das nicht zur Figur gehört.
-  - ✓ Den Satz leise sprechen, ohne die Klammer zu lesen – Die Anweisung sagt, wie der Satz klingen soll.
-  - ✗ Den Satz weglassen und nur leise atmen – Der Satz hinter der Klammer gehört zur Szene.
-- Lösung: Den Satz leise sprechen, ohne die Klammer zu lesen
-- Erklärung: Was in der Klammer steht, hört man als Klang, nicht als Wort.
+  - ✗ (flüstert mit zitternder Stimme) – Zittern und Flüstern klingen nach Angst.
+  - ✓ (ruft hell und lachend) – Eine helle, lachende Stimme klingt nach Freude.
+  - ✗ (spricht langsam und tief) – Langsam und tief klingt ernst, nicht freudig.
+- Lösung: (ruft hell und lachend)
+- Erklärung: Die Klammer sagt, wie ein Satz klingen soll. Mit ihr ändert sich, was die Zuhörer fühlen.
 - Link: [../?via=tutor#klammer](../?via=tutor#klammer)
 
 ### Aufgabe szene-ordnen
@@ -142,8 +142,8 @@ Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: D
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist – In der Stille fällt ein einzelnes Geräusch besonders auf.
-  - ✗ Damit man erfährt, wo die Szene spielt, mehr nicht – Ein Tropfen verrät etwas vom Ort, soll aber vor allem gespannt machen.
-  - ✗ Weil ein Hörspiel immer so anfangen muss – Es gibt viele Anfänge. Hier soll es unheimlich beginnen.
+  - ✗ Damit man gleich am Anfang erfährt, an welchem Ort die Szene spielt – Ein Tropfen verrät etwas vom Ort, soll aber vor allem gespannt machen.
+  - ✗ Weil jedes Hörspiel mit genau so einem Geräusch anfangen muss – Es gibt viele Anfänge. Hier soll es unheimlich beginnen.
 - Lösung: Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist
 - Erklärung: Stille schafft Erwartung.
 - Link: [../?via=tutor#tropfen](../?via=tutor#tropfen)

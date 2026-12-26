@@ -77,7 +77,7 @@ Die beiden Panels zeigen: Du verstehst eine Stelle erst, wenn du fragst, was das
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Weil das Bild das Gegenteil von dem zeigt, was da steht – Umgefallene Bücher und „bestens“ passen nicht zusammen.
-  - ✗ Weil der Satz in Panel B lauter gemeint ist – Am Satz selbst ist nichts anders geschrieben.
+  - ✗ Weil der Satz in Panel B viel lauter gesprochen wird – Am Satz selbst ist nichts anders geschrieben.
   - ✗ Weil Panel B den Satz nur ein zweites Mal erklärt – Das Bild erzählt etwas, das nicht in den Worten steckt.
 - Lösung: Weil das Bild das Gegenteil von dem zeigt, was da steht
 - Erklärung: Erst Bild und Text zusammen sagen, was gemeint ist.

@@ -75,8 +75,8 @@ Zwischen den Schrank-Bildern hast du das Öffnen selbst dazugedacht. Ein Comic z
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt – Das passt zu beiden Bildern.
-  - ✗ Das Kind hat das Geschenk in den Schrank gelegt und zugemacht – Dann müsste das Bild mit dem Geschenk zuerst kommen.
-  - ✗ Jemand hat dem Kind gesagt, dass der Schrank ganz leer ist – Dann hätte das Kind im zweiten Bild kein Geschenk.
+  - ✗ Das Kind hat das Geschenk von draußen ins Zimmer mitgebracht – Dann spielte der Schrank im ersten Bild keine Rolle.
+  - ✗ Das Kind hat die Schranktür abgeschlossen und ist gegangen – Dann wäre es im zweiten Bild nicht mehr mit einem Geschenk zu sehen.
 - Lösung: Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt
 - Erklärung: Kein Bild zeigt das Öffnen, und doch weißt du es.
 - Link: [../?via=tutor#luecke-einstieg](../?via=tutor#luecke-einstieg)
@@ -200,16 +200,16 @@ Zwischen den Schrank-Bildern hast du das Öffnen selbst dazugedacht. Ein Comic z
 - Aufgabe: Ein dickes Comicbuch für Kinder erzählt von einem Umzug, von Heimweh und neuen Freunden. Am Ende ist die Geschichte zu Ende. Ist das eine Graphic Novel?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ja, denn es ist ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte. – Das passt zur Beschreibung einer Graphic Novel.
-  - ✗ Nein, denn Graphic Novels sind nur für Erwachsene. – Es kommt auf Buchform und Geschichte an, nicht auf das Alter.
-  - ✗ Nein, denn Graphic Novels haben keine Sprechblasen. – Auch Graphic Novels arbeiten mit Sprechblasen.
-- Lösung: Ja, denn es ist ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte.
+  - ✓ Ja, ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte – Das passt zur Beschreibung einer Graphic Novel.
+  - ✗ Nein, denn Graphic Novels sind nur Bücher für Erwachsene – Es kommt auf Buchform und Geschichte an, nicht auf das Alter.
+  - ✗ Nein, denn Graphic Novels kommen ganz ohne Sprechblasen aus – Auch Graphic Novels arbeiten mit Sprechblasen.
+- Lösung: Ja, ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte
 - Erklärung: Comics als Buch mit abgeschlossener, vielschichtiger Geschichte nennt man Graphic Novel.
 - Link: [../?via=tutor#welches-ist-gn](../?via=tutor#welches-ist-gn)
 
 ### Aufgabe eigener-streifen
 
-- Aufgabe: Lea schickt dir ihren Entwurf für ein Plakat: „Ben gähnt, wenn er ihn liest. Was soll ich ändern?“ **Panel 1:** Ein Koala schläft im Baum. Kasten: „Der Koala schläft.“ **Panel 2:** Ein Koala schläft im Baum. Kasten: „Der Koala schläft immer noch.“ **Panel 3:** Der Koala sitzt mit großen Augen im Gras. Kasten: „Jetzt ist er aufgewacht.“ Antworte Lea: Warum langweilt der Streifen? Schreib dann neue Texte für die Panels, die etwas ändern.
+- Aufgabe: Lea schickt dir ihren Entwurf für ein Plakat: „Ben gähnt, wenn er ihn liest. Was soll ich ändern?“ **Panel 1:** Ein Koala schläft im Baum. Kasten: „Der Koala schläft.“ **Panel 2:** Ein Koala schläft im Baum. Kasten: „Der Koala schläft immer noch.“ **Panel 3:** Der Koala sitzt mit großen Augen im Gras. Kasten: „Der Koala ist vom Baum gerutscht und sitzt im Gras.“ Antworte Lea: Warum langweilt der Streifen? Schreib dann neue Texte für die Panels, die etwas ändern.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich habe erklärt, dass die Kästen nur sagen, was man im Bild schon sieht. Quelle: [/comic/bild-und-text/#regel](../../../comic/bild-und-text/#regel)
