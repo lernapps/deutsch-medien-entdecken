@@ -27,10 +27,23 @@ Kein Ton: Die Hörspielszenen stehen als Skript mit Regieanweisungen.
 
 ## Content structure
 
-Geschichte: Die Klasse baut die Ausstellung „Rekorde der Tierwelt“. Jede Seite: Einstiegsfrage, Regel mit Tabelle oder
-Definition und typischem Fehler, Übung mit Komponente, weitere Aufgaben. Am Kapitelende eine offene Aufgabe
-(`open-task`) mit Selbstkontrolle (auf urteil, vergleichen, bibliothek, medientag, zwischen-den-bildern, szene).
-Jede Seite und die App haben `scope`. Die Wiederholungsseite hat `recap` statt `competencies`.
+Geschichte: Die Klasse baut die Ausstellung „Rekorde der Tierwelt“. Jede Seite hat denselben roten Faden:
+
+1. Erster Absatz: Anschluss an die vorige Seite und ein Satz, wozu man das braucht, an einer Lage aus dem Alltag.
+   Nie „Hier lernst du …“.
+2. Fund: ausgedachtes Material (`example`, Tabelle) und eine Frage, an der das Kind selbst etwas bemerkt. Der Fund
+   verrät keine Lösung der Übungen danach (keine Namen, Suchwörter oder Sätze aus den generierten Aufgaben).
+3. Eine Erklärung als Fließtext, die diesen Fund erklärt, mit höchstens einem `**Merke:**`. Keine Box, die dasselbe
+   noch einmal sagt („Typischer Fehler“, Tabelle). `definition` nur für ein neues Fachwort.
+4. Komponente, danach Fragen, die begründen oder anwenden.
+
+Am Ende jedes Kapitels eine offene Aufgabe (`open-task`) auf urteil, vergleichen, bibliothek, medientag,
+zwischen-den-bildern, szene: Lage mit Adressat, abgedrucktes Material (als Absätze, Markdown erlaubt keine Zitate),
+Transfer oder Urteil, 3–4 Punkte mit dem Inhalt, der an diesem Material stimmen muss, Musterlösung mit genau diesen
+Punkten. Jede Seite und die App haben `scope`. Die Wiederholungsseite hat `recap` statt `competencies`.
+
+Kategorien: Zwecke der Mediennutzung überschneiden sich; die Seite sagt das und lässt es begründen. Stimmungen im
+Hörspiel sind unheimlich, fröhlich, traurig. Spannung (Warten auf etwas) ist eine andere Ebene und kein Fach.
 
 ## Components and data
 
@@ -72,7 +85,7 @@ Eigene Zeichnungen (SVG) oder Komponenten; Alt-Text und Bildunterschrift; nichts
 
 Karte lernapps.net (Kartenseiten der Bausteine).
 
-Sachangaben, geprüft am 24.12.2026. Neue Tatsachen nur mit Quelle; was nicht belegt ist, wird ersetzt.
+Sachangaben, geprüft am 24.12.2026 (Texte in Funden und offenen Aufgaben sind ausgedacht). Neue Tatsachen nur mit Quelle; was nicht belegt ist, wird ersetzt.
 
 - Koala schläft meist 18 bis 22 Stunden, frisst Eukalyptus, der wenig Energie gibt:
   https://www.edinburghzoo.org.uk/animals-and-experiences/animals/koala (Zoo Leipzig nennt 18 bis 20 mit Ruhen).
@@ -110,6 +123,9 @@ wiederverwenden, 1 bis 3 ihrer Übungen in `selfAssessment` des `chapter.yaml` a
 ## Rules learned from mistakes
 
 - In YAML-Flow-Listen und -Maps (`[a, b]`, `{ … }`) trennt jedes Komma: Texte mit Komma in Anführungszeichen.
+- Kein Sortieren, bei dem die Antwort im Wortlaut steht (früher „Welches Mittel?“ mit „(flüstert)“).
+- Jede Runde von `Sortieren` braucht mindestens eine Karte mit `grenzfall` (Test und Ziehung verlangen sie).
+- Zeilen eines Skripts in einem `text`-Block mit Leerzeilen trennen, sonst laufen sie zusammen.
 - Jede Komponentendatei braucht eine Testdatei; eine Komponente ohne Antwort braucht `nojs`.
 - Platzhalter in Meldungen nur aus Buchstaben (`{sAutor}`): Die Füllfunktion kennt keinen Unterstrich; ein Test prüft
   jede Meldung auf übrig gebliebene Klammern.
