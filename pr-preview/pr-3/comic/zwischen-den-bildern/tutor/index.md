@@ -71,7 +71,7 @@ Zwischen den Schrank-Bildern hast du das Öffnen selbst dazugedacht. Ein Comic z
 
 ### Aufgabe luecke-einstieg
 
-- Aufgabe: Panel 1: Ein Kind steht vor einem geschlossenen Schrank. Panel 2: Das Kind hält ein großes Geschenk. Was ist dazwischen passiert?
+- Aufgabe: Panel 1: Ein Kind steht vor einem geschlossenen Schrank. Panel 2: Die Schranktür steht offen, das Kind hält ein großes Geschenk. Was ist dazwischen passiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt – Das passt zu beiden Bildern.
@@ -201,15 +201,15 @@ Zwischen den Schrank-Bildern hast du das Öffnen selbst dazugedacht. Ein Comic z
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Es hat Panels, zwischen denen man sich etwas dazudenken muss – Das gilt auch für einen kurzen Comicstreifen.
-  - ✓ Es ist ein Buch, und darin wird mehr als ein Witz zu Ende erzählt – Buchform und eine abgeschlossene Geschichte über mehrere Dinge.
+  - ✓ Es ist ein Buch mit einer langen, abgeschlossenen Geschichte über mehrere Dinge – Buchform und eine abgeschlossene Geschichte über mehrere Dinge.
   - ✗ Es handelt von ernsten Dingen, die nur Erwachsene verstehen – Auf das Alter der Leser kommt es nicht an.
-- Lösung: Es ist ein Buch, und darin wird mehr als ein Witz zu Ende erzählt
+- Lösung: Es ist ein Buch mit einer langen, abgeschlossenen Geschichte über mehrere Dinge
 - Erklärung: Ein Streifen ist eine kurze Reihe, eine Graphic Novel ein Buch mit einer langen, abgeschlossenen Geschichte.
 - Link: [../?via=tutor#welches-ist-gn](../?via=tutor#welches-ist-gn)
 
 ### Aufgabe eigener-streifen
 
-- Aufgabe: Lea schickt dir ihren Entwurf für ein Plakat: „Ben gähnt, wenn er ihn liest. Was soll ich ändern?“ **Panel 1:** Ein Koala schläft im Baum. Kasten: „Der Koala schläft.“ **Panel 2:** Ein Koala schläft im Baum. Kasten: „Der Koala schläft immer noch.“ **Panel 3:** Der Koala sitzt mit großen Augen im Gras. Kasten: „Der Koala ist vom Baum gerutscht und sitzt im Gras.“ Antworte Lea: Warum langweilt der Streifen? Schreib dann neue Texte für die Panels, die etwas ändern.
+- Aufgabe: Lea schickt dir ihren Entwurf für ein Plakat: „Ben gähnt, wenn er ihn liest. Was soll ich ändern?“ **Panel 1:** Ein Koala schläft im Baum. Kasten: „Der Koala schläft.“ **Panel 2:** Ein Koala schläft im Baum. Kasten: „Der Koala schläft immer noch.“ **Panel 3:** Vorher ist er vom Baum gerutscht. Jetzt sitzt der Koala mit großen Augen im Gras. Kasten: „Der Koala sitzt im Gras.“ Antworte Lea: Warum langweilt der Streifen? Schreib dann neue Texte für die Panels, die etwas ändern.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich habe erklärt, dass die Kästen nur sagen, was man im Bild schon sieht. Quelle: [/comic/bild-und-text/#regel](../../../comic/bild-und-text/#regel)
