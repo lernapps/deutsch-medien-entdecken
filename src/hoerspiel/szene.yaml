@@ -20,11 +20,17 @@ blocks:
           - type: text
             text: |
               (Stille. Dann: ein Tropfen.)
+
               MIA (flüstert): Hörst du das?
+
               BEN (zittert): Das kommt aus dem Raum mit den Fischen.
+
               (Schritte auf dem Holzboden. Die Musik wird tiefer.)
+
               MIA (schnell): Licht an, sofort!
+
               (Schalter klickt. Fröhliche Flöte.)
+
               BEN (lacht): Nur der Wasserhahn!
       - type: single-choice
         id: klammer
