@@ -169,13 +169,13 @@ Nimm das passende Buch, schau ins Register und wähle die Seite.
 
 ### Aufgabe was-im-register
 
-- Aufgabe: Du suchst im Register eines Elefantenbuches „Essen“. Das Wort steht nicht da. Was tust du?
+- Aufgabe: Du suchst im Register eines Elefantenbuches „Schwimmen“. Das Wort steht nicht da. Was tust du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ich schaue unter „Futter“ oder „Nahrung“ nach – Das Buch kann dasselbe mit einem anderen Wort nennen.
-  - ✗ Ich weiß dann, dass das Buch nichts dazu sagt – Vielleicht heißt die Sache dort nur anders.
-  - ✗ Ich lese das Buch von der ersten Seite an – Das geht, dauert aber lange. Versuch erst etwas Schnelleres.
-- Lösung: Ich schaue unter „Futter“ oder „Nahrung“ nach
+  - ✓ Ich schaue unter einem verwandten Wort wie „Wasser“ nach – Das Buch kann dieselbe Sache mit einem anderen Wort nennen.
+  - ✗ Ich weiß dann, dass in dem Buch nichts dazu steht – Vielleicht heißt die Sache dort nur anders.
+  - ✗ Ich lese das ganze Buch von der ersten Seite an – Das geht, dauert aber lange. Versuch erst etwas Schnelleres.
+- Lösung: Ich schaue unter einem verwandten Wort wie „Wasser“ nach
 - Erklärung: Im Register steht ein Wort für die Sache. Es muss nicht dein Wort sein.
 - Link: [../?via=tutor#was-im-register](../?via=tutor#was-im-register)
 

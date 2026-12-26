@@ -57,7 +57,7 @@ Comics erzählen mit Bild und Text. Für Besucher der Ausstellung soll es auch e
 
 ### Vier Mittel, eine Stimmung
 
-In den Hörproben haben sich drei Dinge geändert: die **Stimme** (flüstern oder lachen), das **Geräusch** (Knarren) und die **Musik** (Flöte). Dazu kommt als viertes Mittel die **Stille**: Plötzlich nichts ist auch etwas zu hören. Zusammen bringen sie eine **Stimmung**, zum Beispiel unheimlich, fröhlich oder traurig.
+In den Hörproben haben sich drei Dinge geändert: die **Stimme** (flüstern oder lachen), das **Geräusch** (Knarren) und die **Musik** (Flöte). Dazu kommt als viertes Mittel die **Stille**: Plötzlich nichts ist auch etwas zu hören. Geräusche verraten außerdem, wo und wann etwas spielt: Grillen klingen nach Nacht. Zusammen bringen die vier Mittel eine **Stimmung**, zum Beispiel unheimlich, fröhlich oder traurig.
 
 **Spannung** ist etwas anderes: Du wartest darauf, was kommt. Sie kann zu jeder Stimmung dazukommen, etwa beim unheimlichen Knarren oder wenn jemand langsam ein Geschenk auspackt, das ihm Freude macht.
 
@@ -168,14 +168,14 @@ In den Hörproben haben sich drei Dinge geändert: die **Stimme** (flüstern ode
 
 ### Aufgabe mittel-arten
 
-- Aufgabe: In einer Szene ist plötzlich alles still, nur eine Uhr tickt. Statt der Stille spielt jetzt laute, fröhliche Musik. Was passiert mit der Spannung?
+- Aufgabe: Eine Szene: Alles ist still, nur eine Uhr tickt, und man wartet, wer kommt. Stell dir die Stelle anders vor: Statt der Stille läuft die ganze Zeit laute, fröhliche Musik. Was passiert mit der Spannung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie steigt, weil jetzt viel mehr zu hören ist als vorher. – Mehr Klang ist nicht mehr Spannung. Es kommt auf die Stimmung an.
-  - ✓ Sie sinkt, weil die Musik Entwarnung klingen lässt. – Fröhliche Musik passt nicht zu Gefahr. Das Warten ist vorbei.
-  - ✗ Sie bleibt gleich, weil die Wörter dieselben sind. – Musik und Stille wirken auch ohne neue Wörter.
-- Lösung: Sie sinkt, weil die Musik Entwarnung klingen lässt.
-- Erklärung: Stille und Musik ändern die Stimmung, ohne dass ein Wort fällt.
+  - ✗ Sie steigt, weil jetzt viel mehr zu hören ist als vorher – Mehr Klang heißt nicht, dass man gespannter wartet.
+  - ✓ Sie sinkt, weil man nicht mehr lauscht, was gleich kommt – Die Stille hat das Warten getragen. Die Musik füllt sie.
+  - ✗ Sie bleibt gleich, weil die Uhr und die Wörter dieselben sind – Musik und Stille wirken auch ohne neue Wörter.
+- Lösung: Sie sinkt, weil man nicht mehr lauscht, was gleich kommt
+- Erklärung: Spannung lebt vom Warten. Stille lässt lauschen, laute Musik nimmt das weg.
 - Link: [../?via=tutor#mittel-arten](../?via=tutor#mittel-arten)
 
 ### Aufgabe gleicher-satz

@@ -43,25 +43,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die erste Frage an jede Seite: Wer hat sie gemacht, und kennt sich die Person mit dem Thema aus?
 
-Deine Suche hat passende Treffer gebracht. Passend heißt aber noch nicht richtig: Über Koalas schreiben viele, auch Leute, die selbst wenig darüber wissen. Wie bei einem Tipp für deinen Hamster, den dir jemand im Chat schickt, lohnt sich vor dem Glauben die erste Frage: **Wer** sagt das?
+Deine Suche hat passende Treffer gebracht. Passend heißt aber noch nicht richtig: Über Tiere schreiben viele, auch Leute, die selbst wenig darüber wissen. Wie bei einem Tipp für deinen Hamster, den dir jemand im Chat schickt, lohnt sich vor dem Glauben die erste Frage: **Wer** sagt das?
 
 ### Dreimal „Dr.“
 
-**Beispiel: Drei Treffer zum Koalaschlaf (ausgedacht)**
+**Beispiel: Drei Treffer zum Winterschlaf des Igels (ausgedacht)**
 
-**Treffer 1:** „So schläft der Koala“, von Dr. Jana Lorenz, Zahnärztin.
+**Treffer 1:** „So schläft der Igel“, von Dr. Jana Lorenz, Zahnärztin.
 
-**Treffer 2:** „Koalas im Baum“, von Dr. Timo Weiß, Tierarzt im Zoo Musterstadt.
+**Treffer 2:** „Igel im Winter“, von Dr. Timo Weiß, Tierarzt in der Igelstation Musterstadt.
 
-**Treffer 3:** „Koala-Liebe“, Beitrag vom Profil „Dr_Koala“ mit 5000 Freunden.
+**Treffer 3:** „Igel-Liebe“, Beitrag vom Profil „Dr_Igel“ mit 5000 Freunden.
 
 - Aufgabe `wem-zuerst` (unten)
 
 ### Name und Fachbezug
 
-Die drei Treffer zeigen, dass ein „Dr.“ wenig verrät. Frag deshalb zweierlei. Erstens: **Gibt es einen Namen?** Er steht oft in der **Autorzeile** über dem Text, meist mit dem Beruf. Fehlt sie, hilft das **Impressum**, das oft ganz unten steht oder dort verlinkt ist. Zweitens: **Hat diese Person mit meinem Thema zu tun?** Das nennt man Fachbezug. Er hängt an der Frage: Die Zahnärztin hat ihn für Zähne, nicht für den Schlaf von Koalas.
+Die drei Treffer zeigen, dass ein „Dr.“ wenig verrät. Frag deshalb zweierlei. Erstens: **Gibt es einen Namen?** Er steht oft in der **Autorzeile** über dem Text, meist mit dem Beruf. Fehlt sie, hilft das **Impressum**, das oft ganz unten steht oder dort verlinkt ist. Zweitens: **Hat diese Person mit meinem Thema zu tun?** Das nennt man Fachbezug. Er hängt an der Frage: Die Zahnärztin hat ihn für Zähne, nicht für den Winterschlaf der Igel.
 
-In einem **Netzwerk** schreiben viele Menschen kurze **Beiträge**. Wer schreibt, steht beim **Profil** (der Visitenkarte). Das Impressum eines Netzwerks nennt nur die Firma, die das Netzwerk betreibt. Viele Firmen haben „GmbH“ im Namen. Findest du nirgends einen Namen, sondern nur einen Profilnamen wie „tierfan_77“, ist die Quelle **unbekannt**.
+In einem **Netzwerk** schreiben viele Menschen kurze **Beiträge**. Wer schreibt, steht beim **Profil** (der Visitenkarte). Das Impressum eines Netzwerks nennt nur die Firma, die das Netzwerk betreibt. „GmbH“ im Namen zeigt so eine Firma an. Findest du nirgends einen Namen, sondern nur einen Profilnamen wie „tierfan_77“, ist die Quelle **unbekannt**.
 
 **Merke: Frag nach dem Namen und danach, was die Person mit deinem Thema zu tun hat.**
 
@@ -89,9 +89,9 @@ Wähle deine Antwort, tippe auf **Stelle zeigen** und dann in der Quelle auf die
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Bei Treffer 1, von der Zahnärztin – Ihr Doktortitel und ihr Name stehen da. Ihre Arbeit sind aber Zähne.
-  - ✓ Bei Treffer 2, vom Tierarzt im Zoo – Er nennt seinen Namen, und seine Arbeit sind Tiere im Zoo.
+  - ✓ Bei Treffer 2, vom Tierarzt der Igelstation – Er nennt seinen Namen, und seine Arbeit sind Igel.
   - ✗ Bei Treffer 3, mit den vielen Freunden – Einen Profilnamen kann sich jeder aussuchen. Freunde zeigen nicht, was jemand gelernt hat.
-- Lösung: Bei Treffer 2, vom Tierarzt im Zoo
+- Lösung: Bei Treffer 2, vom Tierarzt der Igelstation
 - Erklärung: Ein Titel allein sagt nicht, womit sich jemand auskennt. Es kommt auf den Beruf oder die Aufgabe an.
 - Link: [../?via=tutor#wem-zuerst](../?via=tutor#wem-zuerst)
 

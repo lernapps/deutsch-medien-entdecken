@@ -51,13 +51,13 @@ Du weißt jetzt, wie du fragst, wer hinter einer Seite steht. Auch wer sich ausk
 
 **Seite 1**, Stand: vor 6 Jahren, von einer Tierpflegerin: „Die Löwen im Zoo Musterstadt werden um 15 Uhr gefüttert.“
 
-**Seite 2**, Stand: vor 6 Jahren, von derselben Tierpflegerin: „Eine Spinne hat acht Beine.“
+**Seite 2**, Stand: vor 6 Jahren, von derselben Tierpflegerin: „Ein Vogel hat zwei Flügel.“
 
 - Aufgabe `alt-oder-neu` (unten)
 
 ### Ändert sich die Antwort?
 
-Beide Sätze sind gleich alt, und doch ist nur bei den Löwen Vorsicht nötig. Öffnungszeiten, Rekorde und die Zahl der Tiere im Gehege ändern sich. Die Zahl der Beine einer Spinne ändert sich nicht. Such deshalb zuerst das Datum, oft in einer Zeile oben oder unten („Stand: …“). Frag dann, ob sich die Antwort auf deine Frage mit der Zeit ändert. Wenn ja, muss die Seite neu sein. Fehlt das Datum ganz, weißt du nicht, wie alt die Angabe ist, und bleibst vorsichtig.
+Beide Sätze sind gleich alt, und doch ist nur bei den Löwen Vorsicht nötig. Öffnungszeiten, Rekorde und die Zahl der Tiere im Gehege ändern sich. Die Zahl der Flügel eines Vogels ändert sich nicht. Such deshalb zuerst das Datum, oft in einer Zeile oben oder unten („Stand: …“). Frag dann, ob sich die Antwort auf deine Frage mit der Zeit ändert. Wenn ja, muss die Seite neu sein. Fehlt das Datum ganz, weißt du nicht, wie alt die Angabe ist, und bleibst vorsichtig.
 
 **Merke: Alt stört nur, wenn sich die Antwort mit der Zeit ändert.**
 
@@ -69,11 +69,11 @@ Prüfe jetzt beide Fragen und zeig für jede die Stelle. Fehlt ein Datum, zeig, 
 
 ### Begründe
 
-- Aufgabe `gestern` (unten)
-
 - Aufgabe `aendert-sich` (unten)
 
 - Aufgabe `ohne-datum` (unten)
+
+- Aufgabe `gestern` (unten)
 
 ### Aufgabe alt-oder-neu
 
@@ -81,9 +81,9 @@ Prüfe jetzt beide Fragen und zeig für jede die Stelle. Fehlt ein Datum, zeig, 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Den Satz über die Löwen, denn eine Pflegerin kennt sich aus – Sie kannte die Zeit von damals. Fütterungszeiten können inzwischen geändert sein.
-  - ✓ Den Satz über die Spinne, denn ihre Beine bleiben gleich – Spinnen haben heute so viele Beine wie vor sechs Jahren.
+  - ✓ Den Satz über den Vogel, denn seine Flügel bleiben gleich – Vögel haben heute so viele Flügel wie vor sechs Jahren.
   - ✗ Keinen von beiden, denn sechs Jahre sind für jede Angabe zu alt – Manches bleibt viel länger richtig als sechs Jahre.
-- Lösung: Den Satz über die Spinne, denn ihre Beine bleiben gleich
+- Lösung: Den Satz über den Vogel, denn seine Flügel bleiben gleich
 - Erklärung: Ob ein altes Datum stört, hängt davon ab, was du wissen willst.
 - Link: [../?via=tutor#alt-oder-neu](../?via=tutor#alt-oder-neu)
 
@@ -166,25 +166,13 @@ Prüfe jetzt beide Fragen und zeig für jede die Stelle. Fehlt ein Datum, zeig, 
   - Nr. 66: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Beine hat eine Spinne? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: So ist eine Spinne gebaut - Profil: Von Ben Roth, hat ein Spinnen-Poster - Zeitangabe: Teilen · Drucken - Beitrag: Eine Spinne hat acht Beine. Insekten haben dagegen nur sechs. - Quellenangabe: Das hört man oft. - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Profil) – Ein Poster zeigt, dass man Spinnen mag, nicht, dass man sie erforscht. - Wann? kein Datum (Stelle: Zeitangabe)
   - Nr. 67: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Beine hat eine Spinne? Internetseite (krabbelkunde.example/spinnen) - Überschrift: So ist eine Spinne gebaut - Autorzeile: Thema: Tiere - Datumszeile: Teilen · Drucken - Text: Eine Spinne hat acht Beine. Insekten haben dagegen nur sechs. - Quellenzeile: Quelle: Museum für Naturkunde Musterstadt, Ausstellung „Spinnen“ - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Datenschutz · Kontaktformular → Lösung: - Wer? unbekannt (Stelle: Autorzeile) – Es steht nirgends ein Name einer Person. - Wann? kein Datum (Stelle: Datumszeile)
 
-### Aufgabe gestern
-
-- Aufgabe: Ben findet eine Seite von gestern über das schwerste Kaninchen. Sie hat keinen Namen. Er sagt: „Von gestern, also stimmt sie.“ Was ist richtig?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ben hat recht, denn was neu ist, wurde auch gerade geprüft – Auch eine neue Seite kann jemand schreiben, der nichts geprüft hat.
-  - ✓ Ben irrt, denn das Datum zeigt nur, wann geschrieben wurde – Wer geschrieben hat, ist damit noch offen.
-  - ✗ Ben irrt, denn bei Kaninchen spielt das Datum gar keine Rolle – Rekorde ändern sich. Das Datum ist hier gerade wichtig.
-- Lösung: Ben irrt, denn das Datum zeigt nur, wann geschrieben wurde
-- Erklärung: Jede Frage beantwortet nur sich selbst: Das Datum ersetzt keinen Namen.
-- Link: [../?via=tutor#gestern](../?via=tutor#gestern)
-
 ### Aufgabe aendert-sich
 
 - Aufgabe: Bei welchen Suchfragen ist das Datum wichtig?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Wie viele Tiger leben gerade im Zoo Musterstadt? – Tiere kommen und gehen. Die Zahl ändert sich.
-  - ✗ Wie viele Flügel hat ein Vogel? – Das bleibt gleich.
+  - ✗ Wie viele Ohren hat ein Hase? – Das bleibt gleich.
   - ✓ Welches Tier ist der neueste Rekordhalter im Tierpark? – Ein Rekord kann jederzeit gebrochen werden.
   - ✗ Haben Fische Flossen? – Das bleibt gleich.
 - Lösung: Wie viele Tiger leben gerade im Zoo Musterstadt?; Welches Tier ist der neueste Rekordhalter im Tierpark?
@@ -198,3 +186,15 @@ Prüfe jetzt beide Fragen und zeig für jede die Stelle. Fehlt ein Datum, zeig, 
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: Gewichtsrekorde ändern sich. Ohne Datum weißt du nicht, ob die Zahl noch gilt, auch wenn sie glaubwürdig klingt.
 - Link: [../?via=tutor#ohne-datum](../?via=tutor#ohne-datum)
+
+### Aufgabe gestern
+
+- Aufgabe: Ben findet eine Seite von gestern über das schwerste Kaninchen. Sie hat keinen Namen. Er sagt: „Von gestern, also stimmt sie.“ Was ist richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ben hat recht, denn was neu ist, wurde auch gerade geprüft – Auch eine neue Seite kann jemand schreiben, der nichts geprüft hat.
+  - ✓ Ben irrt, denn das Datum zeigt nur, wann geschrieben wurde – Wer geschrieben hat, ist damit noch offen.
+  - ✗ Ben irrt, denn bei Kaninchen spielt das Datum gar keine Rolle – Rekorde ändern sich. Das Datum ist hier gerade wichtig.
+- Lösung: Ben irrt, denn das Datum zeigt nur, wann geschrieben wurde
+- Erklärung: Jede Frage beantwortet nur sich selbst: Das Datum ersetzt keinen Namen.
+- Link: [../?via=tutor#gestern](../?via=tutor#gestern)

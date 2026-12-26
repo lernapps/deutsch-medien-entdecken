@@ -138,11 +138,11 @@ Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: D
 
 ### Aufgabe tropfen
 
-- Aufgabe: Warum beginnt die Szene mit Stille und einem einzelnen Tropfen?
+- Aufgabe: Warum beginnt die Szene „Nachts in der Ausstellung“ von oben mit Stille und einem einzelnen Tropfen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist – In der Stille fällt ein einzelnes Geräusch besonders auf.
-  - ✗ Damit man gleich am Anfang erfährt, an welchem Ort die Szene spielt – Ein Tropfen verrät etwas vom Ort, soll aber vor allem gespannt machen.
+  - ✗ Damit die Zuhörenden gleich am Anfang wissen, wie die Szene ausgeht – Ein Tropfen verrät noch nicht, was am Ende passiert.
   - ✗ Weil jedes Hörspiel mit genau so einem Geräusch anfangen muss – Es gibt viele Anfänge. Hier soll es unheimlich beginnen.
 - Lösung: Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist
 - Erklärung: Stille schafft Erwartung.
@@ -163,7 +163,7 @@ Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: D
 
 ### Aufgabe aufloesung
 
-- Aufgabe: Stell dir vor, am Ende wird die fröhliche Flöte gestrichen. Nur der Schalter klickt, die tiefe Musik spielt weiter. Wie wirkt der Schluss?
+- Aufgabe: Stell dir vor, am Ende von „Nachts in der Ausstellung“ wird die fröhliche Flöte gestrichen. Nur der Schalter klickt, die tiefe Musik spielt weiter. Wie wirkt der Schluss?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Noch immer unheimlich, obwohl Ben lacht. – Die tiefe Musik hält die Stimmung fest und widerspricht dem Lachen.
@@ -175,13 +175,13 @@ Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: D
 
 ### Aufgabe eigene-szene
 
-- Aufgabe: Die Regie der Hörstation schreibt: „Die Zuhörer sollen erst Angst bekommen und am Ende erleichtert lachen. Schreib uns die Regieanweisungen dazu!“ BEN: Hast du das gehört? MIA: Ja. Hinter der Vitrine. BEN: Da bewegt sich was. MIA: Ach! Es ist nur der Hausmeister. Schreib die Szene mit Anweisungen ab. Erkläre dann in zwei Sätzen deine Wahl.
+- Aufgabe: Die Regie der Hörstation schreibt: „Wir nehmen dieselben vier Sätze zweimal auf. Einmal sollen die Zuhörer Angst bekommen, einmal sollen sie sich riesig auf etwas freuen. Schreib uns für beide Fassungen die Regieanweisungen!“ MIA: Hörst du das? BEN: Es kommt aus dem Karton. MIA: Er wackelt. BEN: Ich mache ihn auf. Schreib beide Fassungen mit Anweisungen. Erkläre dann in zwei Sätzen, warum sie verschieden wirken.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Vor dem Satz über den Hausmeister steht ein Geräusch oder eine Stille, die auf etwas warten lässt. Quelle: [/hoerspiel/mittel/#regel](../../../hoerspiel/mittel/#regel)
-  - P2 (Inhalt) Ben oder Mia sprechen am Anfang leise, zitternd oder flüsternd, weil das unheimlich wirkt. Quelle: [/hoerspiel/mittel/#regel](../../../hoerspiel/mittel/#regel)
-  - P3 (Inhalt) Beim Hausmeister ändert sich etwas hörbar, etwa lachende Stimme oder helle Musik, damit man erleichtert ist. Quelle: [/hoerspiel/szene/#regel](../../../hoerspiel/szene/#regel)
-  - P4 (Inhalt) Ich habe für zwei Anweisungen gesagt, welche Stimmung sie erzeugen. Quelle: [/hoerspiel/szene/#regel](../../../hoerspiel/szene/#regel)
-- Musterantwort: (Stille. Dann ein Kratzen.) BEN (flüstert): Hast du das gehört? MIA (zitternd): Ja. Hinter der Vitrine. (Ein Poltern. Die Musik bricht ab.) BEN (schnell): Da bewegt sich was. (Licht an, ein Schalter klickt.) MIA (lacht): Ach! Es ist nur der Hausmeister. (Eine fröhliche Flöte.) Das Flüstern und die Stille lassen Angst entstehen. Die Flöte und das Lachen zeigen, dass die Gefahr vorbei ist.
+  - P1 (Inhalt) In der Angst-Fassung sprechen Mia und Ben leise, zitternd oder flüsternd, und die Geräusche oder Musik klingen dunkel. Quelle: [/hoerspiel/mittel/#regel](../../../hoerspiel/mittel/#regel)
+  - P2 (Inhalt) In der Freude-Fassung sprechen sie hell, schnell oder lachend, und die Geräusche oder Musik klingen leicht. Quelle: [/hoerspiel/mittel/#regel](../../../hoerspiel/mittel/#regel)
+  - P3 (Inhalt) In beiden Fassungen steht vor dem Öffnen etwas, das warten lässt, etwa eine Stille oder ein Trommeln. Quelle: [/hoerspiel/mittel/#regel](../../../hoerspiel/mittel/#regel)
+  - P4 (Inhalt) Ich habe erklärt, dass die Wörter gleich sind und erst Stimme, Geräusch, Musik oder Stille die Stimmung machen. Quelle: [/hoerspiel/szene/#regel](../../../hoerspiel/szene/#regel)
+- Musterantwort: Angst: (Dunkler, tiefer Ton.) MIA (flüstert): Hörst du das? BEN (zittert): Es kommt aus dem Karton. (Ein Kratzen.) MIA (ganz leise): Er wackelt. (Stille.) BEN (stockt): Ich mache ihn auf. Freude: (Eine helle Flöte.) MIA (lacht): Hörst du das? BEN (schnell, hell): Es kommt aus dem Karton. (Ein fröhliches Fiepen.) MIA (jubelt): Er wackelt. (Ein Trommelwirbel.) BEN (lacht): Ich mache ihn auf. Die Wörter sind gleich. Erst die Stimmen und Klänge sagen, ob man sich fürchtet oder freut.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-szene](../?via=tutor#eigene-szene)

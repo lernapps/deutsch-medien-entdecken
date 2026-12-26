@@ -47,9 +47,9 @@ Ein Urteil über eine Seite kannst du jetzt fällen. Oft liegen aber zwei Seiten
 
 ### Zwei für eine Frage
 
-**Beispiel: Wie trinkt ein Elefant? Zwei Seiten (ausgedacht)**
+**Beispiel: Was frisst ein Igel im Herbst? Zwei Seiten (ausgedacht)**
 
-**Seite 1:** von einer Pflegerin der Elefanten, sachlich, mit Quelle, ohne Datum.
+**Seite 1:** von einer Pflegerin der Igelstation, sachlich, mit Quelle, ohne Datum.
 
 **Seite 2:** von heute, sachlich, ohne Namen und ohne Quelle.
 
@@ -57,9 +57,9 @@ Ein Urteil über eine Seite kannst du jetzt fällen. Oft liegen aber zwei Seiten
 
 ### Dieselben Fragen an beide
 
-Die zwei Elefanten-Seiten ließen sich vergleichen, weil du an **beide** dieselben vier Fragen gestellt hast: Wer? Wann? Wozu? Belege? Schreib dir die Antworten nebeneinander auf und lies dann die Unterschiede. Die Seite mit dem besseren Urteil nimmst du. Manchmal ist nur eine Antwort verschieden, und dann entscheidet genau diese.
+Die zwei Igel-Seiten ließen sich vergleichen, weil du an **beide** dieselben vier Fragen gestellt hast: Wer? Wann? Wozu? Belege? Schreib dir die Antworten nebeneinander auf und lies dann die Unterschiede. Die Seite mit dem besseren Urteil nimmst du. Manchmal ist nur eine Antwort verschieden, und dann entscheidet genau diese.
 
-**Merke: Vergleiche Antwort für Antwort, nicht das Aussehen.**
+**Merke: Vergleiche Antwort für Antwort, nicht, wie neu eine Seite ist.**
 
 ### Vergleiche
 
@@ -81,7 +81,7 @@ Jetzt ist es schwerer. Nur bei **einer** der vier Fragen fällt die Antwort ande
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Seite 2, weil sie erst heute geschrieben wurde – Neu hilft wenig, wenn du weder Person noch Stelle prüfen kannst.
-  - ✓ Seite 1, weil du Person und Quelle prüfen kannst – Ihr fehlt nur das Datum, und wie ein Elefant trinkt, ändert sich nicht so schnell.
+  - ✓ Seite 1, weil du Person und Quelle prüfen kannst – Ihr fehlt nur das Datum, und was Igel fressen, ändert sich nicht so schnell.
   - ✗ Beide gleich, weil jeder von ihnen etwas fehlt – Was fehlt, wiegt nicht gleich schwer. Schau, was du noch prüfen kannst.
 - Lösung: Seite 1, weil du Person und Quelle prüfen kannst
 - Erklärung: Beim Vergleichen zählt, was in den vier Antworten steht, nicht wie viel fehlt oder wie neu eine Seite ist.

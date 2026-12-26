@@ -55,7 +55,7 @@ Wer und wann hast du geprüft. Es kann trotzdem sein, dass eine Seite dich vor a
 
 ### Was soll nach dem Lesen passieren?
 
-Die Igel-Seite zeigt, dass du nicht nur auf die einzelnen Sätze schauen darfst. Frag: **Was soll ich nach dem Lesen wissen, tun oder meinen?** Vier Zwecke kommen oft vor. Wer **informieren** will, schreibt sachlich und nennt keinen Preis. Wer **unterhalten** will, macht Witze oder erzählt etwas Lustiges. Wer **verkaufen** will, zeigt Preise, Knöpfe wie „In den Warenkorb“ oder das Wort „Anzeige“. Wer **überzeugen** will, möchte, dass du seine Meinung teilst, und schreibt „Ich finde“ oder „Alle müssen“. Die Zeichen dafür stehen in der Überschrift, im Text und am Rand.
+Die Igel-Seite zeigt, dass du nicht nur auf die einzelnen Sätze schauen darfst. Frag: **Was soll ich nach dem Lesen wissen, tun oder meinen?** Vier Zwecke kommen oft vor. Wer **informieren** will, schreibt sachlich und nennt keinen Preis. Wer **unterhalten** will, macht Witze oder erzählt etwas Lustiges. Wer **verkaufen** will, zeigt Preise, Knöpfe wie „In den Warenkorb“ oder das Wort „Anzeige“. Wer **überzeugen** will, möchte, dass du seine Meinung teilst, und schreibt „Ich finde“ oder „Alle müssen“. Die Zeichen dafür stehen in der Überschrift, im Text und am Rand. Verkaufen ist der Zweck, wenn die Seite selbst etwas anbietet, etwa schon in der Überschrift, mit Preis oder Kaufknopf. Steht neben einem Sachtext nur die Anzeige eines anderen, will die Seite vor allem informieren. Die Anzeige ist dann ein Grund, genauer hinzusehen.
 
 **Merke: Der Zweck ist das, was die Seite am Ende von dir will.**
 
@@ -170,12 +170,12 @@ Jetzt prüfst du drei Fragen. Schau auch an den Rand: Dort stehen oft Anzeigen.
 
 ### Aufgabe grenzfall
 
-- Aufgabe: Eine Zoo-Seite erklärt, wie Elefanten trinken. Am Rand steht eine Anzeige: „Zoo-Karte mit Rabatt – jetzt kaufen!“ Der Text selbst ist sachlich. Was stimmt?
+- Aufgabe: Eine Seite mit der Überschrift „Wie Elefanten trinken“ erklärt das sachlich. Am Rand steht: „Anzeige: Fahrradladen Kurbel, jetzt 20 % Rabatt!“ Wozu ist die Seite vor allem da?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Jemand will auch Geld verdienen. Du prüfst genau. – Anzeigen sind kein Beweis für Fehler, aber ein Grund, genauer hinzusehen.
-  - ✗ Wegen der Anzeige ist jeder Satz auf der Seite falsch. – Werbung macht Sätze nicht falsch.
-  - ✗ Die Anzeige hat mit dem Zweck nichts zu tun. – Sie zeigt, dass jemand mit der Seite Geld verdienen will.
-- Lösung: Jemand will auch Geld verdienen. Du prüfst genau.
-- Erklärung: Anzeigen verraten einen zweiten Zweck. Du liest dann genauer.
+  - ✓ Zum Informieren, denn die Anzeige ist von jemand anderem – Die Seite selbst bietet nichts an. Genau lesen lohnt sich trotzdem.
+  - ✗ Zum Verkaufen, denn am Rand steht ein Angebot mit Rabatt – Schau, wer etwas anbietet und worum es in Überschrift und Text geht.
+  - ✗ Zum Überzeugen, denn alle sollen Fahrrad fahren – Im Text steht keine Meinung, die du teilen sollst.
+- Lösung: Zum Informieren, denn die Anzeige ist von jemand anderem
+- Erklärung: Entscheidend ist, was die Seite selbst will. Eine fremde Anzeige ändert das nicht.
 - Link: [../?via=tutor#grenzfall](../?via=tutor#grenzfall)

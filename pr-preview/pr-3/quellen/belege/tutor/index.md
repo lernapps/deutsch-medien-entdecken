@@ -59,7 +59,7 @@ Wer, wann und wozu hast du geprüft. Bleibt ein Problem, das du vom Schulhof ken
 
 Die beiden Plakate unterscheiden sich nur in der letzten Zeile. Plakat 2 nennt einen **Beleg**: eine Stelle, die du finden kannst, etwa ein Buch mit Seitenzahl, eine Liste oder die Tafel in einem Zoo. „Fachleute sagen“ oder „man weiß“ klingt nach Wissen, nennt aber niemanden, den du fragen könntest. Steht gar nichts da, fehlt der Beleg. Wichtig: Belege sind eine eigene Frage. Auch wer viel weiß, muss sagen, woher eine Angabe stammt, damit du nachsehen kannst.
 
-**Merke: Ein Beleg sagt, wo du nachsehen kannst.**
+**Merke: Frag bei jeder Angabe: Wo könnte ich das nachsehen?**
 
 - **Beleg**: Eine Angabe, mit der man nachprüfen kann, woher ein Wissen kommt.
 

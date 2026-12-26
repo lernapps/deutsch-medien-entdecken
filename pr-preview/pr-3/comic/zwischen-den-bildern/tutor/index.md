@@ -51,7 +51,7 @@ Bisher hast du einzelne Bilder angeschaut. Ein Comic ist aber eine Reihe, und zw
 
 ### Augenblicke, die du verbindest
 
-Zwischen den Schrank-Bildern hast du das Öffnen selbst dazugedacht. Ein Comic zeigt nur einzelne Augenblicke, den Weg dazwischen füllst du. Darum zählt die **Reihenfolge**: Vertauschst du zwei Panels, erzählt die Seite etwas anderes. Und darum muss die Lücke klein genug sein, dass man sie füllen kann, und groß genug, dass es nicht langweilig wird. Eine kurze Reihe weniger Panels heißt **Comicstreifen** (Comicstrip). Ein Comic als Buch mit abgeschlossener, vielschichtiger Geschichte heißt **Graphic Novel**. Das sagt nichts darüber, wie alt die Leser sind.
+Zwischen den Schrank-Bildern hast du das Öffnen selbst dazugedacht. Ein Comic zeigt nur einzelne Augenblicke, den Weg dazwischen füllst du. Darum zählt die **Reihenfolge**: Vertauschst du zwei Panels, erzählt die Seite etwas anderes. Und darum muss die Lücke klein genug sein, dass man sie füllen kann, und groß genug, dass es nicht langweilig wird. Eine kurze Reihe weniger Panels heißt **Comicstreifen** (Comicstrip). Ein Comic als Buch mit abgeschlossener, vielschichtiger Geschichte (es geht um mehrere Dinge zugleich, etwa Heimweh und Freundschaft) heißt **Graphic Novel**. Das sagt nichts darüber, wie alt die Leser sind.
 
 **Merke: Ein Comic erzählt auch mit dem, was er weglässt.**
 
@@ -197,14 +197,14 @@ Zwischen den Schrank-Bildern hast du das Öffnen selbst dazugedacht. Ein Comic z
 
 ### Aufgabe welches-ist-gn
 
-- Aufgabe: Ein dickes Comicbuch für Kinder erzählt von einem Umzug, von Heimweh und neuen Freunden. Am Ende ist die Geschichte zu Ende. Ist das eine Graphic Novel?
+- Aufgabe: Ein dickes Buch erzählt in Panels von einem Umzug, von Heimweh und neuen Freunden. Was spricht dafür, es Graphic Novel zu nennen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ja, ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte – Das passt zur Beschreibung einer Graphic Novel.
-  - ✗ Nein, denn Graphic Novels sind nur Bücher für Erwachsene – Es kommt auf Buchform und Geschichte an, nicht auf das Alter.
-  - ✗ Nein, denn Graphic Novels kommen ganz ohne Sprechblasen aus – Auch Graphic Novels arbeiten mit Sprechblasen.
-- Lösung: Ja, ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte
-- Erklärung: Comics als Buch mit abgeschlossener, vielschichtiger Geschichte nennt man Graphic Novel.
+  - ✗ Es hat Panels, zwischen denen man sich etwas dazudenken muss – Das gilt auch für einen kurzen Comicstreifen.
+  - ✓ Es ist ein Buch, und darin wird mehr als ein Witz zu Ende erzählt – Buchform und eine abgeschlossene Geschichte über mehrere Dinge.
+  - ✗ Es handelt von ernsten Dingen, die nur Erwachsene verstehen – Auf das Alter der Leser kommt es nicht an.
+- Lösung: Es ist ein Buch, und darin wird mehr als ein Witz zu Ende erzählt
+- Erklärung: Ein Streifen ist eine kurze Reihe, eine Graphic Novel ein Buch mit einer langen, abgeschlossenen Geschichte.
 - Link: [../?via=tutor#welches-ist-gn](../?via=tutor#welches-ist-gn)
 
 ### Aufgabe eigener-streifen
@@ -216,6 +216,6 @@ Zwischen den Schrank-Bildern hast du das Öffnen selbst dazugedacht. Ein Comic z
   - P2 (Inhalt) Mindestens ein neuer Text ergänzt das Bild oder widerspricht ihm, etwa wenn beim Schlafen „Ich bin hellwach“ steht. Quelle: [/comic/bild-und-text/#regel](../../../comic/bild-und-text/#regel)
   - P3 (Inhalt) Ich habe an die Stelle des Sturzes etwas gesetzt, das man nicht in Worten erzählt, etwa „PLUMPS!“ oder Bewegungslinien. Quelle: [/comic/bausteine/#regel](../../../comic/bausteine/#regel)
   - P4 (Inhalt) Die Leser können sich noch denken, was zwischen dem Baum und dem Gras passiert ist. Quelle: [/comic/zwischen-den-bildern/#regel](../../../comic/zwischen-den-bildern/#regel)
-- Musterantwort: Lea, deine Kästen sagen nur, was man sowieso sieht. In Panel 1 könnte eine Sprechblase sagen: „Ich bin hellwach!“, während der Koala schläft. In Panel 2 wird nur noch ein Auge zugemacht, ohne Text. In Panel 3 steht groß „PLUMPS!“, und Bewegungslinien zeigen den Fall. Dass er vom Baum gerutscht ist, denkt sich jeder selbst.
+- Musterantwort: Lea, deine Kästen sagen nur, was man sowieso sieht. Schreib in Panel 1 in eine Sprechblase: „Ich bin hellwach!“, während man ihn schlafen sieht. In Panel 2 reicht ein Kasten „Zwei Sekunden später“ und eine Blase mit „Chrrr“. In Panel 3 steht groß „PLUMPS!“, und er sagt: „Das war Absicht.“ Dass er vom Baum gerutscht ist, denkt sich jeder selbst.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-streifen](../?via=tutor#eigener-streifen)
