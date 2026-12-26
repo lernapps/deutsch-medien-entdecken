@@ -102,13 +102,13 @@ blocks:
         text: "Jonas sagt: „Im Impressum steht Nina Alt. Sie schreibt Pferdebücher. Also kann ich ihr beim Gewicht eines
           Kaninchens trauen.“ Was fehlt in seiner Begründung?"
         options:
-          - text: Ein Name, denn einen richtigen Namen hat er gar nicht gefunden
+          - text: Ein Name, denn er hat auf der Seite keinen gefunden
             correct: false
             info: "Den Namen hat er: Nina Alt."
-          - text: Ein Fachbezug, denn Pferdebücher sagen nichts über Kaninchen
+          - text: Ein Fachbezug, denn Pferde sind keine Kaninchen
             correct: true
             info: Ihre Arbeit hat mit dem Thema nichts zu tun.
-          - text: Eine Anschrift, denn ohne sie zählt ein Name überhaupt nicht
+          - text: Eine Anschrift, denn ohne sie zählt der Name nicht
             correct: false
             info: Ein Impressum nennt auch die Anschrift. Am Thema ändert sie nichts.
         explanation: Ein Name zeigt, wer etwas sagt. Ob die Person Bescheid weiß, zeigt erst ihr Fachbezug.

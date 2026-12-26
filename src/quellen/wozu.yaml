@@ -28,7 +28,7 @@ blocks:
         id: kissen
         text: Der Satz über den Winterschlaf stimmt. Warum steht er auf dieser Seite?
         options:
-          - text: Damit du etwas ganz Neues über Igel dazulernst
+          - text: Damit du etwas Neues über das Leben der Igel lernst
             correct: false
             info: Du lernst zwar etwas, aber die Seite endet mit einem Preis.
           - text: Damit du Lust bekommst, das Häuschen zu kaufen
@@ -121,7 +121,7 @@ blocks:
           - text: Zum Verkaufen, denn am Rand steht ein Angebot mit Rabatt
             correct: false
             info: Schau, wer etwas anbietet und worum es in Überschrift und Text geht.
-          - text: Zum Überzeugen, denn alle sollen jetzt mehr Fahrrad fahren
+          - text: Zum Überzeugen, denn am Ende sollen alle Fahrrad fahren
             correct: false
             info: Im Text steht keine Meinung, die du teilen sollst.
         explanation: Entscheidend ist, was die Seite selbst will. Eine fremde Anzeige ändert das nicht.

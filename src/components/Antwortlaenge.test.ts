@@ -48,10 +48,20 @@ test("die richtige Antwort ist nicht systematisch die längste oder die kürzest
   expect(anteil((r, f) => r < Math.min(...f))).toBeLessThanOrEqual(0.4);
 });
 
-test("Suchtreffer: der passende ist nicht meist der längste", () => {
+test("Suchtreffer: die Länge verrät den passenden nicht", () => {
   const themen = parse(suchRaw) as Suchthema[];
   const listen = themen.flatMap((t) => [t.treffer, t.schwer!.treffer]);
   const l = (h: { titel: string; vorschau: string }) => h.titel.length + h.vorschau.length;
-  const laengste = listen.filter((t) => l(t.passt) > Math.max(l(t.anderes), l(t.anzeige), l(t.allgemein)));
-  expect(laengste.length / listen.length).toBeLessThanOrEqual(0.5);
+  // Rang des passenden Treffers nach Länge (0 = längster): Er streut, kein Rang kommt in mehr als der Hälfte vor.
+  const raenge = listen.map((t) => [t.anderes, t.anzeige, t.allgemein].filter((h) => l(h) > l(t.passt)).length);
+  for (const rang of [0, 1, 2, 3])
+    expect(raenge.filter((r) => r === rang).length / listen.length).toBeLessThanOrEqual(0.5);
+  expect(raenge).toContain(0);
+});
+
+test("Antworten einer Frage sind gleich abgeschlossen: alle mit oder alle ohne Satzzeichen", () => {
+  const punkt = (t: string) => /[.!?]$/.test(t.replace(/[)“]+$/, ""));
+  expect(alle.filter(({ optionen }) => new Set(optionen.map((o) => punkt(o.text))).size > 1).map((f) => f.wo)).toEqual(
+    [],
+  );
 });

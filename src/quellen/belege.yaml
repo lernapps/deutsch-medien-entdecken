@@ -29,13 +29,13 @@ blocks:
         id: nachpruefen
         text: "Eine Besucherin fragt: „Stimmt das wirklich?“ Bei welchem Plakat kannst du ihr zeigen, wie sie es selbst prüft?"
         options:
-          - text: Bei Plakat 1, denn Fachleute wissen darüber gut Bescheid
+          - text: Bei Plakat 1, weil Fachleute gut Bescheid wissen
             correct: false
             info: Welche Fachleute? Die Besucherin kann niemanden fragen und nirgends nachlesen.
-          - text: Bei Plakat 2, denn dort steht, wo man nachlesen kann
+          - text: Bei Plakat 2, weil dort steht, wo man es nachliest
             correct: true
             info: Sie kann das Buch holen und Seite 12 aufschlagen.
-          - text: Bei beiden gleich, denn die Zahl ist genau dieselbe
+          - text: Bei beiden, weil die Zahl auf beiden dieselbe ist
             correct: false
             info: Dieselbe Zahl sagt noch nicht, woher sie kommt.
         explanation: Nachprüfen kannst du nur, wenn eine Stelle genannt ist.
@@ -114,13 +114,13 @@ blocks:
           - text: „Wiegeliste des Tierparks Musterstadt, März“
             correct: true
             info: Man kann im Tierpark nach dieser Liste fragen.
-          - text: „Das steht so in irgendeinem dicken Buch“
+          - text: „Das habe ich in einem Tierbuch gelesen“
             correct: false
             info: Welches Buch, welche Seite? So kannst du nicht nachsehen.
           - text: „Infotafel am Elefantengehege, Zoo Musterstadt“
             correct: true
             info: Die Tafel kann man selbst ansehen.
-          - text: "„Quelle: irgendwo im Internet gefunden“"
+          - text: "„Quelle: verschiedene Seiten im Internet“"
             correct: false
             info: Das Internet ist keine Stelle. Welche Seite ist gemeint?
         explanation: Ein Beleg nennt eine Stelle, die man finden kann.
@@ -131,7 +131,7 @@ blocks:
           - text: Es gibt keine, denn es steht nichts da
             correct: true
             info: Ihr Fachbezug zählt bei „Wer?“. Bei „Belege?“ fragst du nur nach einer Quelle.
-          - text: Sie gilt als genannt, weil sie Ärztin ist
+          - text: Es zählt ihr Beruf, denn sie ist Ärztin
             correct: false
             info: Das ist die Frage „Wer?“. Ein Beruf ist keine Quellenangabe.
           - text: Es ist nur „Fachleute sagen“ angegeben

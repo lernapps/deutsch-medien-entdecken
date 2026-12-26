@@ -88,13 +88,13 @@ blocks:
         id: was-im-register
         text: Du suchst im Register eines Elefantenbuches „Schwimmen“. Das Wort steht nicht da. Was tust du?
         options:
-          - text: Ich schaue unter einem verwandten Wort wie „Wasser“ nach
+          - text: Ich schaue bei einem verwandten Wort wie „Wasser“ nach
             correct: true
             info: Das Buch kann dieselbe Sache mit einem anderen Wort nennen.
-          - text: Ich weiß dann sicher, dass im Buch nichts dazu steht
+          - text: Ich weiß dann, dass in dem Buch nichts dazu steht
             correct: false
             info: Vielleicht heißt die Sache dort nur anders.
-          - text: Ich lese das ganze Buch von der ersten Seite bis zum Ende
+          - text: Ich lese das Buch von der ersten bis zur letzten Seite
             correct: false
             info: Das geht, dauert aber lange. Versuch erst etwas Schnelleres.
         explanation: Im Register steht ein Wort für die Sache. Es muss nicht dein Wort sein.

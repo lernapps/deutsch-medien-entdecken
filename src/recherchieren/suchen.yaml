@@ -110,7 +110,7 @@ blocks:
                 treffer: anzeige
       - type: text
         text:
-          "Schwerer wird es, wenn deine Frage zwei Bedingungen hat, zum Beispiel: ein junges Tier und sein Schlaf. Ein
+          "Schwerer wird es, wenn deine Frage zwei Bedingungen hat, zum Beispiel: was ein Vogel frisst, aber nur im Winter. Ein
           Treffer, der nur eine davon erfüllt, sieht fast richtig aus. Prüfe beide, bevor du wählst."
       - type: vue-component
         id: woerter-zwei
@@ -202,7 +202,7 @@ blocks:
           - text: "Am Ende steht: „Dieses Futter gibt es bei uns für 4 €.“"
             correct: true
             info: Die Seite bietet etwas mit Preis an.
-          - text: Der Titel enthält ganz genau dein gesuchtes Wort.
+          - text: Der Titel enthält das Wort, nach dem du gesucht hast.
             correct: false
             info: Das tun auch Seiten, die nichts verkaufen.
           - text: Die Seite nennt, wie viel ein Igel im Herbst wiegt.

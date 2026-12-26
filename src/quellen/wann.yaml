@@ -99,13 +99,13 @@ blocks:
           - text: Wie viele Tiger leben gerade im Zoo Musterstadt?
             correct: true
             info: Tiere kommen und gehen. Die Zahl ändert sich.
-          - text: Wie viele Ohren hat ein gesunder, ausgewachsener Hase?
+          - text: Wie viele Ohren hat ein ausgewachsener Feldhase?
             correct: false
             info: Das bleibt gleich.
           - text: Welches Tier ist der neueste Rekordhalter im Tierpark?
             correct: true
             info: Ein Rekord kann jederzeit gebrochen werden.
-          - text: Haben die Fische im großen Aquarium auch Flossen?
+          - text: Mit welchen Körperteilen schwimmt ein Goldfisch?
             correct: false
             info: Das bleibt gleich.
         explanation: Wichtig ist das Datum überall, wo sich die Antwort ändern kann.

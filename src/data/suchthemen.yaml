@@ -17,7 +17,7 @@
       {
         titel: "Was frisst ein Koala?",
         adresse: zoo-musterstadt.example/koala-futter,
-        vorschau: "Alles über die Blätter, die Koalas am liebsten haben, und warum sie so wählerisch sind.",
+        vorschau: "Alles über die Blätter, die Koalas fressen.",
       }
     anzeige:
       {
@@ -26,7 +26,11 @@
         vorschau: "Nur heute 9,99 €. Wie viele Stunden schläfst du?",
       }
     allgemein:
-      { titel: "Tiere aus aller Welt", adresse: tier-allerlei.example, vorschau: "Fotos und Spiele zu vielen Tieren." }
+      {
+        titel: "Tiere aus aller Welt",
+        adresse: tier-allerlei.example,
+        vorschau: "Fotos, Rätsel und Spiele zu vielen Tieren aus aller Welt.",
+      }
   buch:
     stichwort: Schlaf
     seite: 34
@@ -52,7 +56,7 @@
         register: ["Elefant 8", "Koala 42", "Tiger 24"],
       }
   schwer:
-    frage: Wie lange schläft ein junger Koala am Tag?
+    frage: Wie lange schläft ein junger Koala?
     woerter: [Koala, Jungtier, Schlaf]
     zuWeit: Tiere
     zuEng: Mittagsschlaf
@@ -61,15 +65,15 @@
     treffer:
       passt:
         {
-          titel: "Koala-Babys: So viel dösen sie",
+          titel: "Koala-Babys: So viel verschlafen sie",
           adresse: zoo-musterstadt.example/koala-baby,
-          vorschau: "Eine Tierpflegerin beschreibt, wie oft die Kleinen die Augen zumachen.",
+          vorschau: "Eine Tierpflegerin beschreibt, wie viele Stunden die Kleinen am Tag verschlafen.",
         }
       anderes:
         {
           titel: "So ruht ein großer Koala",
           adresse: zoo-musterstadt.example/koala-gross,
-          vorschau: "Wie viele Stunden die erwachsenen Tiere am Tag schlafen und auf welchem Ast.",
+          vorschau: "Wie viele Stunden die erwachsenen Tiere am Tag schlafen und auf welchem Ast sie dabei am liebsten sitzen.",
         }
       anzeige:
         {
@@ -107,7 +111,7 @@
       {
         titel: "Elefanten-Trinkhalm – jetzt nur 4,50 €",
         adresse: halm-shop.example,
-        vorschau: "So trinkst du wie ein Elefant!",
+        vorschau: "So trinkst du wie ein Elefant! Nur solange der Vorrat reicht.",
       }
     allgemein:
       { titel: "Die schönsten Tierfotos", adresse: foto-tiere.example, vorschau: "Bilder von Tieren aus aller Welt." }
@@ -159,13 +163,13 @@
         {
           titel: "Elefanten-Flasche für heiße Tage",
           adresse: trink-shop.example,
-          vorschau: "Trinkt dein Kind viel Wasser? Jetzt nur 7 €.",
+          vorschau: "Trinkt dein Kind viel Wasser? In vielen Farben, jetzt nur 7 €.",
         }
       allgemein:
         {
           titel: "Elefanten an heißen Tagen",
           adresse: zoo-musterstadt.example/abkuehlen,
-          vorschau: "Wie die Tiere sich abkühlen, wenn die Sonne brennt.",
+          vorschau: "Wie die Tiere sich abkühlen, wenn die Sonne am Mittag richtig brennt.",
         }
 - id: strauss
   frage: Welches Tempo erreicht ein Strauß zu Fuß?
@@ -191,9 +195,14 @@
       {
         titel: "Blumenstrauß schnell geliefert",
         adresse: blumen-bote.example,
-        vorschau: "Heute bestellt, morgen da. Ab 12 €.",
+        vorschau: "Heute bestellt, morgen da. Bunte Sträuße für jedes Fest ab 12 €.",
       }
-    allgemein: { titel: "Vögel im Garten", adresse: garten-voegel.example, vorschau: "Amsel, Meise und Fink erkennen." }
+    allgemein:
+      {
+        titel: "Vögel im Garten",
+        adresse: garten-voegel.example,
+        vorschau: "Amsel, Meise und Fink an Farbe, Gesang und Schnabel erkennen.",
+      }
   buch:
     stichwort: Geschwindigkeit
     seite: 12
@@ -230,13 +239,13 @@
         {
           titel: "Strauß: Sein Tempo über Kilometer",
           adresse: vogelwarte.example/dauerlauf,
-          vorschau: "Eine Biologin nennt, was er auf weiten Wegen durchhält.",
+          vorschau: "Eine Biologin nennt, was er auf weiten Wegen durchhält, und woher sie das weiß.",
         }
       anderes:
         {
           titel: "Strauß: Sein Spitzentempo im Sprint",
           adresse: vogelwarte.example/sprint,
-          vorschau: "So schnell ist er für wenige Augenblicke, wenn er vor etwas davonläuft.",
+          vorschau: "So schnell ist er für wenige Augenblicke, wenn er vor einem Feind davonläuft und alles gibt.",
         }
       anzeige:
         {
@@ -262,13 +271,13 @@
       {
         titel: "Riesenkaninchen: So viel wiegen die größten",
         adresse: tierpark-musterstadt.example/riesen,
-        vorschau: "Die Wiegeliste des Tierparks zeigt die Gewichte.",
+        vorschau: "Die Wiegeliste des Tierparks zeigt, wie schwer die größten Tiere sind.",
       }
     anderes:
       {
         titel: "Was darf ein Kaninchen fressen?",
         adresse: tierpark-musterstadt.example/futter,
-        vorschau: "Tipps zum richtigen Futter, vom frischen Heu bis zum Gemüse aus dem Garten.",
+        vorschau: "Tipps zum richtigen Futter.",
       }
     anzeige:
       {
@@ -301,15 +310,15 @@
     frage: Wie schwer ist ein Riesenkaninchen, wenn es gerade geboren ist?
     woerter: [Riesenkaninchen, Gewicht, Geburt]
     zuWeit: Haustiere
-    zuEng: Drillinge
+    zuEng: Erstgeborenes
     fuellwoerter: [Wie]
     nebenbei: Stall
     treffer:
       passt:
         {
-          titel: "Neu im Nest: die ersten Gramm",
+          titel: "Neu im Nest: die ersten Gramm der Riesen",
           adresse: tierpark-musterstadt.example/nest,
-          vorschau: "Eine Züchterin hat die Jungen der Riesen am ersten Tag gewogen.",
+          vorschau: "Eine Züchterin hat die jungen Riesenkaninchen am ersten Tag gewogen.",
         }
       anderes:
         {
@@ -321,11 +330,11 @@
         {
           titel: "Waage für Neugeborene im Angebot",
           adresse: waagen-markt.example,
-          vorschau: "Wie schwer ist dein Riesenkaninchen? Jetzt 25 €.",
+          vorschau: "Wie schwer ist dein Riesenkaninchen? Genaue Waage, jetzt nur 25 €.",
         }
       allgemein:
         {
-          titel: "Riesenkaninchen vor der Geburt",
+          titel: "Riesenkaninchen kurz nach der Geburt",
           adresse: tierpark-musterstadt.example/wurf,
-          vorschau: "Wie die Mutter das Nest für die Jungen baut.",
+          vorschau: "Wie die Jungen in den ersten Tagen aussehen und trinken.",
         }

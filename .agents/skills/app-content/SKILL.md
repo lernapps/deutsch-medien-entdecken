@@ -106,18 +106,20 @@ Wortbedeutungen (belegen den Begriff, nicht die Einteilung):
   https://www.dwds.de/wb/gestalten
 - Regieanweisung: https://www.duden.de/rechtschreibung/Regieanweisung; Hörspiel:
   https://www.duden.de/rechtschreibung/Hoerspiel
-- Stimmen, Geräusche, Musik, Stille als Mittel des Tons: Bundeszentrale für politische Bildung, „Tongestaltung –
-  Hörkino“ (schreibt über den Filmton), https://www.bpb.de/lernen/filmbildung/56063/tongestaltung-hoerkino/
+- Mittel des Tons: Bundeszentrale für politische Bildung, „Tongestaltung – Hörkino“. Sie schreibt über den Filmton,
+  nennt Sprache, Musik, Geräusche und Atmo als Ebenen und Stille als Mittel; die Vierteilung der App belegt sie nicht: https://www.bpb.de/lernen/filmbildung/56063/tongestaltung-hoerkino/
 
 Ohne Fachquelle (eigene Einteilung nach der Karte): dass es genau fünf Zwecke und vier Mittel sind.
 
 Offene Aufgaben nehmen keine Themen aus `quellenthemen.yaml`, und die Funde auch nicht.
 
-Auswahlfragen: Die Antworten einer Frage sind etwa gleich lang (höchstens 8 Zeichen Unterschied) und gleich gebaut; die
-richtige ist nicht meist die längste oder kürzeste. `Antwortlaenge.test.ts` prüft das.
+Auswahlfragen: Die Antworten einer Frage sind gleich gebaut und etwa gleich lang (höchstens 8 Zeichen Unterschied); die
+richtige ist nicht meist die längste oder kürzeste. Ablenker nicht mit Füllwörtern („ganz“, „sicher“) auffüllen.
+`Antwortlaenge.test.ts` prüft Länge und Satzschlusszeichen, den Satzbau liest man selbst.
 
-Suchsimulation in zwei Stufen: `stufe: 2` stellt eine Frage mit zwei Bedingungen (`schwer` je Thema in `suchthemen.yaml`),
-zwei Treffer erfüllen nur eine davon.
+Suchsimulation in zwei Stufen: `stufe: 2` stellt eine Frage mit zwei Bedingungen (`schwer` je Thema in
+`suchthemen.yaml`). `passt` erfüllt beide erkennbar, `anderes` und `allgemein` je genau eine (Rückmeldung `r.s.halb`),
+`anzeige` ist eine Anzeige. Die Länge (Titel und Vorschau) des passenden Treffers streut über die Themen.
 
 Comic-Begriffe:
 

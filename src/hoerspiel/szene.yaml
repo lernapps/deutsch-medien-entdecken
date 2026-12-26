@@ -37,7 +37,7 @@ blocks:
         id: klammer
         text: Mia soll bei „Hörst du das?“ nicht ängstlich klingen, sondern freudig gespannt. Welche Anweisung passt?
         options:
-          - text: (flüstert leise und zittrig)
+          - text: (flüstert mit zittriger Stimme)
             correct: false
             info: Zittern und Flüstern klingen nach Angst.
           - text: (ruft laut, hell und lachend)
@@ -116,13 +116,13 @@ blocks:
           - text: (Schritte, die näher kommen)
             correct: true
             info: Näherkommen erzeugt Erwartung.
-          - text: (Alles wird hell und ruhig.)
+          - text: (Sanfte Musik, alles wird ruhig)
             correct: false
-            info: Wird alles hell und ruhig, ist die Spannung vorbei.
+            info: Wird alles sanft und ruhig, ist die Spannung vorbei.
           - text: (Herzklopfen wird schneller)
             correct: true
             info: Daran hört man, wie aufgeregt das Kind ist.
-          - text: (Gemütliches Frühstücken.)
+          - text: (Teller klappern beim Frühstück)
             correct: false
             info: Das lenkt von der Tür weg.
         explanation: Passende Mittel verstärken die Stimmung.
@@ -135,7 +135,7 @@ blocks:
           - text: Noch immer unheimlich, obwohl Ben lacht.
             correct: true
             info: Die tiefe Musik hält die Stimmung fest und widerspricht dem Lachen.
-          - text: Genauso fröhlich wie mit der Flöte vorher.
+          - text: Genauso fröhlich wie mit der Flöte am Ende.
             correct: false
             info: Ohne den Wechsel der Musik fehlt die Entwarnung im Ohr.
           - text: Ohne Stimmung, weil es um ein Licht geht.
