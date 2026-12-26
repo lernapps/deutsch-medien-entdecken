@@ -26,8 +26,7 @@ blocks:
               **Treffer 3:** „Igel-Liebe“, Beitrag vom Profil „Dr_Igel“ mit 5000 Freunden.
       - type: single-choice
         id: wem-zuerst
-        text:
-          Alle drei haben ein „Dr“. Bei welchem Treffer weißt du, dass die Person durch ihre Arbeit mit Koalas zu tun
+        text: Alle drei haben ein „Dr“. Bei welchem Treffer weißt du, dass die Person durch ihre Arbeit mit Igeln zu tun
           haben kann?
         options:
           - text: Bei Treffer 1, von der Zahnärztin
