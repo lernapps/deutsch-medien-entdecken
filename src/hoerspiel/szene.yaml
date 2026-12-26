@@ -8,8 +8,9 @@ scope: |
   und wie man eine Szene einrichtet: die Stimmung wählen und jedes Mittel damit begründen.
 blocks:
   - type: text
-    text: "Du weißt, womit ein Hörspiel arbeitet. Für die Hörstation müssen mehrere Kinder dieselbe Szene so sprechen,
-      dass sie gleich klingt. Das kennst du vom Klassentheater: Ohne Hinweise spricht jeder anders."
+    text:
+      "Du weißt, womit ein Hörspiel arbeitet. Für die Hörstation müssen mehrere Kinder dieselbe Szene so sprechen, dass
+      sie gleich klingt. Das kennst du vom Klassentheater: Ohne Hinweise spricht jeder anders."
   - type: section
     id: einstieg
     title: Ein Skript
@@ -36,13 +37,13 @@ blocks:
         id: klammer
         text: Mia soll bei „Hörst du das?“ nicht ängstlich klingen, sondern freudig gespannt. Welche Anweisung passt?
         options:
-          - text: (flüstert mit zitternder Stimme)
+          - text: (flüstert leise und zittrig)
             correct: false
             info: Zittern und Flüstern klingen nach Angst.
-          - text: (ruft hell und lachend)
+          - text: (ruft laut, hell und lachend)
             correct: true
             info: Eine helle, lachende Stimme klingt nach Freude.
-          - text: (spricht langsam und tief)
+          - text: (spricht ganz langsam und tief)
             correct: false
             info: Langsam und tief klingt ernst, nicht freudig.
         explanation: Die Klammer sagt, wie ein Satz klingen soll. Mit ihr ändert sich, was die Zuhörer fühlen.
@@ -115,13 +116,13 @@ blocks:
           - text: (Schritte, die näher kommen)
             correct: true
             info: Näherkommen erzeugt Erwartung.
-          - text: (Lautes Türenschlagen, dann ist alles hell und ruhig.)
+          - text: (Alles wird hell und ruhig.)
             correct: false
             info: Wird alles hell und ruhig, ist die Spannung vorbei.
           - text: (Herzklopfen wird schneller)
             correct: true
             info: Daran hört man, wie aufgeregt das Kind ist.
-          - text: (Jemand erzählt gemütlich vom Frühstück.)
+          - text: (Gemütliches Frühstücken.)
             correct: false
             info: Das lenkt von der Tür weg.
         explanation: Passende Mittel verstärken die Stimmung.
@@ -134,10 +135,10 @@ blocks:
           - text: Noch immer unheimlich, obwohl Ben lacht.
             correct: true
             info: Die tiefe Musik hält die Stimmung fest und widerspricht dem Lachen.
-          - text: Genauso fröhlich wie vorher.
+          - text: Genauso fröhlich wie mit der Flöte vorher.
             correct: false
             info: Ohne den Wechsel der Musik fehlt die Entwarnung im Ohr.
-          - text: Ganz ohne Stimmung, weil es um ein Licht geht.
+          - text: Ohne Stimmung, weil es um ein Licht geht.
             correct: false
             info: Musik erzeugt immer eine Stimmung, auch beim Lichtschalten.
         explanation: Wechselt die Musik nicht, wechselt auch die Stimmung kaum.
@@ -173,9 +174,9 @@ blocks:
         solution:
           "Angst: (Dunkler, tiefer Ton.) MIA (flüstert): Hörst du das? BEN (zittert): Es kommt aus dem Karton. (Ein
           Kratzen.) MIA (ganz leise): Er wackelt. (Stille.) BEN (stockt): Ich mache ihn auf. Freude: (Eine helle Flöte.)
-          MIA (lacht): Hörst du das? BEN (schnell, hell): Es kommt aus dem Karton. (Ein fröhliches Fiepen.) MIA (jubelt):
-          Er wackelt. (Ein Trommelwirbel.) BEN (lacht): Ich mache ihn auf. Die Wörter sind gleich. Erst die Stimmen und Klänge
-          sagen, ob man sich fürchtet oder freut."
+          MIA (lacht): Hörst du das? BEN (schnell, hell): Es kommt aus dem Karton. (Ein fröhliches Fiepen.) MIA
+          (jubelt): Er wackelt. (Ein Trommelwirbel.) BEN (lacht): Ich mache ihn auf. Die Wörter sind gleich. Erst die
+          Stimmen und Klänge sagen, ob man sich fürchtet oder freut."
       - type: text
         text:
           "Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: Du hast gesucht, geprüft und selbst

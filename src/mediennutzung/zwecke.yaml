@@ -8,9 +8,10 @@ scope: |
   halten, etwas gestalten. Das gleiche Gerät dient verschiedenen Zwecken, und eine Tätigkeit kann zwei Zwecke haben.
 blocks:
   - type: text
-    text: "Bei den Quellen hast du gefragt, wozu jemand etwas geschrieben hat. Jetzt fragst du, wozu **du** ein Gerät in
-      die Hand nimmst. Das hilft dir, wenn zu Hause jemand sagt: „Immer dieses Tablet!“ Dann kannst du genauer antworten
-      als nur „Ich mache doch nichts“."
+    text:
+      "Bei den Quellen hast du gefragt, wozu jemand etwas geschrieben hat. Jetzt fragst du, wozu **du** ein Gerät in die
+      Hand nimmst. Das hilft dir, wenn zu Hause jemand sagt: „Immer dieses Tablet!“ Dann kannst du genauer antworten als
+      nur „Ich mache doch nichts“."
   - type: section
     id: einstieg
     title: Dasselbe Video
@@ -20,8 +21,8 @@ blocks:
         blocks:
           - type: text
             text:
-              Mia und Ole aus derselben Klasse, beide 11 Jahre alt, schauen dasselbe Video über Biber. Mia braucht es,
-              weil sie morgen ein Referat hält. Ole findet Biber einfach lustig.
+              Mia und Ole aus derselben Klasse, beide 11 Jahre alt, schauen dasselbe Video über Biber. Mia braucht es, weil sie
+              morgen ein Referat hält. Ole findet Biber einfach lustig.
       - type: single-choice
         id: tablet
         text: Gerät und Video sind gleich. Was ist verschieden?
@@ -101,17 +102,18 @@ blocks:
           - text: Ben spielt ein Rennspiel und freut sich über den Sieg
             correct: false
             info: Das ist Unterhaltung. Es passt zu Bens Satz.
-          - text: Ben übt mit einem Rechenspiel das Einmaleins
+          - text: Ben übt mit einem Rechenspiel jeden Tag das Einmaleins
             correct: true
             info: Er will dabei etwas können, also lernt er.
-          - text: Ben spielt ein Rennspiel länger, als er wollte
+          - text: Ben spielt ein Rennspiel viel länger, als er wollte
             correct: false
             info: Die Dauer sagt nichts über einen anderen Zweck.
         explanation: Ein Spiel kann neben dem Spaß noch etwas anderes leisten.
       - type: single-choice
         id: zwei-zwecke
-        text: Ole kocht mit seinem Papa nach einem Rezeptvideo. Der Koch im Video macht dabei Witze, über die Ole lacht.
-          Wozu nutzt Ole das Video?
+        text:
+          Ole kocht mit seinem Papa nach einem Rezeptvideo. Der Koch im Video macht dabei Witze, über die Ole lacht. Wozu
+          nutzt Ole das Video?
         options:
           - text: Kontakt halten und sich informieren
             correct: false

@@ -8,8 +8,8 @@ scope: |
 blocks:
   - type: text
     text: "Deine Suche hat passende Treffer gebracht. Passend heißt aber noch nicht richtig: Über Tiere schreiben viele,
-      auch Leute, die selbst wenig darüber wissen. Wie bei einem Tipp für deinen Hamster, den dir jemand im Chat schickt,
-      lohnt sich vor dem Glauben die erste Frage: **Wer** sagt das?"
+      auch Leute, die selbst wenig darüber wissen. Wie bei einem Tipp für deinen Hamster, den dir jemand im Chat
+      schickt, lohnt sich vor dem Glauben die erste Frage: **Wer** sagt das?"
   - type: section
     id: einstieg
     title: Dreimal „Dr.“
@@ -26,16 +26,17 @@ blocks:
               **Treffer 3:** „Igel-Liebe“, Beitrag vom Profil „Dr_Igel“ mit 5000 Freunden.
       - type: single-choice
         id: wem-zuerst
-        text: Alle drei haben ein „Dr“. Bei welchem Treffer weißt du, dass die Person durch ihre Arbeit mit Igeln zu tun
-          haben kann?
+        text:
+          Alle drei haben ein „Dr“. Bei welchem Treffer weißt du, dass die Person durch ihre Arbeit mit Igeln zu tun haben
+          kann?
         options:
-          - text: Bei Treffer 1, von der Zahnärztin
+          - text: Bei Treffer 1, von der Zahnärztin mit Titel
             correct: false
             info: Ihr Doktortitel und ihr Name stehen da. Ihre Arbeit sind aber Zähne.
           - text: Bei Treffer 2, vom Tierarzt der Igelstation
             correct: true
             info: Er nennt seinen Namen, und seine Arbeit sind Igel.
-          - text: Bei Treffer 3, mit den vielen Freunden
+          - text: Bei Treffer 3, vom Profil mit vielen Freunden
             correct: false
             info: Einen Profilnamen kann sich jeder aussuchen. Freunde zeigen nicht, was jemand gelernt hat.
         explanation: Ein Titel allein sagt nicht, womit sich jemand auskennt. Es kommt auf den Beruf oder die Aufgabe an.
@@ -62,8 +63,8 @@ blocks:
     blocks:
       - type: text
         text:
-          Wähle deine Antwort, tippe auf **Stelle zeigen** und dann in der Quelle auf die Stelle, an der du es siehst.
-          „Neue Aufgabe“ gibt dir eine neue Quelle.
+          Wähle deine Antwort, tippe auf **Stelle zeigen** und dann in der Quelle auf die Stelle, an der du es siehst. „Neue
+          Aufgabe“ gibt dir eine neue Quelle.
       - type: vue-component
         id: wer-check
         component: QuellenCheck
@@ -101,7 +102,7 @@ blocks:
         text: "Jonas sagt: „Im Impressum steht Nina Alt. Sie schreibt Pferdebücher. Also kann ich ihr beim Gewicht eines
           Kaninchens trauen.“ Was fehlt in seiner Begründung?"
         options:
-          - text: Ein Name, denn einen Namen hat er gar nicht gefunden
+          - text: Ein Name, denn einen richtigen Namen hat er gar nicht gefunden
             correct: false
             info: "Den Namen hat er: Nina Alt."
           - text: Ein Fachbezug, denn Pferdebücher sagen nichts über Kaninchen
@@ -130,8 +131,9 @@ blocks:
         explanation: Fachbezug hängt am Thema der Frage, nicht nur an einem Beruf.
       - type: single-choice
         id: netzwerk-impressum
-        text: "Mia liest im Netzwerk einen Beitrag. Ganz unten steht: „Impressum: Tierfreunde GmbH“. Mia sagt: „Dann hat
-          die GmbH den Beitrag geschrieben.“ Was stimmt?"
+        text:
+          "Mia liest im Netzwerk einen Beitrag. Ganz unten steht: „Impressum: Tierfreunde GmbH“. Mia sagt: „Dann hat die
+          GmbH den Beitrag geschrieben.“ Was stimmt?"
         options:
           - text: Die GmbH betreibt das Netzwerk. Wer den Beitrag schrieb, steht beim Profil.
             correct: true

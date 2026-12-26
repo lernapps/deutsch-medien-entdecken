@@ -9,8 +9,8 @@ blocks:
   - type: text
     text:
       "Du hast vier Fragen und damit vier Antworten. Auf dein Plakat kommt der Satz aber entweder, oder er kommt nicht.
-      So ist es auch, wenn du einer Freundin eine Seite weiterschickst: Du musst dich entscheiden, ob du ihr sagst „Glaub
-      das“. Aus den Antworten wird ein **Urteil**."
+      So ist es auch, wenn du einer Freundin eine Seite weiterschickst: Du musst dich entscheiden, ob du ihr sagst
+      „Glaub das“. Aus den Antworten wird ein **Urteil**."
   - type: section
     id: einstieg
     title: Drei gute Antworten, eine schlechte
@@ -20,9 +20,9 @@ blocks:
         blocks:
           - type: text
             text:
-              "Von einer Tierärztin im Zoo, Stand: vor 2 Wochen. „Igel fressen sich im Herbst Fett für den Winterschlaf
-              an.“ Als Quelle nennt sie ein Buch mit Seite. Unter dem Text: „Unser Igelfutter jetzt für 4 €.“ Das verkauft
-              die Seite selbst."
+              "Von einer Tierärztin im Zoo, Stand: vor 2 Wochen. „Igel fressen sich im Herbst Fett für den Winterschlaf an.“ Als
+              Quelle nennt sie ein Buch mit Seite. Unter dem Text: „Unser Igelfutter jetzt für 4 €.“ Das verkauft die
+              Seite selbst."
       - type: single-choice
         id: urteil-raten
         text: Die Seite will vor allem verkaufen, alles andere stimmt. Was tust du mit ihrem Satz über Igel?
@@ -30,7 +30,7 @@ blocks:
           - text: Ich übernehme ihn gleich, denn drei Antworten sind gut
             correct: false
             info: Die Seite will Geld verdienen. Das kann eine Angabe schöner machen, als sie ist.
-          - text: Ich sehe zuerst an der genannten Stelle nach
+          - text: Ich sehe erst einmal an der genannten Stelle nach
             correct: true
             info: Die Seite nennt eine Stelle. Dort kannst du den Satz prüfen.
           - text: Ich streiche ihn, denn wer etwas verkauft, der lügt
@@ -236,22 +236,20 @@ blocks:
 
           Antworte Lea in drei bis vier Sätzen: Was ist gut an der Seite, was fehlt, wie lautet dein Urteil, und was macht ihr als Nächstes?
         points:
-          - text:
-              Ich habe gesagt, dass Yara Lind bei den Schildkröten arbeitet und dass es eine Stoppuhr-Liste zum Nachsehen
-              gibt.
+          - text: Ich habe gesagt, dass Yara Lind bei den Schildkröten arbeitet und dass es eine Stoppuhr-Liste zum Nachsehen gibt.
             source: /quellen/wer/#regel
           - text:
               Ich habe gesagt, dass das Datum fehlt und dass das zählt, weil inzwischen eine andere Schildkröte schneller
               gewesen sein kann.
             source: /quellen/wann/#regel
           - text:
-              "Mein Urteil ist „mit Vorsicht“: nicht „verlässlich“, weil das Datum fehlt, und nicht „nicht verlässlich“,
-              weil Name und Beleg da sind."
+              "Mein Urteil ist „mit Vorsicht“: nicht „verlässlich“, weil das Datum fehlt, und nicht „nicht verlässlich“, weil
+              Name und Beleg da sind."
             source: /quellen/urteil/#regel
           - text: Ich habe vorgeschlagen, vor dem Plakat die neueste Stoppuhr-Liste anzusehen oder im Tierpark nachzufragen.
             source: /quellen/urteil/#regel
         solution:
           "Warte noch, Lea. Gut ist, dass Yara Lind bei den Schildkröten arbeitet und dass es eine Liste zum Nachsehen
-          gibt. Aber es steht kein Datum dabei, und vielleicht ist inzwischen eine andere Schildkröte schneller. Ich urteile
-          „mit Vorsicht“: nicht „verlässlich“, weil das Datum fehlt, aber auch nicht „nicht verlässlich“, weil Name und Beleg
-          da sind. Wir schauen zuerst in die neueste Liste."
+          gibt. Aber es steht kein Datum dabei, und vielleicht ist inzwischen eine andere Schildkröte schneller. Ich
+          urteile „mit Vorsicht“: nicht „verlässlich“, weil das Datum fehlt, aber auch nicht „nicht verlässlich“, weil
+          Name und Beleg da sind. Wir schauen zuerst in die neueste Liste."

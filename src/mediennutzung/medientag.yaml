@@ -83,7 +83,7 @@ blocks:
           - text: Ab morgen nutze ich überhaupt keine Medien mehr.
             correct: false
             info: Das Video und die Nachrichten haben Mia gutgetan.
-          - text: Beim Spielen nach dem Abendessen stelle ich einen Wecker.
+          - text: Beim Spielen am Abend stelle ich mir einen Wecker.
             correct: true
             info: Er setzt genau dort an, wo es Mia nicht gut ging.
           - text: Ich schaue mir ab morgen keine Backvideos mehr an.
@@ -129,7 +129,7 @@ blocks:
           - text: Ich habe einen Vorsatz vorgeschlagen, der bei den Videos im Bett ansetzt.
             source: /mediennutzung/medientag/#regel
         solution:
-          "Ben, das lange Zeichnen hat dir gutgetan: Du hast etwas gestaltet und warst mit deiner Cousine zusammen.
-          Wach gelegen hast du wahrscheinlich wegen der Schreck-Videos, obwohl sie nur kurz liefen. Mamas Regel würde das
-          Zeichnen verbieten und die Videos im Bett trotzdem erlauben. Schlag ihr lieber vor, dass das Tablet beim Schlafengehen
-          draußen bleibt."
+          "Ben, das lange Zeichnen hat dir gutgetan: Du hast etwas gestaltet und warst mit deiner Cousine zusammen. Wach
+          gelegen hast du wahrscheinlich wegen der Schreck-Videos, obwohl sie nur kurz liefen. Mamas Regel würde das
+          Zeichnen verbieten und die Videos im Bett trotzdem erlauben. Schlag ihr lieber vor, dass das Tablet beim
+          Schlafengehen draußen bleibt."

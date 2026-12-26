@@ -27,6 +27,20 @@ const props = defineProps<{
       geschichte: { titel: string; art: string; inhalt: string[]; register: string[] };
       allgemein: { titel: string; art: string; inhalt: string[]; register: string[] };
     };
+    schwer?: {
+      frage: string;
+      woerter: string[];
+      zuWeit: string;
+      zuEng: string;
+      fuellwoerter: string[];
+      nebenbei: string;
+      treffer: {
+        passt: { titel: string; adresse: string; vorschau: string };
+        anderes: { titel: string; adresse: string; vorschau: string };
+        anzeige: { titel: string; adresse: string; vorschau: string };
+        allgemein: { titel: string; adresse: string; vorschau: string };
+      };
+    };
   }[];
   meldungen: {
     /** @verbatim */
@@ -35,6 +49,7 @@ const props = defineProps<{
   }[];
   /** @verbatim */
   art: string;
+  stufe?: number;
   seed: number;
   checked: boolean;
 }>();

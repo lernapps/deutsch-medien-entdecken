@@ -35,7 +35,7 @@ blocks:
           - text: In „Pinguine im Eis“, weil ein Kapitel zur Frage passt
             correct: true
             info: Beim Brüten geht es um die Eier.
-          - text: In beiden von vorn, damit dir nichts entgeht
+          - text: In beiden von vorn bis hinten, damit nichts entgeht
             correct: false
             info: Beide Bücher sagen dir, wo etwas steht. Nutze das.
         explanation: Die Listen vorn und hinten im Buch zeigen, ob es zu deiner Frage passt und wo die Antwort steht.
@@ -91,10 +91,10 @@ blocks:
           - text: Ich schaue unter einem verwandten Wort wie „Wasser“ nach
             correct: true
             info: Das Buch kann dieselbe Sache mit einem anderen Wort nennen.
-          - text: Ich weiß dann, dass in dem Buch nichts dazu steht
+          - text: Ich weiß dann sicher, dass im Buch nichts dazu steht
             correct: false
             info: Vielleicht heißt die Sache dort nur anders.
-          - text: Ich lese das ganze Buch von der ersten Seite an
+          - text: Ich lese das ganze Buch von der ersten Seite bis zum Ende
             correct: false
             info: Das geht, dauert aber lange. Versuch erst etwas Schnelleres.
         explanation: Im Register steht ein Wort für die Sache. Es muss nicht dein Wort sein.
@@ -116,9 +116,10 @@ blocks:
           - text: Ich habe ihm ein Sachbuch über Elefanten empfohlen statt eines Buches über alle Tiere.
             source: /recherchieren/bibliothek/#regel
           - text:
-              Ich habe gesagt, dass er hinten im Register unter „Fressen“, „Futter“ oder „Nahrung“ nachschlägt, statt von
-              vorn zu lesen.
+              Ich habe gesagt, dass er hinten im Register unter „Fressen“, „Futter“ oder „Nahrung“ nachschlägt, statt von vorn
+              zu lesen.
             source: /recherchieren/bibliothek/#regel
-        solution: "Jonas, such lieber mit „Elefant fressen Stunden“. Dein oberster Treffer war eine Anzeige: Er will dir
-          ein Kuscheltier verkaufen und sagt nichts übers Fressen. In der Bücherei nimmst du besser ein Sachbuch nur über
+        solution:
+          "Jonas, such lieber mit „Elefant fressen Stunden“. Dein oberster Treffer war eine Anzeige: Er will dir ein
+          Kuscheltier verkaufen und sagt nichts übers Fressen. In der Bücherei nimmst du besser ein Sachbuch nur über
           Elefanten. Schau hinten im Register unter „Futter“ oder „Fressen“ nach, dann musst du nicht von vorn lesen."

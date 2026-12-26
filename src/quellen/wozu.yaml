@@ -9,8 +9,9 @@ scope: |
   vor allem verkaufen. Der Zweck zeigt sich an Text, Überschrift und Rand.
 blocks:
   - type: text
-    text: "Wer und wann hast du geprüft. Es kann trotzdem sein, dass eine Seite dich vor allem zum Kaufen bringen will.
-      Das kennst du vom Prospekt im Briefkasten: Was darin steht, klingt nett, aber am Ende sollst du Geld ausgeben. Die
+    text:
+      "Wer und wann hast du geprüft. Es kann trotzdem sein, dass eine Seite dich vor allem zum Kaufen bringen will. Das
+      kennst du vom Prospekt im Briefkasten: Was darin steht, klingt nett, aber am Ende sollst du Geld ausgeben. Die
       dritte Frage heißt: **Wozu** wurde das geschrieben?"
   - type: section
     id: einstieg
@@ -21,13 +22,13 @@ blocks:
         blocks:
           - type: text
             text:
-              "**Schlaf gut wie ein Igel!** Igel halten Winterschlaf und fressen sich im Herbst Fett an. Das Igel-Häuschen
-              für deinen Garten jetzt für 19,99 €."
+              "**Schlaf gut wie ein Igel!** Igel halten Winterschlaf und fressen sich im Herbst Fett an. Das Igel-Häuschen für
+              deinen Garten jetzt für 19,99 €."
       - type: single-choice
         id: kissen
         text: Der Satz über den Winterschlaf stimmt. Warum steht er auf dieser Seite?
         options:
-          - text: Damit du etwas Neues über Igel lernst
+          - text: Damit du etwas ganz Neues über Igel dazulernst
             correct: false
             info: Du lernst zwar etwas, aber die Seite endet mit einem Preis.
           - text: Damit du Lust bekommst, das Häuschen zu kaufen
@@ -111,9 +112,8 @@ blocks:
             right: überzeugen
       - type: single-choice
         id: grenzfall
-        text:
-          "Eine Seite mit der Überschrift „Wie Elefanten trinken“ erklärt das sachlich. Am Rand steht: „Anzeige: Fahrradladen
-          Kurbel, jetzt 20 % Rabatt!“ Wozu ist die Seite vor allem da?"
+        text: "Eine Seite mit der Überschrift „Wie Elefanten trinken“ erklärt das sachlich. Am Rand steht: „Anzeige:
+          Fahrradladen Kurbel, jetzt 20 % Rabatt!“ Wozu ist die Seite vor allem da?"
         options:
           - text: Zum Informieren, denn die Anzeige ist von jemand anderem
             correct: true
@@ -121,7 +121,7 @@ blocks:
           - text: Zum Verkaufen, denn am Rand steht ein Angebot mit Rabatt
             correct: false
             info: Schau, wer etwas anbietet und worum es in Überschrift und Text geht.
-          - text: Zum Überzeugen, denn alle sollen Fahrrad fahren
+          - text: Zum Überzeugen, denn alle sollen jetzt mehr Fahrrad fahren
             correct: false
             info: Im Text steht keine Meinung, die du teilen sollst.
         explanation: Entscheidend ist, was die Seite selbst will. Eine fremde Anzeige ändert das nicht.

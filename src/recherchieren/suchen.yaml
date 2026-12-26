@@ -7,10 +7,12 @@ scope: |
   Die Seite zeigt, wie man eine Frage in Suchwörter zerlegt (die wichtigen Wörter, ohne Füllwörter, nicht zu weit) und
   wie man aus einer Trefferliste den passenden Treffer wählt: Titel und Vorschau lesen, Anzeigen erkennen, Treffer zu
   einer anderen Frage übergehen.
+  Danach folgt die schwerere Stufe: Die Frage hat zwei Bedingungen, und ein Treffer muss beide erfüllen.
 blocks:
   - type: text
-    text: "Die Ausstellung „Rekorde der Tierwelt“ braucht Antworten, die auf Plakate passen. Vielleicht kennst du das:
-      Du tippst eine Frage ein, und es kommt alles Mögliche, nur nicht die Antwort. Oft liegt das an den Wörtern, die du
+    text:
+      "Die Ausstellung „Rekorde der Tierwelt“ braucht Antworten, die auf Plakate passen. Vielleicht kennst du das: Du
+      tippst eine Frage ein, und es kommt alles Mögliche, nur nicht die Antwort. Oft liegt das an den Wörtern, die du
       der Suche gibst, und daran, welchen **Treffer** du öffnest."
   - type: section
     id: einstieg
@@ -106,6 +108,54 @@ blocks:
             - seed: 1
               answer:
                 treffer: anzeige
+      - type: text
+        text:
+          "Schwerer wird es, wenn deine Frage zwei Bedingungen hat, zum Beispiel: ein junges Tier und sein Schlaf. Ein
+          Treffer, der nur eine davon erfüllt, sieht fast richtig aus. Prüfe beide, bevor du wählst."
+      - type: vue-component
+        id: woerter-zwei
+        component: SuchSimulation
+        props:
+          themen:
+            data: suchthemen
+          meldungen:
+            data: meldungen
+          art: suchwoerter
+          stufe: 2
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                woerter:
+                  - Koala
+                  - Jungtier
+                  - Schlaf
+          rejected:
+            - seed: 1
+              answer:
+                woerter:
+                  - Koala
+                  - Tiere
+                  - Schlaf
+      - type: vue-component
+        id: treffer-zwei
+        component: SuchSimulation
+        props:
+          themen:
+            data: suchthemen
+          meldungen:
+            data: meldungen
+          art: treffer
+          stufe: 2
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                treffer: passt
+          rejected:
+            - seed: 1
+              answer:
+                treffer: anderes
   - type: section
     id: uebung
     title: Begründe
@@ -152,10 +202,10 @@ blocks:
           - text: "Am Ende steht: „Dieses Futter gibt es bei uns für 4 €.“"
             correct: true
             info: Die Seite bietet etwas mit Preis an.
-          - text: Der Titel enthält genau dein Suchwort.
+          - text: Der Titel enthält ganz genau dein gesuchtes Wort.
             correct: false
             info: Das tun auch Seiten, die nichts verkaufen.
-          - text: Die Seite nennt, wie viel ein Igel wiegt.
+          - text: Die Seite nennt, wie viel ein Igel im Herbst wiegt.
             correct: false
             info: Eine Zahl über ein Tier bietet nichts zum Kaufen an.
         explanation: "Lies bis zum Ende: Knöpfe zum Kaufen und Preise verraten ein Angebot."

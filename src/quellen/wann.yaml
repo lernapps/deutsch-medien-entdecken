@@ -9,10 +9,9 @@ scope: |
   Datum kein Mangel. Ohne Datum kann man das nicht prüfen.
 blocks:
   - type: text
-    text:
-      "Du weißt jetzt, wie du fragst, wer hinter einer Seite steht. Auch wer sich auskennt, hat aber manches aufgeschrieben,
-      das heute nicht mehr stimmt. Du kennst das vom Stundenplan am Kühlschrank: Er war richtig, als er hingehängt wurde.
-      Darum lautet die zweite Frage: **Wann?**"
+    text: "Du weißt jetzt, wie du fragst, wer hinter einer Seite steht. Auch wer sich auskennt, hat aber manches
+      aufgeschrieben, das heute nicht mehr stimmt. Du kennst das vom Stundenplan am Kühlschrank: Er war richtig, als er
+      hingehängt wurde. Darum lautet die zweite Frage: **Wann?**"
   - type: section
     id: einstieg
     title: Zwei alte Sätze
@@ -100,13 +99,13 @@ blocks:
           - text: Wie viele Tiger leben gerade im Zoo Musterstadt?
             correct: true
             info: Tiere kommen und gehen. Die Zahl ändert sich.
-          - text: Wie viele Ohren hat ein Hase?
+          - text: Wie viele Ohren hat ein gesunder, ausgewachsener Hase?
             correct: false
             info: Das bleibt gleich.
           - text: Welches Tier ist der neueste Rekordhalter im Tierpark?
             correct: true
             info: Ein Rekord kann jederzeit gebrochen werden.
-          - text: Haben Fische Flossen?
+          - text: Haben die Fische im großen Aquarium auch Flossen?
             correct: false
             info: Das bleibt gleich.
         explanation: Wichtig ist das Datum überall, wo sich die Antwort ändern kann.
@@ -120,8 +119,8 @@ blocks:
       - type: single-choice
         id: gestern
         text:
-          "Ben findet eine Seite von gestern über das schwerste Kaninchen. Sie hat keinen Namen. Er sagt: „Von gestern,
-          also stimmt sie.“ Was ist richtig?"
+          "Ben findet eine Seite von gestern über das schwerste Kaninchen. Sie hat keinen Namen. Er sagt: „Von gestern, also
+          stimmt sie.“ Was ist richtig?"
         options:
           - text: Ben hat recht, denn was neu ist, wurde auch gerade geprüft
             correct: false

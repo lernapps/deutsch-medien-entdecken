@@ -17,7 +17,7 @@
       {
         titel: "Was frisst ein Koala?",
         adresse: zoo-musterstadt.example/koala-futter,
-        vorschau: "Alles über die Blätter, die Koalas am liebsten haben.",
+        vorschau: "Alles über die Blätter, die Koalas am liebsten haben, und warum sie so wählerisch sind.",
       }
     anzeige:
       {
@@ -51,6 +51,38 @@
         inhalt: ["Afrika, ab Seite 6", "Asien, ab Seite 20", "Australien, ab Seite 40"],
         register: ["Elefant 8", "Koala 42", "Tiger 24"],
       }
+  schwer:
+    frage: Wie lange schläft ein junger Koala am Tag?
+    woerter: [Koala, Jungtier, Schlaf]
+    zuWeit: Tiere
+    zuEng: Mittagsschlaf
+    fuellwoerter: [Wie]
+    nebenbei: Futter
+    treffer:
+      passt:
+        {
+          titel: "Koala-Babys: So viel dösen sie",
+          adresse: zoo-musterstadt.example/koala-baby,
+          vorschau: "Eine Tierpflegerin beschreibt, wie oft die Kleinen die Augen zumachen.",
+        }
+      anderes:
+        {
+          titel: "So ruht ein großer Koala",
+          adresse: zoo-musterstadt.example/koala-gross,
+          vorschau: "Wie viele Stunden die erwachsenen Tiere am Tag schlafen und auf welchem Ast.",
+        }
+      anzeige:
+        {
+          titel: "Junger Koala schläft – Poster kaufen",
+          adresse: poster-laden.example,
+          vorschau: "Wie lange schläft dein Kind am Tag? Poster jetzt 6 €.",
+        }
+      allgemein:
+        {
+          titel: "Junger Koala: Was er frisst",
+          adresse: zoo-musterstadt.example/koala-nahrung,
+          vorschau: "Die erste Nahrung der Kleinen, Tag für Tag erklärt.",
+        }
 - id: elefant
   frage: Wie bekommt ein Elefant Wasser ins Maul?
   woerter: [Elefant, Rüssel, trinken]
@@ -69,7 +101,7 @@
       {
         titel: "Wie alt wird ein Elefant?",
         adresse: zoo-musterstadt.example/elefant-alter,
-        vorschau: "Elefanten werden sehr alt.",
+        vorschau: "Ein Tierpfleger erklärt, wie alt die Tiere im Zoo und in der Wildnis werden.",
       }
     anzeige:
       {
@@ -103,6 +135,38 @@
         inhalt: ["Afrika, ab Seite 6", "Asien, ab Seite 20", "Australien, ab Seite 40"],
         register: ["Elefant 8", "Koala 42", "Tiger 24"],
       }
+  schwer:
+    frage: Wie viel Wasser trinkt ein Elefant an einem heißen Tag?
+    woerter: [Elefant, Liter, Hitze]
+    zuWeit: Tiere
+    zuEng: Babyelefant
+    fuellwoerter: [Wie]
+    nebenbei: Stoßzähne
+    treffer:
+      passt:
+        {
+          titel: "Durst im Hochsommer beim Elefanten",
+          adresse: zoo-musterstadt.example/sommer,
+          vorschau: "Eine Tierpflegerin nennt die Menge für warme Tage.",
+        }
+      anderes:
+        {
+          titel: "So viel trinkt ein Elefant im Winter",
+          adresse: zoo-musterstadt.example/winter,
+          vorschau: "Die Menge Wasser, die er an einem kühlen Tag im Zoogehege zu sich nimmt.",
+        }
+      anzeige:
+        {
+          titel: "Elefanten-Flasche für heiße Tage",
+          adresse: trink-shop.example,
+          vorschau: "Trinkt dein Kind viel Wasser? Jetzt nur 7 €.",
+        }
+      allgemein:
+        {
+          titel: "Elefanten an heißen Tagen",
+          adresse: zoo-musterstadt.example/abkuehlen,
+          vorschau: "Wie die Tiere sich abkühlen, wenn die Sonne brennt.",
+        }
 - id: strauss
   frage: Welches Tempo erreicht ein Strauß zu Fuß?
   woerter: [Strauß, Geschwindigkeit, laufen]
@@ -121,7 +185,7 @@
       {
         titel: "Wie groß ist ein Straußenei?",
         adresse: vogelwarte.example/ei,
-        vorschau: "Maße, Farbe und Gewicht der Eier.",
+        vorschau: "Maße, Farbe und Gewicht der Eier und wie lange der Vogel darauf sitzt.",
       }
     anzeige:
       {
@@ -154,6 +218,38 @@
         inhalt: ["Meisen, ab Seite 4", "Amseln, ab Seite 14", "Winterfutter, ab Seite 26"],
         register: ["Amsel 14", "Futter 26", "Meise 4"],
       }
+  schwer:
+    frage: Wie schnell läuft ein Strauß über eine lange Strecke?
+    woerter: [Strauß, Geschwindigkeit, Ausdauer]
+    zuWeit: Vögel
+    zuEng: Küken
+    fuellwoerter: [Wie, eine]
+    nebenbei: Ei
+    treffer:
+      passt:
+        {
+          titel: "Strauß: Sein Tempo über Kilometer",
+          adresse: vogelwarte.example/dauerlauf,
+          vorschau: "Eine Biologin nennt, was er auf weiten Wegen durchhält.",
+        }
+      anderes:
+        {
+          titel: "Strauß: Sein Spitzentempo im Sprint",
+          adresse: vogelwarte.example/sprint,
+          vorschau: "So schnell ist er für wenige Augenblicke, wenn er vor etwas davonläuft.",
+        }
+      anzeige:
+        {
+          titel: "Blumenstrauß, der lange frisch bleibt",
+          adresse: blumen-bote.example,
+          vorschau: "Schnell geliefert, über jede Strecke. Ab 12 €.",
+        }
+      allgemein:
+        {
+          titel: "Wie weit wandert ein Strauß?",
+          adresse: vogelwarte.example/wege,
+          vorschau: "Über die Strecken, die er an einem Tag zurücklegt.",
+        }
 - id: kaninchen
   frage: Wie viel bringt ein Riesenkaninchen auf die Waage?
   woerter: [Riesenkaninchen, Gewicht, Kilogramm]
@@ -172,7 +268,7 @@
       {
         titel: "Was darf ein Kaninchen fressen?",
         adresse: tierpark-musterstadt.example/futter,
-        vorschau: "Tipps zum richtigen Futter.",
+        vorschau: "Tipps zum richtigen Futter, vom frischen Heu bis zum Gemüse aus dem Garten.",
       }
     anzeige:
       {
@@ -201,3 +297,35 @@
         inhalt: ["Hunde, ab Seite 6", "Katzen, ab Seite 22", "Hamster, ab Seite 38"],
         register: ["Hamster 38", "Hund 6", "Katze 22"],
       }
+  schwer:
+    frage: Wie schwer ist ein Riesenkaninchen, wenn es gerade geboren ist?
+    woerter: [Riesenkaninchen, Gewicht, Geburt]
+    zuWeit: Haustiere
+    zuEng: Drillinge
+    fuellwoerter: [Wie]
+    nebenbei: Stall
+    treffer:
+      passt:
+        {
+          titel: "Neu im Nest: die ersten Gramm",
+          adresse: tierpark-musterstadt.example/nest,
+          vorschau: "Eine Züchterin hat die Jungen der Riesen am ersten Tag gewogen.",
+        }
+      anderes:
+        {
+          titel: "So viel wiegen große Riesenkaninchen",
+          adresse: tierpark-musterstadt.example/riesen,
+          vorschau: "Die Wiegeliste des Tierparks für alle ausgewachsenen Tiere der großen Rasse.",
+        }
+      anzeige:
+        {
+          titel: "Waage für Neugeborene im Angebot",
+          adresse: waagen-markt.example,
+          vorschau: "Wie schwer ist dein Riesenkaninchen? Jetzt 25 €.",
+        }
+      allgemein:
+        {
+          titel: "Riesenkaninchen vor der Geburt",
+          adresse: tierpark-musterstadt.example/wurf,
+          vorschau: "Wie die Mutter das Nest für die Jungen baut.",
+        }

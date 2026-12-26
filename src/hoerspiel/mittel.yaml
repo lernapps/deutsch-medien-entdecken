@@ -106,10 +106,10 @@ blocks:
         id: gleicher-satz
         text: Der Satz „Du bist wieder da!“ soll erschrocken klingen. Wie spricht man ihn am besten?
         options:
-          - text: Langsam und fröhlich singend
+          - text: Langsam und fröhlich, fast wie gesungen
             correct: false
             info: So klingt Freude, nicht Schreck.
-          - text: Ganz gleichmäßig wie beim Vorlesen einer Liste
+          - text: Gleichmäßig wie beim Vorlesen einer Liste
             correct: false
             info: Ohne Veränderung hört man kein Gefühl.
           - text: Schnell, hoch und mit kurzem Luftholen
@@ -126,7 +126,7 @@ blocks:
           - text: Erst ist es traurig, dann spannend
             correct: false
             info: Ticken und Rascheln klingen nicht nach Trauer, und beim Jubel wartet man nicht mehr.
-          - text: Die Stimmung bleibt, nur die Lautstärke steigt
+          - text: Alles bleibt gleich, nur wird es lauter
             correct: false
             info: Die Musik und der Jubel ändern auch, wie man sich fühlt.
         explanation: Spannung ist das Warten, die Stimmung ist das Gefühl dabei.

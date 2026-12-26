@@ -93,19 +93,19 @@ blocks:
       - type: multiple-choice
         id: gefuehl
         text:
-          "Eine Figur sagt: „Mir geht es gut.“ Im Bild lässt sie die Schultern hängen und schaut zu Boden. Was darfst
-          du daraus schließen?"
+          "Eine Figur sagt: „Mir geht es gut.“ Im Bild lässt sie die Schultern hängen und schaut zu Boden. Was darfst du
+          daraus schließen?"
         options:
           - text: Vielleicht geht es ihr in Wahrheit nicht gut
             correct: true
             info: Die Haltung zeigt etwas anderes als der Satz.
-          - text: Die Figur ist heute rundum zufrieden
+          - text: Die Figur ist heute rundum froh und zufrieden
             correct: false
             info: Hängende Schultern und gesenkter Blick passen nicht dazu.
           - text: Ihr Satz und ihre Haltung passen nicht zusammen
             correct: true
             info: Das ist ein Widerspruch zwischen Bild und Text.
-          - text: Sie hat eine schlechte Note bekommen
+          - text: Sie hat gerade eine schlechte Note bekommen
             correct: false
             info: Das Bild zeigt ein Gefühl, aber keinen Grund dafür.
         explanation: Das Bild erzählt mit. Einen Grund darfst du nur nennen, wenn er zu sehen ist.

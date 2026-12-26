@@ -17,8 +17,8 @@ blocks:
       - type: single-choice
         id: luecke-einstieg
         text:
-          "Panel 1: Ein Kind steht vor einem geschlossenen Schrank. Panel 2: Die Schranktür steht offen, das Kind hält ein großes Geschenk. Was ist
-          dazwischen passiert?"
+          "Panel 1: Ein Kind steht vor einem geschlossenen Schrank. Panel 2: Die Schranktür steht offen, das Kind hält ein
+          großes Geschenk. Was ist dazwischen passiert?"
         options:
           - text: Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt
             correct: true
@@ -108,10 +108,10 @@ blocks:
           Ein dickes Buch erzählt in Panels von einem Umzug, von Heimweh und neuen Freunden. Was spricht dafür, es Graphic
           Novel zu nennen?
         options:
-          - text: Es hat Panels, zwischen denen man sich etwas dazudenken muss
+          - text: Es erzählt in Panels, zwischen denen man sich etwas dazudenkt
             correct: false
             info: Das gilt auch für einen kurzen Comicstreifen.
-          - text: Es ist ein Buch mit einer langen, abgeschlossenen Geschichte über mehrere Dinge
+          - text: Es ist ein Buch mit einer langen, abgeschlossenen Geschichte
             correct: true
             info: Buchform und eine abgeschlossene Geschichte über mehrere Dinge.
           - text: Es handelt von ernsten Dingen, die nur Erwachsene verstehen
@@ -137,12 +137,12 @@ blocks:
               Mindestens ein neuer Text ergänzt das Bild oder widerspricht ihm, etwa wenn beim Schlafen „Ich bin hellwach“
               steht.
             source: /comic/bild-und-text/#regel
-          - text: Ich habe an die Stelle des Sturzes etwas gesetzt, das man nicht in Worten erzählt, etwa „PLUMPS!“ oder Bewegungslinien.
+          - text: Ich habe an die Stelle des Sturzes etwas gesetzt, das man nicht in Worten erzählt, etwa „PLUMPS!“ oder
+              Bewegungslinien.
             source: /comic/bausteine/#regel
           - text: Die Leser können sich noch denken, was zwischen dem Baum und dem Gras passiert ist.
             source: /comic/zwischen-den-bildern/#regel
-        solution:
-          "Lea, deine Kästen sagen nur, was man sowieso sieht. Schreib in Panel 1 in eine Sprechblase: „Ich bin hellwach!“,
-          während man ihn schlafen sieht. In Panel 2 reicht ein Kasten „Zwei Sekunden später“ und eine Blase mit „Chrrr“.
-          In Panel 3 steht groß „PLUMPS!“, und er sagt: „Das war Absicht.“ Dass er vom Baum gerutscht ist, denkt sich jeder
-          selbst."
+        solution: "Lea, deine Kästen sagen nur, was man sowieso sieht. Schreib in Panel 1 in eine Sprechblase: „Ich bin
+          hellwach!“, während man ihn schlafen sieht. In Panel 2 reicht ein Kasten „Zwei Sekunden später“ und eine Blase
+          mit „Chrrr“. In Panel 3 steht groß „PLUMPS!“, und er sagt: „Das war Absicht.“ Dass er vom Baum gerutscht ist,
+          denkt sich jeder selbst."
