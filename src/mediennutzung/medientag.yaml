@@ -74,7 +74,7 @@ blocks:
           Ohne JavaScript kannst du die vier Fragen auf Papier beantworten.
   - type: section
     id: uebung
-    title: Rate Ben
+    title: Gib Ben einen Rat
     blocks:
       - type: single-choice
         id: mia-vorsatz

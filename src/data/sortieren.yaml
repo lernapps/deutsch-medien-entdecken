@@ -87,24 +87,19 @@
   faecher:
     - { id: unheimlich, name: unheimlich }
     - { id: froehlich, name: fröhlich }
-    - { id: spannend, name: spannend }
     - { id: traurig, name: traurig }
   karten:
     - {
         id: h1,
         text: "Eine Tür knarrt langsam, irgendwo heult der Wind.",
         fach: unheimlich,
-        auch: spannend,
         hinweis: "Würdest du hier allein weitergehen?",
-        grenzfall: "Beides passt: Das Knarren ist unheimlich und macht zugleich gespannt, wer da kommt.",
       }
     - {
         id: h2,
         text: "Eine Stimme flüstert ganz leise deinen Namen, niemand ist zu sehen.",
         fach: unheimlich,
-        auch: spannend,
         hinweis: "Wie fühlt sich eine Stimme an, deren Herkunft keiner kennt?",
-        grenzfall: "Beides passt: Die unsichtbare Stimme ist unheimlich, und man will wissen, wer flüstert.",
       }
     - {
         id: h3,
@@ -120,17 +115,9 @@
       }
     - {
         id: h5,
-        text: "Ein Herz klopft immer schneller, dazu ein tiefer Ton, der anschwillt.",
-        fach: spannend,
-        auch: unheimlich,
-        hinweis: "Was erwartest du als Nächstes? Passiert gleich etwas?",
-        grenzfall: "Beides passt: Das Herzklopfen macht gespannt und kann auch unheimlich wirken.",
-      }
-    - {
-        id: h6,
-        text: "Eine Uhr tickt laut, die Stimme wird schneller: „Gleich ist es zu spät!“",
-        fach: spannend,
-        hinweis: "Wie klingt es, wenn die Zeit knapp wird?",
+        text: "Ein Herz klopft immer schneller, dazu ein tiefer, dunkler Ton.",
+        fach: unheimlich,
+        hinweis: "Klingt das hell und leicht oder dunkel?",
       }
     - {
         id: h7,
@@ -148,34 +135,6 @@
         id: h9,
         text: "Völlige Stille, dann ein einzelnes Tropfen.",
         fach: unheimlich,
-        auch: spannend,
         hinweis: "Was tut Stille mit dir, wenn du nicht weißt, was kommt?",
-        grenzfall: "Beides passt, „unheimlich“ und „spannend“: Die Stille lässt dich warten und weckt Unbehagen.",
-      }
-- id: mittel
-  auftrag: "Aus dem Skript: Welches Mittel ist das?"
-  faecher:
-    - { id: stimme, name: Stimme }
-    - { id: geraeusch, name: Geräusch }
-    - { id: musik, name: Musik }
-    - { id: stille, name: Stille }
-  karten:
-    - { id: m1, text: "MIA (flüstert)", fach: stimme, hinweis: "Wer macht hier etwas, und womit?" }
-    - { id: m2, text: "BEN (zittert)", fach: stimme, hinweis: "Die Anweisung sagt, wie jemand etwas tut." }
-    - {
-        id: m3,
-        text: "(Schritte auf dem Holzboden.)",
-        fach: geraeusch,
-        hinweis: "Hörst du eine Person reden oder etwas passieren?",
-      }
-    - { id: m4, text: "(Ein Schalter klickt.)", fach: geraeusch, hinweis: "Was verursacht diesen Klang?" }
-    - { id: m5, text: "(Eine fröhliche Flöte spielt.)", fach: musik, hinweis: "Womit entsteht dieser Klang?" }
-    - { id: m6, text: "(Die Trommel wird schneller.)", fach: musik, hinweis: "Ist es ein Instrument?" }
-    - { id: m7, text: "(Drei Sekunden lang ist nichts zu hören.)", fach: stille, hinweis: "Was hört man hier?" }
-    - {
-        id: m8,
-        text: "(Alles verstummt.)",
-        fach: stille,
-        hinweis: "Kommt ein Klang dazu oder fällt alles weg?",
-        grenzfall: "Auch Stille ist ein Mittel: Sie lässt dich warten.",
+        grenzfall: "Die Stille wirkt unheimlich. Zugleich ist sie spannend, weil du wartest. Spannung ist aber keine Stimmung, sie kommt dazu.",
       }
