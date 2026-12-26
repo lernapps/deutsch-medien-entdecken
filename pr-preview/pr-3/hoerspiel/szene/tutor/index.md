@@ -96,7 +96,7 @@ Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: D
 - Aufgabe: Mia soll bei „Hörst du das?“ nicht ängstlich klingen, sondern freudig gespannt. Welche Anweisung passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ (flüstert leise und zittrig) – Zittern und Flüstern klingen nach Angst.
+  - ✗ (flüstert mit zittriger Stimme) – Zittern und Flüstern klingen nach Angst.
   - ✓ (ruft laut, hell und lachend) – Eine helle, lachende Stimme klingt nach Freude.
   - ✗ (spricht ganz langsam und tief) – Langsam und tief klingt ernst, nicht freudig.
 - Lösung: (ruft laut, hell und lachend)
@@ -154,9 +154,9 @@ Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: D
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ (Schritte, die näher kommen) – Näherkommen erzeugt Erwartung.
-  - ✗ (Alles wird hell und ruhig.) – Wird alles hell und ruhig, ist die Spannung vorbei.
+  - ✗ (Sanfte Musik, alles wird ruhig) – Wird alles sanft und ruhig, ist die Spannung vorbei.
   - ✓ (Herzklopfen wird schneller) – Daran hört man, wie aufgeregt das Kind ist.
-  - ✗ (Gemütliches Frühstücken.) – Das lenkt von der Tür weg.
+  - ✗ (Teller klappern beim Frühstück) – Das lenkt von der Tür weg.
 - Lösung: (Schritte, die näher kommen); (Herzklopfen wird schneller)
 - Erklärung: Passende Mittel verstärken die Stimmung.
 - Link: [../?via=tutor#welche-regie](../?via=tutor#welche-regie)
@@ -167,7 +167,7 @@ Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: D
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Noch immer unheimlich, obwohl Ben lacht. – Die tiefe Musik hält die Stimmung fest und widerspricht dem Lachen.
-  - ✗ Genauso fröhlich wie mit der Flöte vorher. – Ohne den Wechsel der Musik fehlt die Entwarnung im Ohr.
+  - ✗ Genauso fröhlich wie mit der Flöte am Ende. – Ohne den Wechsel der Musik fehlt die Entwarnung im Ohr.
   - ✗ Ohne Stimmung, weil es um ein Licht geht. – Musik erzeugt immer eine Stimmung, auch beim Lichtschalten.
 - Lösung: Noch immer unheimlich, obwohl Ben lacht.
 - Erklärung: Wechselt die Musik nicht, wechselt auch die Stimmung kaum.

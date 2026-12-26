@@ -179,10 +179,10 @@ Wähle deine Antwort, tippe auf **Stelle zeigen** und dann in der Quelle auf die
 - Aufgabe: Jonas sagt: „Im Impressum steht Nina Alt. Sie schreibt Pferdebücher. Also kann ich ihr beim Gewicht eines Kaninchens trauen.“ Was fehlt in seiner Begründung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Name, denn einen richtigen Namen hat er gar nicht gefunden – Den Namen hat er: Nina Alt.
-  - ✓ Ein Fachbezug, denn Pferdebücher sagen nichts über Kaninchen – Ihre Arbeit hat mit dem Thema nichts zu tun.
-  - ✗ Eine Anschrift, denn ohne sie zählt ein Name überhaupt nicht – Ein Impressum nennt auch die Anschrift. Am Thema ändert sie nichts.
-- Lösung: Ein Fachbezug, denn Pferdebücher sagen nichts über Kaninchen
+  - ✗ Ein Name, denn er hat auf der Seite keinen gefunden – Den Namen hat er: Nina Alt.
+  - ✓ Ein Fachbezug, denn Pferde sind keine Kaninchen – Ihre Arbeit hat mit dem Thema nichts zu tun.
+  - ✗ Eine Anschrift, denn ohne sie zählt der Name nicht – Ein Impressum nennt auch die Anschrift. Am Thema ändert sie nichts.
+- Lösung: Ein Fachbezug, denn Pferde sind keine Kaninchen
 - Erklärung: Ein Name zeigt, wer etwas sagt. Ob die Person Bescheid weiß, zeigt erst ihr Fachbezug.
 - Link: [../?via=tutor#name-reicht-nicht](../?via=tutor#name-reicht-nicht)
 

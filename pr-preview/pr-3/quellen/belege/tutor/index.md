@@ -80,10 +80,10 @@ Jetzt prüfst du alle vier Fragen. Such die Quellenzeile.
 - Aufgabe: Eine Besucherin fragt: „Stimmt das wirklich?“ Bei welchem Plakat kannst du ihr zeigen, wie sie es selbst prüft?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Bei Plakat 1, denn Fachleute wissen darüber gut Bescheid – Welche Fachleute? Die Besucherin kann niemanden fragen und nirgends nachlesen.
-  - ✓ Bei Plakat 2, denn dort steht, wo man nachlesen kann – Sie kann das Buch holen und Seite 12 aufschlagen.
-  - ✗ Bei beiden gleich, denn die Zahl ist genau dieselbe – Dieselbe Zahl sagt noch nicht, woher sie kommt.
-- Lösung: Bei Plakat 2, denn dort steht, wo man nachlesen kann
+  - ✗ Bei Plakat 1, weil Fachleute gut Bescheid wissen – Welche Fachleute? Die Besucherin kann niemanden fragen und nirgends nachlesen.
+  - ✓ Bei Plakat 2, weil dort steht, wo man es nachliest – Sie kann das Buch holen und Seite 12 aufschlagen.
+  - ✗ Bei beiden, weil die Zahl auf beiden dieselbe ist – Dieselbe Zahl sagt noch nicht, woher sie kommt.
+- Lösung: Bei Plakat 2, weil dort steht, wo man es nachliest
 - Erklärung: Nachprüfen kannst du nur, wenn eine Stelle genannt ist.
 - Link: [../?via=tutor#nachpruefen](../?via=tutor#nachpruefen)
 
@@ -166,9 +166,9 @@ Jetzt prüfst du alle vier Fragen. Such die Quellenzeile.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „Wiegeliste des Tierparks Musterstadt, März“ – Man kann im Tierpark nach dieser Liste fragen.
-  - ✗ „Das steht so in irgendeinem dicken Buch“ – Welches Buch, welche Seite? So kannst du nicht nachsehen.
+  - ✗ „Das habe ich in einem Tierbuch gelesen“ – Welches Buch, welche Seite? So kannst du nicht nachsehen.
   - ✓ „Infotafel am Elefantengehege, Zoo Musterstadt“ – Die Tafel kann man selbst ansehen.
-  - ✗ „Quelle: irgendwo im Internet gefunden“ – Das Internet ist keine Stelle. Welche Seite ist gemeint?
+  - ✗ „Quelle: verschiedene Seiten im Internet“ – Das Internet ist keine Stelle. Welche Seite ist gemeint?
 - Lösung: „Wiegeliste des Tierparks Musterstadt, März“; „Infotafel am Elefantengehege, Zoo Musterstadt“
 - Erklärung: Ein Beleg nennt eine Stelle, die man finden kann.
 - Link: [../?via=tutor#welche-belege](../?via=tutor#welche-belege)
@@ -179,7 +179,7 @@ Jetzt prüfst du alle vier Fragen. Such die Quellenzeile.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Es gibt keine, denn es steht nichts da – Ihr Fachbezug zählt bei „Wer?“. Bei „Belege?“ fragst du nur nach einer Quelle.
-  - ✗ Sie gilt als genannt, weil sie Ärztin ist – Das ist die Frage „Wer?“. Ein Beruf ist keine Quellenangabe.
+  - ✗ Es zählt ihr Beruf, denn sie ist Ärztin – Das ist die Frage „Wer?“. Ein Beruf ist keine Quellenangabe.
   - ✗ Es ist nur „Fachleute sagen“ angegeben – Sie verweist auch nicht auf Fachleute. Es steht gar nichts da.
 - Lösung: Es gibt keine, denn es steht nichts da
 - Erklärung: Jede Frage wird für sich beantwortet.

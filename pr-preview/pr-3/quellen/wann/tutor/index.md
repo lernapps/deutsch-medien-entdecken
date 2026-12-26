@@ -172,9 +172,9 @@ Prüfe jetzt beide Fragen und zeig für jede die Stelle. Fehlt ein Datum, zeig, 
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Wie viele Tiger leben gerade im Zoo Musterstadt? – Tiere kommen und gehen. Die Zahl ändert sich.
-  - ✗ Wie viele Ohren hat ein gesunder, ausgewachsener Hase? – Das bleibt gleich.
+  - ✗ Wie viele Ohren hat ein ausgewachsener Feldhase? – Das bleibt gleich.
   - ✓ Welches Tier ist der neueste Rekordhalter im Tierpark? – Ein Rekord kann jederzeit gebrochen werden.
-  - ✗ Haben die Fische im großen Aquarium auch Flossen? – Das bleibt gleich.
+  - ✗ Mit welchen Körperteilen schwimmt ein Goldfisch? – Das bleibt gleich.
 - Lösung: Wie viele Tiger leben gerade im Zoo Musterstadt?; Welches Tier ist der neueste Rekordhalter im Tierpark?
 - Erklärung: Wichtig ist das Datum überall, wo sich die Antwort ändern kann.
 - Link: [../?via=tutor#aendert-sich](../?via=tutor#aendert-sich)
