@@ -85,7 +85,7 @@ Wähle deine Antwort, tippe auf **Stelle zeigen** und dann in der Quelle auf die
 
 ### Aufgabe wem-zuerst
 
-- Aufgabe: Alle drei haben ein „Dr“. Bei welchem Treffer weißt du, dass die Person durch ihre Arbeit mit Koalas zu tun haben kann?
+- Aufgabe: Alle drei haben ein „Dr“. Bei welchem Treffer weißt du, dass die Person durch ihre Arbeit mit Igeln zu tun haben kann?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Bei Treffer 1, von der Zahnärztin – Ihr Doktortitel und ihr Name stehen da. Ihre Arbeit sind aber Zähne.
