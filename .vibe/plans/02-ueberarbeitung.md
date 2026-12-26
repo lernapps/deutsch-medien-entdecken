@@ -144,12 +144,12 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite quellen/wer umbauen
-- [ ] Quellen: wann, wozu, belege, urteil, vergleichen
-- [ ] Recherchieren: suchen, bibliothek
-- [ ] Mediennutzung: zwecke, medientag (Tag freiwillig, nichts gespeichert, nichts Erkennbares)
-- [ ] Comic: vier Seiten
-- [ ] Hörspiel: mittel, szene
+- [x] Musterseite quellen/wer umbauen
+- [x] Quellen: wann, wozu, belege, urteil, vergleichen
+- [x] Recherchieren: suchen, bibliothek
+- [x] Mediennutzung: zwecke, medientag (Tag freiwillig, nichts gespeichert, nichts Erkennbares)
+- [x] Comic: vier Seiten
+- [x] Hörspiel: mittel, szene
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
