@@ -37,7 +37,7 @@ blocks:
           - text: Die Wörter sagen mehr, die Anzeige steht trotzdem oben
             correct: true
             info: Jonas nennt, was er wissen will. Der erste Platz gehört weiter der Anzeige.
-          - text: Die Suche ist kürzer, darum verschwindet die Anzeige
+          - text: Die Suche ist viel kürzer, darum verschwindet die Anzeige
             correct: false
             info: Sie ist länger, und die Anzeige steht noch da.
           - text: Die Wörter sagen mehr, darum ist jetzt Platz 1 richtig
@@ -57,7 +57,7 @@ blocks:
           **Merke: Such mit dem, was du wissen willst, und lies, bevor du klickst.**
       - type: definition
         term: Suchwörter
-        explanation: Kurze Wörter, die nennen, was du wissen willst, und die du in die Suche tippst.
+        explanation: Wörter, die nennen, was du wissen willst, und die du in die Suche tippst.
   - type: section
     id: pruefen
     title: Jetzt suchst du
@@ -119,7 +119,7 @@ blocks:
           - text: Mehr Treffer helfen nicht, wenn die Schildkröte fehlt
             correct: true
             info: Ohne das Tier kommen Seiten über alle möglichen Tiere.
-          - text: Er hat recht, denn mehr Treffer sind immer besser
+          - text: Er hat recht, denn mehr Treffer sind immer viel besser
             correct: false
             info: Du willst nicht viele Treffer, sondern passende.
           - text: Zwei Wörter sind zu wenig, es müssen ganze Sätze sein
@@ -129,33 +129,33 @@ blocks:
       - type: single-choice
         id: frage-woerter
         text:
-          Du suchst „Fledermaus“ und bekommst sehr viele Seiten. Du willst wissen, wo eine Fledermaus den Winter verbringt. Welche
-          Suche hilft am meisten?
+          Du suchst „Fledermaus“ und bekommst sehr viele Seiten. Du willst wissen, wo eine Fledermaus den Winter verbringt.
+          Welche Suche hilft am meisten?
         options:
-          - text: Fledermaus Tier Natur
+          - text: Fledermaus Tiere der Natur
             correct: false
             info: Diese Wörter sagen nichts über den Winter. Die Suche bleibt weit.
-          - text: Fledermaus Winter Quartier
+          - text: Fledermaus Winter Schlafplatz
             correct: true
             info: Die Wörter nennen genau, was du wissen willst.
-          - text: Fledermaus Winter Futter
+          - text: Fledermaus Futter im Winter
             correct: false
             info: Mit „Futter“ findest du, was Fledermäuse fressen, nicht wo sie den Winter verbringen.
         explanation: Füge das Wort hinzu, das zu deiner Frage gehört.
       - type: multiple-choice
         id: anzeige-zeichen
-        text: Du siehst einen Treffer. Was spricht dafür, dass er dir etwas verkaufen will?
+        text: Über manchem Treffer steht nicht „Anzeige“, und doch will die Seite dir etwas verkaufen. Was spricht dafür?
         options:
-          - text: Über dem Titel steht „Anzeige“.
+          - text: Unter dem Text ist ein Knopf „In den Warenkorb“.
             correct: true
-            info: Dafür hat jemand bezahlt, damit du es zuerst siehst.
-          - text: In der Vorschau steht ein Preis.
+            info: Damit legst du etwas zum Kaufen bereit.
+          - text: "Am Ende steht: „Dieses Futter gibt es bei uns für 4 €.“"
             correct: true
-            info: Ein Preis zeigt, dass es etwas zu kaufen gibt.
-          - text: Der Titel enthält dein Suchwort.
+            info: Die Seite bietet etwas mit Preis an.
+          - text: Der Titel enthält genau dein Suchwort.
             correct: false
             info: Das tun auch Seiten, die nichts verkaufen.
-          - text: Die Seite zeigt viele Bilder.
+          - text: Die Seite nennt, wie viel ein Igel wiegt.
             correct: false
-            info: Bilder haben auch Seiten, die nichts verkaufen.
-        explanation: Achte auf das Wort „Anzeige“ und auf Preise.
+            info: Eine Zahl über ein Tier bietet nichts zum Kaufen an.
+        explanation: "Lies bis zum Ende: Knöpfe zum Kaufen und Preise verraten ein Angebot."

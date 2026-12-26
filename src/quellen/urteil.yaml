@@ -16,23 +16,24 @@ blocks:
     title: Drei gute Antworten, eine schlechte
     blocks:
       - type: example
-        title: Eine Seite über Elefanten (ausgedacht)
+        title: Eine Seite über Igel (ausgedacht)
         blocks:
           - type: text
             text:
-              "Von einer Tierpflegerin bei den Elefanten, Stand: vor 2 Wochen. Sie nennt als Quelle die Infotafel im Zoo.
-              Unter dem Text: „Trink wie ein Elefant! Der Riesentrinkhalm für nur 4,50 €.“ Den verkauft die Seite selbst."
+              "Von einer Tierärztin im Zoo, Stand: vor 2 Wochen. „Igel fressen sich im Herbst Fett für den Winterschlaf
+              an.“ Als Quelle nennt sie ein Buch mit Seite. Unter dem Text: „Unser Igelfutter jetzt für 4 €.“ Das verkauft
+              die Seite selbst."
       - type: single-choice
         id: urteil-raten
-        text: Die Seite will vor allem verkaufen, alles andere stimmt. Was tust du mit ihrem Satz über Elefanten?
+        text: Die Seite will vor allem verkaufen, alles andere stimmt. Was tust du mit ihrem Satz über Igel?
         options:
-          - text: Ich übernehme ihn ungeprüft, denn drei Antworten sind gut
+          - text: Ich übernehme ihn gleich, denn drei Antworten sind gut
             correct: false
             info: Die Seite will Geld verdienen. Das kann eine Angabe schöner machen, als sie ist.
           - text: Ich sehe zuerst an der genannten Stelle nach
             correct: true
             info: Die Seite nennt eine Stelle. Dort kannst du den Satz prüfen.
-          - text: Ich streiche ihn, denn wer verkauft, lügt
+          - text: Ich streiche ihn, denn wer etwas verkauft, der lügt
             correct: false
             info: Eine Seite, die verkauft, kann trotzdem Richtiges schreiben.
         explanation: Eine einzige schlechte Antwort macht eine Seite noch nicht wertlos, aber auch nicht sicher.
@@ -42,7 +43,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Elefanten-Seite hat eine schlechte Antwort und bekommt darum das mittlere Urteil. Es gibt drei Urteile. Schlimm wird es, wenn du eine Angabe gar nicht mehr prüfen kannst, weil weder eine Person noch eine Stelle bekannt ist, oder wenn jemand Geld will und keine Stelle zum Nachsehen nennt.
+          Die Igel-Seite hat eine schlechte Antwort und bekommt darum das mittlere Urteil. Es gibt drei Urteile. Schlimm wird es, wenn du eine Angabe gar nicht mehr prüfen kannst, weil weder eine Person noch eine Stelle bekannt ist, oder wenn jemand Geld will und keine Stelle zum Nachsehen nennt.
 
           **Merke: „Mit Vorsicht“ heißt: Such eine zweite, bessere Quelle, bevor du den Satz übernimmst.**
       - type: table

@@ -34,18 +34,18 @@ blocks:
               BEN (lacht): Nur der Wasserhahn!
       - type: single-choice
         id: klammer
-        text: Was soll die Sprecherin von Mia mit „(flüstert)“ tun?
+        text: Mia soll bei „Hörst du das?“ nicht ängstlich klingen, sondern freudig gespannt. Welche Anweisung passt?
         options:
-          - text: Das Wort „flüstert“ zuerst laut vorlesen
+          - text: (flüstert mit zitternder Stimme)
             correct: false
-            info: Dann hörten alle ein Wort, das nicht zur Figur gehört.
-          - text: Den Satz leise sprechen, ohne die Klammer zu lesen
+            info: Zittern und Flüstern klingen nach Angst.
+          - text: (ruft hell und lachend)
             correct: true
-            info: Die Anweisung sagt, wie der Satz klingen soll.
-          - text: Den Satz weglassen und nur leise atmen
+            info: Eine helle, lachende Stimme klingt nach Freude.
+          - text: (spricht langsam und tief)
             correct: false
-            info: Der Satz hinter der Klammer gehört zur Szene.
-        explanation: Was in der Klammer steht, hört man als Klang, nicht als Wort.
+            info: Langsam und tief klingt ernst, nicht freudig.
+        explanation: Die Klammer sagt, wie ein Satz klingen soll. Mit ihr ändert sich, was die Zuhörer fühlen.
   - type: section
     id: regel
     title: Was in Klammern steht
@@ -101,10 +101,10 @@ blocks:
           - text: Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist
             correct: true
             info: In der Stille fällt ein einzelnes Geräusch besonders auf.
-          - text: Damit man erfährt, wo die Szene spielt, mehr nicht
+          - text: Damit man gleich am Anfang erfährt, an welchem Ort die Szene spielt
             correct: false
             info: Ein Tropfen verrät etwas vom Ort, soll aber vor allem gespannt machen.
-          - text: Weil ein Hörspiel immer so anfangen muss
+          - text: Weil jedes Hörspiel mit genau so einem Geräusch anfangen muss
             correct: false
             info: Es gibt viele Anfänge. Hier soll es unheimlich beginnen.
         explanation: Stille schafft Erwartung.

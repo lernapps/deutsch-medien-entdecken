@@ -43,7 +43,7 @@
 - { id: datum.neu, text: "vor 2 Wochen" }
 - { id: datum.alt, text: "vor 6 Jahren" }
 - { id: datum.neu.1, text: "vor 3 Tagen" }
-- { id: datum.neu.2, text: "letzten Monat" }
+- { id: datum.neu.2, text: "vor 10 Tagen" }
 - { id: datum.alt.1, text: "vor 9 Jahren" }
 - { id: datum.alt.2, text: "vor 4 Jahren" }
 - { id: vage.1, text: "Das hört man oft." }

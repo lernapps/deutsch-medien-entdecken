@@ -25,8 +25,9 @@
         id: i3,
         text: "Mia sucht am Tablet ein Rezept, weil sie heute Pfannkuchen backen will.",
         fach: informieren,
+        auch: lernen,
         hinweis: "Mia braucht etwas zum Backen. Was holt sie sich?",
-        grenzfall: "Mia holt sich eine Auskunft, die sie gleich braucht. Deshalb: sich informieren.",
+        grenzfall: "Beides passt: Mia holt sich eine Auskunft, die sie gleich braucht („sich informieren“), und sie kann dabei auch backen lernen („lernen“).",
       }
     - {
         id: l1,

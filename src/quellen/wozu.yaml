@@ -17,23 +17,23 @@ blocks:
     title: Richtig, und doch
     blocks:
       - type: example
-        title: Eine Seite über Koalas (ausgedacht)
+        title: Eine Seite über Igel (ausgedacht)
         blocks:
           - type: text
             text:
-              "**Schlaf wie ein Koala!** Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Das Koala-Kissen jetzt für 9,99
-              €."
+              "**Schlaf gut wie ein Igel!** Igel halten Winterschlaf und fressen sich im Herbst Fett an. Das Igel-Häuschen
+              für deinen Garten jetzt für 19,99 €."
       - type: single-choice
         id: kissen
-        text: Der Satz über den Schlaf stimmt. Warum steht er auf dieser Seite?
+        text: Der Satz über den Winterschlaf stimmt. Warum steht er auf dieser Seite?
         options:
-          - text: Damit du etwas über Koalas lernst
+          - text: Damit du etwas Neues über Igel lernst
             correct: false
             info: Du lernst zwar etwas, aber die Seite endet mit einem Preis.
-          - text: Damit du Lust bekommst, das Kissen zu kaufen
+          - text: Damit du Lust bekommst, das Häuschen zu kaufen
             correct: true
             info: Überschrift und Preis zeigen, wohin der Satz führen soll.
-          - text: Damit du über die Koalas lachen kannst
+          - text: Damit du über die schlafenden Igel lachen kannst
             correct: false
             info: Hier macht niemand einen Witz. Es gibt ein Angebot mit Preis.
         explanation: Ein richtiger Satz kann im Dienst eines anderen Zwecks stehen.
@@ -43,7 +43,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Koala-Seite zeigt, dass du nicht nur auf die einzelnen Sätze schauen darfst. Frag: **Was soll ich nach dem Lesen wissen, tun oder meinen?** Vier Zwecke kommen oft vor. Wer **informieren** will, schreibt sachlich und nennt keinen Preis. Wer **unterhalten** will, macht Witze oder erzählt etwas Lustiges. Wer **verkaufen** will, zeigt Preise, Knöpfe wie „In den Warenkorb“ oder das Wort „Anzeige“. Wer **überzeugen** will, möchte, dass du seine Meinung teilst, und schreibt „Ich finde“ oder „Alle müssen“. Die Zeichen dafür stehen in der Überschrift, im Text und am Rand.
+          Die Igel-Seite zeigt, dass du nicht nur auf die einzelnen Sätze schauen darfst. Frag: **Was soll ich nach dem Lesen wissen, tun oder meinen?** Vier Zwecke kommen oft vor. Wer **informieren** will, schreibt sachlich und nennt keinen Preis. Wer **unterhalten** will, macht Witze oder erzählt etwas Lustiges. Wer **verkaufen** will, zeigt Preise, Knöpfe wie „In den Warenkorb“ oder das Wort „Anzeige“. Wer **überzeugen** will, möchte, dass du seine Meinung teilst, und schreibt „Ich finde“ oder „Alle müssen“. Die Zeichen dafür stehen in der Überschrift, im Text und am Rand.
 
           **Merke: Der Zweck ist das, was die Seite am Ende von dir will.**
   - type: section

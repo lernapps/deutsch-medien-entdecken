@@ -27,13 +27,13 @@ blocks:
         id: welche-zuerst
         text: Welche Seite ist verlässlicher?
         options:
-          - text: Seite 2, weil sie neuer ist
+          - text: Seite 2, weil sie erst heute geschrieben wurde
             correct: false
             info: Neu hilft wenig, wenn du weder Person noch Stelle prüfen kannst.
           - text: Seite 1, weil du Person und Quelle prüfen kannst
             correct: true
             info: Ihr fehlt nur das Datum, und wie ein Elefant trinkt, ändert sich nicht so schnell.
-          - text: Beide gleich, weil jeder etwas fehlt
+          - text: Beide gleich, weil jeder von ihnen etwas fehlt
             correct: false
             info: Was fehlt, wiegt nicht gleich schwer. Schau, was du noch prüfen kannst.
         explanation:

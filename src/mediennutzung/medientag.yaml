@@ -25,7 +25,7 @@ blocks:
           - - Video, eine halbe Stunde
             - Plätzchen backen lernen
             - gut
-          - - Nachrichten, zehn Minuten
+          - - Sprachnachrichten, zehn Minuten
             - mit Oma reden
             - gut
           - - Spiel, zwei Stunden bis spät
@@ -35,13 +35,13 @@ blocks:
         id: beschreibung
         text: Mia war am Abend müde und gereizt. Was in ihrer Liste hängt vermutlich damit zusammen?
         options:
-          - text: Dass sie überhaupt Medien genutzt hat
+          - text: Dass sie an dem Tag Medien genutzt hat
             correct: false
-            info: Nach dem Video und den Nachrichten ging es ihr gut.
+            info: Nach dem Video und den Sprachnachrichten ging es ihr gut.
           - text: Das lange Spiel, das bis spät dauerte
             correct: true
             info: Bei diesem Eintrag steht, wie es ihr danach ging.
-          - text: Die Nachrichten an ihre Oma
+          - text: Die Sprachnachrichten an ihre Oma
             correct: false
             info: Danach ging es Mia gut.
         explanation: Erst wenn Dauer, Zweck und Befinden nebeneinanderstehen, sieht man so einen Zusammenhang.
@@ -80,13 +80,13 @@ blocks:
         id: mia-vorsatz
         text: Welcher Vorsatz passt zu Mias Tag?
         options:
-          - text: Ich nutze ab morgen gar keine Medien mehr.
+          - text: Ab morgen nutze ich überhaupt keine Medien mehr.
             correct: false
             info: Das Video und die Nachrichten haben Mia gutgetan.
           - text: Beim Spielen nach dem Abendessen stelle ich einen Wecker.
             correct: true
             info: Er setzt genau dort an, wo es Mia nicht gut ging.
-          - text: Ich schaue keine Backvideos mehr an.
+          - text: Ich schaue mir ab morgen keine Backvideos mehr an.
             correct: false
             info: Damit war Mia danach zufrieden.
         explanation: Nachdenken heißt, genau hinzusehen, was guttut und was nicht.
@@ -97,10 +97,10 @@ blocks:
           - text: Am Abend habe ich zwei Stunden gespielt und war danach gereizt.
             correct: true
             info: Dauer, Tätigkeit und Befinden stehen da.
-          - text: Mein Abend war total schlecht und völlig sinnlos.
+          - text: Mein ganzer Abend war total schlecht und völlig sinnlos.
             correct: false
             info: Das ist nur ein Urteil. Was Mia getan hat, fehlt.
-          - text: Ich habe wie immer viel zu lange gespielt.
+          - text: Ich habe wie immer am Abend wieder viel zu lange gespielt.
             correct: false
             info: „Viel zu lange“ bewertet nur. Dauer und Befinden fehlen.
         explanation: Erst beschreiben, dann überlegen, was du ändern willst.

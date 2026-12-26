@@ -39,13 +39,13 @@ blocks:
     text: Ein Kind baut eine Sandburg, eine Welle kommt, die Burg stürzt fast ein, das Kind gräbt schnell einen Graben.
       Wo ist es am spannendsten?
     options:
-      - text: Als das Kind zu bauen beginnt
+      - text: Als das Kind gerade anfängt, die Burg zu bauen
         correct: false
         info: Das ist der Anfang. Da ist noch nichts in Gefahr.
       - text: Als die Welle kommt und die Burg fast einstürzt
         correct: true
         info: Hier steht am meisten auf dem Spiel.
-      - text: Als der Graben fertig ist
+      - text: Als der Graben rund um die Burg fertig ist
         correct: false
         info: Danach löst sich die Spannung schon.
     explanation: Der Höhepunkt ist die spannendste Stelle.

@@ -30,13 +30,13 @@ blocks:
         text: Beide Seiten sind gleich alt und von derselben Person. Welchen Satz würdest du heute ungeprüft aufs Plakat
           schreiben?
         options:
-          - text: Den Satz über die Löwen, denn eine Pflegerin kennt ihn
+          - text: Den Satz über die Löwen, denn eine Pflegerin kennt sich aus
             correct: false
             info: Sie kannte die Zeit von damals. Fütterungszeiten können inzwischen geändert sein.
-          - text: Den Satz über die Spinne, denn an den Beinen ändert sich nichts
+          - text: Den Satz über die Spinne, denn ihre Beine bleiben gleich
             correct: true
             info: Spinnen haben heute so viele Beine wie vor sechs Jahren.
-          - text: Keinen von beiden, denn sechs Jahre sind immer zu alt
+          - text: Keinen von beiden, denn sechs Jahre sind für jede Angabe zu alt
             correct: false
             info: Manches bleibt viel länger richtig als sechs Jahre.
         explanation: Ob ein altes Datum stört, hängt davon ab, was du wissen willst.
@@ -99,13 +99,13 @@ blocks:
           "Ben findet eine Seite von gestern über das schwerste Kaninchen. Sie hat keinen Namen. Er sagt: „Von gestern,
           also stimmt sie.“ Was ist richtig?"
         options:
-          - text: Ben hat recht, denn neu heißt geprüft
+          - text: Ben hat recht, denn was neu ist, wurde auch gerade geprüft
             correct: false
             info: Auch eine neue Seite kann jemand schreiben, der nichts geprüft hat.
           - text: Ben irrt, denn das Datum zeigt nur, wann geschrieben wurde
             correct: true
             info: Wer geschrieben hat, ist damit noch offen.
-          - text: Ben irrt, denn für Kaninchen ist das Datum egal
+          - text: Ben irrt, denn bei Kaninchen spielt das Datum gar keine Rolle
             correct: false
             info: Rekorde ändern sich. Das Datum ist hier gerade wichtig.
         explanation: "Jede Frage beantwortet nur sich selbst: Das Datum ersetzt keinen Namen."

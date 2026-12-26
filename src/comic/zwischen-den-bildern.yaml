@@ -23,12 +23,12 @@ blocks:
           - text: Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt
             correct: true
             info: Das passt zu beiden Bildern.
-          - text: Das Kind hat das Geschenk in den Schrank gelegt und zugemacht
+          - text: Das Kind hat das Geschenk von draußen ins Zimmer mitgebracht
             correct: false
-            info: Dann müsste das Bild mit dem Geschenk zuerst kommen.
-          - text: Jemand hat dem Kind gesagt, dass der Schrank ganz leer ist
+            info: Dann spielte der Schrank im ersten Bild keine Rolle.
+          - text: Das Kind hat die Schranktür abgeschlossen und ist gegangen
             correct: false
-            info: Dann hätte das Kind im zweiten Bild kein Geschenk.
+            info: Dann wäre es im zweiten Bild nicht mehr mit einem Geschenk zu sehen.
         explanation: Kein Bild zeigt das Öffnen, und doch weißt du es.
   - type: section
     id: regel
@@ -108,13 +108,13 @@ blocks:
           Ein dickes Comicbuch für Kinder erzählt von einem Umzug, von Heimweh und neuen Freunden. Am Ende ist die Geschichte
           zu Ende. Ist das eine Graphic Novel?
         options:
-          - text: Ja, denn es ist ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte.
+          - text: Ja, ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte
             correct: true
             info: Das passt zur Beschreibung einer Graphic Novel.
-          - text: Nein, denn Graphic Novels sind nur für Erwachsene.
+          - text: Nein, denn Graphic Novels sind nur Bücher für Erwachsene
             correct: false
             info: Es kommt auf Buchform und Geschichte an, nicht auf das Alter.
-          - text: Nein, denn Graphic Novels haben keine Sprechblasen.
+          - text: Nein, denn Graphic Novels kommen ganz ohne Sprechblasen aus
             correct: false
             info: Auch Graphic Novels arbeiten mit Sprechblasen.
         explanation: Comics als Buch mit abgeschlossener, vielschichtiger Geschichte nennt man Graphic Novel.
@@ -127,7 +127,7 @@ blocks:
 
           **Panel 2:** Ein Koala schläft im Baum. Kasten: „Der Koala schläft immer noch.“
 
-          **Panel 3:** Der Koala sitzt mit großen Augen im Gras. Kasten: „Jetzt ist er aufgewacht.“
+          **Panel 3:** Der Koala sitzt mit großen Augen im Gras. Kasten: „Der Koala ist vom Baum gerutscht und sitzt im Gras.“
 
           Antworte Lea: Warum langweilt der Streifen? Schreib dann neue Texte für die Panels, die etwas ändern.
         points:

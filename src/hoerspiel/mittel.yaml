@@ -91,7 +91,7 @@ blocks:
           In einer Szene ist plötzlich alles still, nur eine Uhr tickt. Statt der Stille spielt jetzt laute, fröhliche
           Musik. Was passiert mit der Spannung?
         options:
-          - text: Sie steigt, weil mehr zu hören ist.
+          - text: Sie steigt, weil jetzt viel mehr zu hören ist als vorher.
             correct: false
             info: Mehr Klang ist nicht mehr Spannung. Es kommt auf die Stimmung an.
           - text: Sie sinkt, weil die Musik Entwarnung klingen lässt.

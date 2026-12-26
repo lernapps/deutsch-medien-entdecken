@@ -30,7 +30,7 @@ blocks:
           - text: Weil das Bild das Gegenteil von dem zeigt, was da steht
             correct: true
             info: Umgefallene Bücher und „bestens“ passen nicht zusammen.
-          - text: Weil der Satz in Panel B lauter gemeint ist
+          - text: Weil der Satz in Panel B viel lauter gesprochen wird
             correct: false
             info: Am Satz selbst ist nichts anders geschrieben.
           - text: Weil Panel B den Satz nur ein zweites Mal erklärt

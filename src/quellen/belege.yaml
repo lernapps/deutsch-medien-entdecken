@@ -29,7 +29,7 @@ blocks:
         id: nachpruefen
         text: "Eine Besucherin fragt: „Stimmt das wirklich?“ Bei welchem Plakat kannst du ihr zeigen, wie sie es selbst prüft?"
         options:
-          - text: Bei Plakat 1, denn Fachleute wissen Bescheid
+          - text: Bei Plakat 1, denn Fachleute wissen darüber gut Bescheid
             correct: false
             info: Welche Fachleute? Die Besucherin kann niemanden fragen und nirgends nachlesen.
           - text: Bei Plakat 2, denn dort steht, wo man nachlesen kann

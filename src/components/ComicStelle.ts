@@ -20,6 +20,8 @@ export interface Bild {
   text: string;
   alt: string;
   grund: string;
+  /** Der Text wird gesprochen: Sprechblase statt Erzählkasten. */
+  gesprochen?: boolean | undefined;
 }
 export interface Luecke {
   /** @verbatim */
