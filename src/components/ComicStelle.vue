@@ -20,6 +20,7 @@ const props = defineProps<{
     text: string;
     alt: string;
     grund: string;
+    gesprochen?: boolean;
   }[];
   luecken: {
     /** @verbatim */
