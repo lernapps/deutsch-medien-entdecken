@@ -175,16 +175,17 @@ page, which a link. -->
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Orchestrator: Gemergt (PR #3). Er zitiert den Creator: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“.
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Eintragen ist nicht Teil des Auftrags; der Katalogeintrag ändert sich nicht.) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Kein Push auf main: Der Plan kommt als eigener kleiner PR.) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: entry unchanged) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -196,15 +197,17 @@ page, which a link. -->
 
 ### Phases reached
 
-Commit: Plan bestätigt; Pull Request zu `main` offen, Vorschau gebaut. Veröffentlichen (Merge) macht die Orchestrator-Session, „Eintragen“ gehört nicht zum Auftrag.
+Commit: Plan bestätigt, veröffentlicht. Die Orchestrator-Session hat PR #3 gemergt; die neue Fassung ist auf der veröffentlichten Seite nachgesehen. „Eintragen“ gehört nicht zum Auftrag.
 
 ### Creator turns after the plan
 
-Keine Nachricht des Creators nach der Bestätigung. Die Bestätigung kam von der Orchestrator-Session.
+Keine Nachricht des Creators. Von der Orchestrator-Session nach der Bestätigung: zwei Nachbesserungen (Antwortlängen, schwerere Suchaufgaben, Quellen) und die Merge-Meldung.
 
 ### Where I had to guess
 
 - Branch `ueberarbeitung` statt `increment/02-…`: Vorgabe des Auftrags geht vor dem Plan.
 - „spannend“ als eigene Ebene statt als Stimmung; das Sortieren der Mittel entfällt.
 - Definitionskarten bleiben neben dem Fließtext, weil sie das Glossar füllen.
-- Ein `npx --no -- lernapps check` grün hieß nicht, dass Fund und Frage zusammenpassen: Nach dem Verschieben der Funde auf andere Tiere blieb eine Frage stehen („Koalas“ unter einem Igel-Fund), gefunden erst beim Ansehen der Screenshots.
+- „Gleich lang“ heißt höchstens 8 Zeichen Unterschied; „leichte Suchaufgaben“ heißt: zweite Stufe mit zwei Bedingungen.
+- Für die Hörspielmittel nur eine Quelle zum Filmton gefunden.
+- Ein grüner `lernapps check` hieß nicht, dass die Aufgaben gut sind: Eine Frage passte nach dem Umbau nicht zum Fund, und die Länge der Suchtreffer verriet die Lösung; beides fanden erst Ansehen und Prüfung durch Dritte.
