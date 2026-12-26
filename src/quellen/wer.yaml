@@ -7,8 +7,7 @@ scope: |
   Die Seite zeigt, wie man bei einer Internetseite fragt, wer dahintersteht: die Autorzeile nennt, wer geschrieben hat; das Impressum nennt, wer für die Seite verantwortlich ist, mit Name und Anschrift. Fachbezug heißt: Die Person hat durch Beruf oder Aufgabe mit dem Thema zu tun. In einem Netzwerk steht beim Profil, wer schreibt; das Impressum nennt nur den Betreiber. Fehlt jeder Name, ist die Quelle „unbekannt“.
 blocks:
   - type: text
-    text:
-      "Deine Suche hat passende Treffer gebracht. Passend heißt aber noch nicht richtig: Über Koalas schreiben viele,
+    text: "Deine Suche hat passende Treffer gebracht. Passend heißt aber noch nicht richtig: Über Tiere schreiben viele,
       auch Leute, die selbst wenig darüber wissen. Wie bei einem Tipp für deinen Hamster, den dir jemand im Chat schickt,
       lohnt sich vor dem Glauben die erste Frage: **Wer** sagt das?"
   - type: section
@@ -16,15 +15,15 @@ blocks:
     title: Dreimal „Dr.“
     blocks:
       - type: example
-        title: Drei Treffer zum Koalaschlaf (ausgedacht)
+        title: Drei Treffer zum Winterschlaf des Igels (ausgedacht)
         blocks:
           - type: text
             text: |
-              **Treffer 1:** „So schläft der Koala“, von Dr. Jana Lorenz, Zahnärztin.
+              **Treffer 1:** „So schläft der Igel“, von Dr. Jana Lorenz, Zahnärztin.
 
-              **Treffer 2:** „Koalas im Baum“, von Dr. Timo Weiß, Tierarzt im Zoo Musterstadt.
+              **Treffer 2:** „Igel im Winter“, von Dr. Timo Weiß, Tierarzt in der Igelstation Musterstadt.
 
-              **Treffer 3:** „Koala-Liebe“, Beitrag vom Profil „Dr_Koala“ mit 5000 Freunden.
+              **Treffer 3:** „Igel-Liebe“, Beitrag vom Profil „Dr_Igel“ mit 5000 Freunden.
       - type: single-choice
         id: wem-zuerst
         text:
@@ -34,9 +33,9 @@ blocks:
           - text: Bei Treffer 1, von der Zahnärztin
             correct: false
             info: Ihr Doktortitel und ihr Name stehen da. Ihre Arbeit sind aber Zähne.
-          - text: Bei Treffer 2, vom Tierarzt im Zoo
+          - text: Bei Treffer 2, vom Tierarzt der Igelstation
             correct: true
-            info: Er nennt seinen Namen, und seine Arbeit sind Tiere im Zoo.
+            info: Er nennt seinen Namen, und seine Arbeit sind Igel.
           - text: Bei Treffer 3, mit den vielen Freunden
             correct: false
             info: Einen Profilnamen kann sich jeder aussuchen. Freunde zeigen nicht, was jemand gelernt hat.
@@ -47,9 +46,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die drei Treffer zeigen, dass ein „Dr.“ wenig verrät. Frag deshalb zweierlei. Erstens: **Gibt es einen Namen?** Er steht oft in der **Autorzeile** über dem Text, meist mit dem Beruf. Fehlt sie, hilft das **Impressum**, das oft ganz unten steht oder dort verlinkt ist. Zweitens: **Hat diese Person mit meinem Thema zu tun?** Das nennt man Fachbezug. Er hängt an der Frage: Die Zahnärztin hat ihn für Zähne, nicht für den Schlaf von Koalas.
+          Die drei Treffer zeigen, dass ein „Dr.“ wenig verrät. Frag deshalb zweierlei. Erstens: **Gibt es einen Namen?** Er steht oft in der **Autorzeile** über dem Text, meist mit dem Beruf. Fehlt sie, hilft das **Impressum**, das oft ganz unten steht oder dort verlinkt ist. Zweitens: **Hat diese Person mit meinem Thema zu tun?** Das nennt man Fachbezug. Er hängt an der Frage: Die Zahnärztin hat ihn für Zähne, nicht für den Winterschlaf der Igel.
 
-          In einem **Netzwerk** schreiben viele Menschen kurze **Beiträge**. Wer schreibt, steht beim **Profil** (der Visitenkarte). Das Impressum eines Netzwerks nennt nur die Firma, die das Netzwerk betreibt. Viele Firmen haben „GmbH“ im Namen. Findest du nirgends einen Namen, sondern nur einen Profilnamen wie „tierfan_77“, ist die Quelle **unbekannt**.
+          In einem **Netzwerk** schreiben viele Menschen kurze **Beiträge**. Wer schreibt, steht beim **Profil** (der Visitenkarte). Das Impressum eines Netzwerks nennt nur die Firma, die das Netzwerk betreibt. „GmbH“ im Namen zeigt so eine Firma an. Findest du nirgends einen Namen, sondern nur einen Profilnamen wie „tierfan_77“, ist die Quelle **unbekannt**.
 
           **Merke: Frag nach dem Namen und danach, was die Person mit deinem Thema zu tun hat.**
       - type: definition

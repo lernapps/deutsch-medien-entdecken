@@ -37,7 +37,7 @@
       }
     - {
         id: l2,
-        text: "Lea schaut ein Erklärvideo, weil sie die Hausaufgabe nicht versteht.",
+        text: "Lea schaut ein Erklärvideo, weil sie das Bruchrechnen endlich verstehen will.",
         fach: lernen,
         hinweis: "Warum schaut Lea das Video?",
       }
@@ -124,7 +124,7 @@
         id: h7,
         text: "Eine langsame Geige, dazu leises Schluchzen.",
         fach: traurig,
-        hinweis: "Welches Gefühl gehört zum Weinen?",
+        hinweis: "Klingt das leicht und hell oder schwer und langsam?",
       }
     - {
         id: h8,

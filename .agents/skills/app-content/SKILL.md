@@ -99,6 +99,11 @@ Sachangaben, geprüft am 24.12.2026 (Texte in Funden und offenen Aufgaben sind a
   https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/der-igel-im-portraet
 - Kaninchen-, Zoo- und Tierparkangaben sind erfunden (Tierpark Musterstadt), so auch alle Namen und Bücher.
 
+Ohne Fachquelle (ungeprüft, eigene Einteilung nach der Karte): die fünf Zwecke der Mediennutzung, die vier Mittel des
+Hörspiels, „Regieanweisung“.
+
+Offene Aufgaben nehmen keine Themen aus `quellenthemen.yaml`, und die Funde auch nicht.
+
 Comic-Begriffe:
 
 - Panel, Soundwords/Lautmalerei, Sprech- und Denkblasen, Speedlines/Bewegungslinien: Fachbegriffe zur Analyse von
@@ -110,7 +115,6 @@ Comic-Begriffe:
   https://www.duden.de/rechtschreibung/Graphic_Novel
 - „Gedankenblase“ heißt in den Quellen „Denkblase“; die App nennt beide. Nachtgeräusche (Grillen, Eule) sind
   Allgemeinwissen.
-- „Comicheft“ ist Alltagssprache (Comic als Heft), ohne Fachquelle.
 
 Impressum: § 5 DDG (IHK-Merkblätter). Übrige Sachsätze sind allgemein bekannt oder erfunden (Musterstadt).
 

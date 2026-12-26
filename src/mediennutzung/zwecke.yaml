@@ -110,18 +110,16 @@ blocks:
         explanation: Ein Spiel kann neben dem Spaß noch etwas anderes leisten.
       - type: single-choice
         id: zwei-zwecke
-        text: Ole kocht mit seinem Papa nach einem Rezeptvideo und hat dabei viel Spaß. Welche Zwecke hat das Video?
+        text: Ole kocht mit seinem Papa nach einem Rezeptvideo. Der Koch im Video macht dabei Witze, über die Ole lacht.
+          Wozu nutzt Ole das Video?
         options:
-          - text: Nur sich unterhalten, weil Ole Spaß hat
+          - text: Kontakt halten und sich informieren
             correct: false
-            info: Ole braucht das Video auch, um zu erfahren, was zu tun ist.
-          - text: Nur sich informieren, weil ein Rezept darin steht
-            correct: false
-            info: Spaß hat Ole auch. Das ist ein zweiter Zweck.
+            info: Mit dem Koch hat Ole keinen Kontakt, der Papa steht neben ihm.
           - text: Sich informieren und sich unterhalten
             correct: true
-            info: Das Video sagt, was zu tun ist, und macht Spaß.
-          - text: Kontakt halten, weil der Papa dabei ist
+            info: Das Video sagt, was zu tun ist, und bringt ihn zum Lachen.
+          - text: Etwas gestalten und sich unterhalten
             correct: false
-            info: Der Papa steht neben Ole. Das Video verbindet sie nicht über die Ferne.
+            info: Ole kocht zwar selbst, aber am Video gestaltet er nichts.
         explanation: Eine Sache kann mehr als einen Zweck haben.

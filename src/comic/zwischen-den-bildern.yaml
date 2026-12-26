@@ -36,7 +36,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Zwischen den Schrank-Bildern hast du das Öffnen selbst dazugedacht. Ein Comic zeigt nur einzelne Augenblicke, den Weg dazwischen füllst du. Darum zählt die **Reihenfolge**: Vertauschst du zwei Panels, erzählt die Seite etwas anderes. Und darum muss die Lücke klein genug sein, dass man sie füllen kann, und groß genug, dass es nicht langweilig wird. Eine kurze Reihe weniger Panels heißt **Comicstreifen** (Comicstrip). Ein Comic als Buch mit abgeschlossener, vielschichtiger Geschichte heißt **Graphic Novel**. Das sagt nichts darüber, wie alt die Leser sind.
+          Zwischen den Schrank-Bildern hast du das Öffnen selbst dazugedacht. Ein Comic zeigt nur einzelne Augenblicke, den Weg dazwischen füllst du. Darum zählt die **Reihenfolge**: Vertauschst du zwei Panels, erzählt die Seite etwas anderes. Und darum muss die Lücke klein genug sein, dass man sie füllen kann, und groß genug, dass es nicht langweilig wird. Eine kurze Reihe weniger Panels heißt **Comicstreifen** (Comicstrip). Ein Comic als Buch mit abgeschlossener, vielschichtiger Geschichte (es geht um mehrere Dinge zugleich, etwa Heimweh und Freundschaft) heißt **Graphic Novel**. Das sagt nichts darüber, wie alt die Leser sind.
 
           **Merke: Ein Comic erzählt auch mit dem, was er weglässt.**
       - type: definition
@@ -105,19 +105,19 @@ blocks:
       - type: single-choice
         id: welches-ist-gn
         text:
-          Ein dickes Comicbuch für Kinder erzählt von einem Umzug, von Heimweh und neuen Freunden. Am Ende ist die Geschichte
-          zu Ende. Ist das eine Graphic Novel?
+          Ein dickes Buch erzählt in Panels von einem Umzug, von Heimweh und neuen Freunden. Was spricht dafür, es Graphic
+          Novel zu nennen?
         options:
-          - text: Ja, ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte
+          - text: Es hat Panels, zwischen denen man sich etwas dazudenken muss
+            correct: false
+            info: Das gilt auch für einen kurzen Comicstreifen.
+          - text: Es ist ein Buch, und darin wird mehr als ein Witz zu Ende erzählt
             correct: true
-            info: Das passt zur Beschreibung einer Graphic Novel.
-          - text: Nein, denn Graphic Novels sind nur Bücher für Erwachsene
+            info: Buchform und eine abgeschlossene Geschichte über mehrere Dinge.
+          - text: Es handelt von ernsten Dingen, die nur Erwachsene verstehen
             correct: false
-            info: Es kommt auf Buchform und Geschichte an, nicht auf das Alter.
-          - text: Nein, denn Graphic Novels kommen ganz ohne Sprechblasen aus
-            correct: false
-            info: Auch Graphic Novels arbeiten mit Sprechblasen.
-        explanation: Comics als Buch mit abgeschlossener, vielschichtiger Geschichte nennt man Graphic Novel.
+            info: Auf das Alter der Leser kommt es nicht an.
+        explanation: Ein Streifen ist eine kurze Reihe, eine Graphic Novel ein Buch mit einer langen, abgeschlossenen Geschichte.
       - type: open-task
         id: eigener-streifen
         task: |
@@ -142,6 +142,7 @@ blocks:
           - text: Die Leser können sich noch denken, was zwischen dem Baum und dem Gras passiert ist.
             source: /comic/zwischen-den-bildern/#regel
         solution:
-          "Lea, deine Kästen sagen nur, was man sowieso sieht. In Panel 1 könnte eine Sprechblase sagen: „Ich bin
-          hellwach!“, während der Koala schläft. In Panel 2 wird nur noch ein Auge zugemacht, ohne Text. In Panel 3 steht
-          groß „PLUMPS!“, und Bewegungslinien zeigen den Fall. Dass er vom Baum gerutscht ist, denkt sich jeder selbst."
+          "Lea, deine Kästen sagen nur, was man sowieso sieht. Schreib in Panel 1 in eine Sprechblase: „Ich bin hellwach!“,
+          während man ihn schlafen sieht. In Panel 2 reicht ein Kasten „Zwei Sekunden später“ und eine Blase mit „Chrrr“.
+          In Panel 3 steht groß „PLUMPS!“, und er sagt: „Das war Absicht.“ Dass er vom Baum gerutscht ist, denkt sich jeder
+          selbst."

@@ -7,9 +7,10 @@ scope: |
   Die Seite zeigt vier Mittel des Hörspiels: die Stimme (laut, leise, schnell, langsam, zitternd), Geräusche, Musik und Stille. Sie erzeugen eine Stimmung, zum Beispiel unheimlich, fröhlich oder traurig. Spannung ist davon getrennt: das Warten darauf, was kommt. Ton hört man auf der Seite nicht; die Klänge stehen als Beschreibung da.
 blocks:
   - type: text
-    text: "Comics erzählen mit Bild und Text. Für Besucher der Ausstellung soll es auch eine Hörstation geben, an der
-      man die Augen schließen kann. Dort gibt es kein Bild: Alles muss über das Ohr ankommen. Du liest hier, was
-      man hören würde, und stellst es dir vor."
+    text:
+      "Comics erzählen mit Bild und Text. Für Besucher der Ausstellung soll es auch eine Hörstation geben, an der man
+      die Augen schließen kann. Dort gibt es kein Bild: Alles muss über das Ohr ankommen. Du liest hier, was man hören
+      würde, und stellst es dir vor."
   - type: section
     id: einstieg
     title: Derselbe Satz
@@ -42,7 +43,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          In den Hörproben haben sich drei Dinge geändert: die **Stimme** (flüstern oder lachen), das **Geräusch** (Knarren) und die **Musik** (Flöte). Dazu kommt als viertes Mittel die **Stille**: Plötzlich nichts ist auch etwas zu hören. Zusammen bringen sie eine **Stimmung**, zum Beispiel unheimlich, fröhlich oder traurig.
+          In den Hörproben haben sich drei Dinge geändert: die **Stimme** (flüstern oder lachen), das **Geräusch** (Knarren) und die **Musik** (Flöte). Dazu kommt als viertes Mittel die **Stille**: Plötzlich nichts ist auch etwas zu hören. Geräusche verraten außerdem, wo und wann etwas spielt: Grillen klingen nach Nacht. Zusammen bringen die vier Mittel eine **Stimmung**, zum Beispiel unheimlich, fröhlich oder traurig.
 
           **Spannung** ist etwas anderes: Du wartest darauf, was kommt. Sie kann zu jeder Stimmung dazukommen, etwa beim unheimlichen Knarren oder wenn jemand langsam ein Geschenk auspackt, das ihm Freude macht.
 
@@ -88,19 +89,19 @@ blocks:
       - type: single-choice
         id: mittel-arten
         text:
-          In einer Szene ist plötzlich alles still, nur eine Uhr tickt. Statt der Stille spielt jetzt laute, fröhliche
-          Musik. Was passiert mit der Spannung?
+          "Eine Szene: Alles ist still, nur eine Uhr tickt, und man wartet, wer kommt. Stell dir die Stelle anders vor:
+          Statt der Stille läuft die ganze Zeit laute, fröhliche Musik. Was passiert mit der Spannung?"
         options:
-          - text: Sie steigt, weil jetzt viel mehr zu hören ist als vorher.
+          - text: Sie steigt, weil jetzt viel mehr zu hören ist als vorher
             correct: false
-            info: Mehr Klang ist nicht mehr Spannung. Es kommt auf die Stimmung an.
-          - text: Sie sinkt, weil die Musik Entwarnung klingen lässt.
+            info: Mehr Klang heißt nicht, dass man gespannter wartet.
+          - text: Sie sinkt, weil man nicht mehr lauscht, was gleich kommt
             correct: true
-            info: Fröhliche Musik passt nicht zu Gefahr. Das Warten ist vorbei.
-          - text: Sie bleibt gleich, weil die Wörter dieselben sind.
+            info: Die Stille hat das Warten getragen. Die Musik füllt sie.
+          - text: Sie bleibt gleich, weil die Uhr und die Wörter dieselben sind
             correct: false
             info: Musik und Stille wirken auch ohne neue Wörter.
-        explanation: Stille und Musik ändern die Stimmung, ohne dass ein Wort fällt.
+        explanation: Spannung lebt vom Warten. Stille lässt lauschen, laute Musik nimmt das weg.
       - type: single-choice
         id: gleicher-satz
         text: Der Satz „Du bist wieder da!“ soll erschrocken klingen. Wie spricht man ihn am besten?
@@ -117,8 +118,7 @@ blocks:
         explanation: Die Stimme macht den Satz zu einem Gefühl.
       - type: single-choice
         id: spannung-stimmung
-        text: Eine Uhr tickt, Papier raschelt ganz langsam, dann jubelt eine Stimme und fröhliche Musik beginnt. Was
-          stimmt?
+        text: Eine Uhr tickt, Papier raschelt ganz langsam, dann jubelt eine Stimme und fröhliche Musik beginnt. Was stimmt?
         options:
           - text: Erst ist es spannend, dann fröhlich
             correct: true

@@ -96,14 +96,14 @@ blocks:
     blocks:
       - type: single-choice
         id: tropfen
-        text: Warum beginnt die Szene mit Stille und einem einzelnen Tropfen?
+        text: Warum beginnt die Szene „Nachts in der Ausstellung“ von oben mit Stille und einem einzelnen Tropfen?
         options:
           - text: Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist
             correct: true
             info: In der Stille fällt ein einzelnes Geräusch besonders auf.
-          - text: Damit man gleich am Anfang erfährt, an welchem Ort die Szene spielt
+          - text: Damit die Zuhörenden gleich am Anfang wissen, wie die Szene ausgeht
             correct: false
-            info: Ein Tropfen verrät etwas vom Ort, soll aber vor allem gespannt machen.
+            info: Ein Tropfen verrät noch nicht, was am Ende passiert.
           - text: Weil jedes Hörspiel mit genau so einem Geräusch anfangen muss
             correct: false
             info: Es gibt viele Anfänge. Hier soll es unheimlich beginnen.
@@ -128,8 +128,8 @@ blocks:
       - type: single-choice
         id: aufloesung
         text:
-          Stell dir vor, am Ende wird die fröhliche Flöte gestrichen. Nur der Schalter klickt, die tiefe Musik spielt
-          weiter. Wie wirkt der Schluss?
+          Stell dir vor, am Ende von „Nachts in der Ausstellung“ wird die fröhliche Flöte gestrichen. Nur der Schalter
+          klickt, die tiefe Musik spielt weiter. Wie wirkt der Schluss?
         options:
           - text: Noch immer unheimlich, obwohl Ben lacht.
             correct: true
@@ -148,31 +148,34 @@ blocks:
       - type: open-task
         id: eigene-szene
         task: |
-          Die Regie der Hörstation schreibt: „Die Zuhörer sollen erst Angst bekommen und am Ende erleichtert lachen. Schreib uns die Regieanweisungen dazu!“
+          Die Regie der Hörstation schreibt: „Wir nehmen dieselben vier Sätze zweimal auf. Einmal sollen die Zuhörer Angst bekommen, einmal sollen sie sich riesig auf etwas freuen. Schreib uns für beide Fassungen die Regieanweisungen!“
 
-          BEN: Hast du das gehört?
+          MIA: Hörst du das?
 
-          MIA: Ja. Hinter der Vitrine.
+          BEN: Es kommt aus dem Karton.
 
-          BEN: Da bewegt sich was.
+          MIA: Er wackelt.
 
-          MIA: Ach! Es ist nur der Hausmeister.
+          BEN: Ich mache ihn auf.
 
-          Schreib die Szene mit Anweisungen ab. Erkläre dann in zwei Sätzen deine Wahl.
+          Schreib beide Fassungen mit Anweisungen. Erkläre dann in zwei Sätzen, warum sie verschieden wirken.
         points:
-          - text: Vor dem Satz über den Hausmeister steht ein Geräusch oder eine Stille, die auf etwas warten lässt.
+          - text:
+              In der Angst-Fassung sprechen Mia und Ben leise, zitternd oder flüsternd, und die Geräusche oder Musik klingen
+              dunkel.
             source: /hoerspiel/mittel/#regel
-          - text: Ben oder Mia sprechen am Anfang leise, zitternd oder flüsternd, weil das unheimlich wirkt.
+          - text: In der Freude-Fassung sprechen sie hell, schnell oder lachend, und die Geräusche oder Musik klingen leicht.
             source: /hoerspiel/mittel/#regel
-          - text: Beim Hausmeister ändert sich etwas hörbar, etwa lachende Stimme oder helle Musik, damit man erleichtert ist.
-            source: /hoerspiel/szene/#regel
-          - text: Ich habe für zwei Anweisungen gesagt, welche Stimmung sie erzeugen.
+          - text: In beiden Fassungen steht vor dem Öffnen etwas, das warten lässt, etwa eine Stille oder ein Trommeln.
+            source: /hoerspiel/mittel/#regel
+          - text: Ich habe erklärt, dass die Wörter gleich sind und erst Stimme, Geräusch, Musik oder Stille die Stimmung machen.
             source: /hoerspiel/szene/#regel
         solution:
-          "(Stille. Dann ein Kratzen.) BEN (flüstert): Hast du das gehört? MIA (zitternd): Ja. Hinter der Vitrine.
-          (Ein Poltern. Die Musik bricht ab.) BEN (schnell): Da bewegt sich was. (Licht an, ein Schalter klickt.) MIA (lacht):
-          Ach! Es ist nur der Hausmeister. (Eine fröhliche Flöte.) Das Flüstern und die Stille lassen Angst entstehen. Die
-          Flöte und das Lachen zeigen, dass die Gefahr vorbei ist."
+          "Angst: (Dunkler, tiefer Ton.) MIA (flüstert): Hörst du das? BEN (zittert): Es kommt aus dem Karton. (Ein
+          Kratzen.) MIA (ganz leise): Er wackelt. (Stille.) BEN (stockt): Ich mache ihn auf. Freude: (Eine helle Flöte.)
+          MIA (lacht): Hörst du das? BEN (schnell, hell): Es kommt aus dem Karton. (Ein fröhliches Fiepen.) MIA (jubelt):
+          Er wackelt. (Ein Trommelwirbel.) BEN (lacht): Ich mache ihn auf. Die Wörter sind gleich. Erst die Stimmen und Klänge
+          sagen, ob man sich fürchtet oder freut."
       - type: text
         text:
           "Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: Du hast gesucht, geprüft und selbst

@@ -224,33 +224,34 @@ blocks:
       - type: open-task
         id: urteil-begruenden
         task: |
-          Lea schickt dir eine Seite und schreibt: „Das nehmen wir so aufs Plakat, oder? Ist ja von einem Tierpfleger und mit Wiegeliste!“
+          Lea schickt dir eine Seite und schreibt: „Das nehmen wir so aufs Plakat, oder? Ist ja von einer Tierpflegerin und mit Liste!“
 
-          **Wie schwer ist unser schwerstes Kaninchen?**
+          **Unsere schnellste Schildkröte**
 
-          Von Paul Brandt, Tierpfleger im Tierpark Musterstadt.
+          Von Yara Lind, Tierpflegerin bei den Schildkröten im Tierpark Musterstadt.
 
-          „Bello wiegt 7 Kilogramm. Er ist unser schwerstes Kaninchen.“
+          „Frida ist unsere schnellste Schildkröte. Für die kleine Rennbahn braucht sie 40 Sekunden.“
 
-          Quelle: Wiegeliste des Tierparks Musterstadt.
+          Quelle: Stoppuhr-Liste des Tierparks Musterstadt.
 
           Antworte Lea in drei bis vier Sätzen: Was ist gut an der Seite, was fehlt, wie lautet dein Urteil, und was macht ihr als Nächstes?
         points:
           - text:
-              Ich habe gesagt, dass Paul Brandt als Tierpfleger im Tierpark Bescheid weiß und dass man in der Wiegeliste
-              nachsehen kann.
+              Ich habe gesagt, dass Yara Lind bei den Schildkröten arbeitet und dass es eine Stoppuhr-Liste zum Nachsehen
+              gibt.
             source: /quellen/wer/#regel
           - text:
-              Ich habe gesagt, dass das Datum fehlt und dass das hier zählt, weil sich ändern kann, welches Kaninchen das
-              schwerste ist und wie viel es wiegt.
+              Ich habe gesagt, dass das Datum fehlt und dass das zählt, weil inzwischen eine andere Schildkröte schneller
+              gewesen sein kann.
             source: /quellen/wann/#regel
           - text:
               "Mein Urteil ist „mit Vorsicht“: nicht „verlässlich“, weil das Datum fehlt, und nicht „nicht verlässlich“,
               weil Name und Beleg da sind."
             source: /quellen/urteil/#regel
-          - text: Ich habe vorgeschlagen, vor dem Plakat die neueste Wiegeliste anzusehen oder im Tierpark nachzufragen.
+          - text: Ich habe vorgeschlagen, vor dem Plakat die neueste Stoppuhr-Liste anzusehen oder im Tierpark nachzufragen.
             source: /quellen/urteil/#regel
         solution:
-          "Warte noch, Lea. Gut ist, dass Paul Brandt als Tierpfleger Bescheid weiß und dass es eine Wiegeliste zum
-          Nachsehen gibt. Aber es steht kein Datum dabei, und welches Kaninchen das schwerste ist, kann sich ändern. Ich
-          urteile „mit Vorsicht“: Wir schauen zuerst in die neueste Wiegeliste oder fragen im Tierpark."
+          "Warte noch, Lea. Gut ist, dass Yara Lind bei den Schildkröten arbeitet und dass es eine Liste zum Nachsehen
+          gibt. Aber es steht kein Datum dabei, und vielleicht ist inzwischen eine andere Schildkröte schneller. Ich urteile
+          „mit Vorsicht“: nicht „verlässlich“, weil das Datum fehlt, aber auch nicht „nicht verlässlich“, weil Name und Beleg
+          da sind. Wir schauen zuerst in die neueste Liste."

@@ -114,18 +114,22 @@ blocks:
         task: |
           Ben schreibt dir:
 
-          „Gestern habe ich erst eine halbe Stunde per Video mit Opa geredet, das war schön. Dann habe ich zwei Stunden ein Rennspiel gespielt. Ich wollte um acht schlafen, es wurde zehn, und heute war ich den ganzen Tag müde. Mama sagt: Tablet ganz weg. Was meinst du?“
+          „Gestern habe ich zwei Stunden mit meiner Cousine per Video zusammen ein Baumhaus gezeichnet. Danach ging es mir super. Später habe ich zehn Minuten im Bett Videos geschaut, in denen Leute erschreckt werden. Dann lag ich lange wach. Mama sagt: Ab jetzt nie länger als eine halbe Stunde ans Tablet. Was meinst du?“
 
           Antworte Ben in drei bis fünf Sätzen. Du musst nichts von dir erzählen. Dein Text bleibt nur auf diesem Gerät, bis du den Tab schließt.
         points:
-          - text: Ich habe gesagt, dass der Videoanruf mit Opa Kontakt war und Ben gutgetan hat.
+          - text:
+              Ich habe gesagt, dass das lange Zeichnen Ben gutgetan hat, weil er dabei etwas gestaltet und Kontakt zu seiner
+              Cousine hatte.
             source: /mediennutzung/zwecke/#regel
-          - text: Ich habe gesagt, dass wahrscheinlich das lange Spielen bis spät Ben müde gemacht hat.
+          - text: Ich habe gesagt, dass er wahrscheinlich wegen der kurzen Schreck-Videos im Bett wach lag.
             source: /mediennutzung/medientag/#regel
-          - text: Ich habe erklärt, dass „Tablet ganz weg“ auch den Anruf mit Opa trifft, weil ein Gerät mehrere Zwecke hat.
-            source: /mediennutzung/zwecke/#regel
-          - text: Ich habe Ben einen Vorsatz vorgeschlagen, der beim Spielen ansetzt, zum Beispiel eine feste Zeit zum Aufhören.
+          - text: Ich habe erklärt, dass Mamas Regel das Gute verbietet und die zehn Minuten im Bett trotzdem erlaubt.
             source: /mediennutzung/medientag/#regel
-        solution: Ben, der Anruf mit Opa war Kontakt und hat dir gutgetan. Müde bist du wahrscheinlich, weil du so lange
-          und bis spät gespielt hast. Wenn das Tablet ganz weg ist, fehlt dir auch der Anruf, obwohl er nichts falsch gemacht
-          hat. Stell dir beim Spielen lieber einen Wecker, der um halb acht klingelt.
+          - text: Ich habe einen Vorsatz vorgeschlagen, der bei den Videos im Bett ansetzt.
+            source: /mediennutzung/medientag/#regel
+        solution:
+          "Ben, das lange Zeichnen hat dir gutgetan: Du hast etwas gestaltet und warst mit deiner Cousine zusammen.
+          Wach gelegen hast du wahrscheinlich wegen der Schreck-Videos, obwohl sie nur kurz liefen. Mamas Regel würde das
+          Zeichnen verbieten und die Videos im Bett trotzdem erlauben. Schlag ihr lieber vor, dass das Tablet beim Schlafengehen
+          draußen bleibt."

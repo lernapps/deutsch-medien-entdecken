@@ -24,7 +24,7 @@ blocks:
             text: |
               **Seite 1**, Stand: vor 6 Jahren, von einer Tierpflegerin: „Die Löwen im Zoo Musterstadt werden um 15 Uhr gefüttert.“
 
-              **Seite 2**, Stand: vor 6 Jahren, von derselben Tierpflegerin: „Eine Spinne hat acht Beine.“
+              **Seite 2**, Stand: vor 6 Jahren, von derselben Tierpflegerin: „Ein Vogel hat zwei Flügel.“
       - type: single-choice
         id: alt-oder-neu
         text: Beide Seiten sind gleich alt und von derselben Person. Welchen Satz würdest du heute ungeprüft aufs Plakat
@@ -33,9 +33,9 @@ blocks:
           - text: Den Satz über die Löwen, denn eine Pflegerin kennt sich aus
             correct: false
             info: Sie kannte die Zeit von damals. Fütterungszeiten können inzwischen geändert sein.
-          - text: Den Satz über die Spinne, denn ihre Beine bleiben gleich
+          - text: Den Satz über den Vogel, denn seine Flügel bleiben gleich
             correct: true
-            info: Spinnen haben heute so viele Beine wie vor sechs Jahren.
+            info: Vögel haben heute so viele Flügel wie vor sechs Jahren.
           - text: Keinen von beiden, denn sechs Jahre sind für jede Angabe zu alt
             correct: false
             info: Manches bleibt viel länger richtig als sechs Jahre.
@@ -46,7 +46,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Beide Sätze sind gleich alt, und doch ist nur bei den Löwen Vorsicht nötig. Öffnungszeiten, Rekorde und die Zahl der Tiere im Gehege ändern sich. Die Zahl der Beine einer Spinne ändert sich nicht. Such deshalb zuerst das Datum, oft in einer Zeile oben oder unten („Stand: …“). Frag dann, ob sich die Antwort auf deine Frage mit der Zeit ändert. Wenn ja, muss die Seite neu sein. Fehlt das Datum ganz, weißt du nicht, wie alt die Angabe ist, und bleibst vorsichtig.
+          Beide Sätze sind gleich alt, und doch ist nur bei den Löwen Vorsicht nötig. Öffnungszeiten, Rekorde und die Zahl der Tiere im Gehege ändern sich. Die Zahl der Flügel eines Vogels ändert sich nicht. Such deshalb zuerst das Datum, oft in einer Zeile oben oder unten („Stand: …“). Frag dann, ob sich die Antwort auf deine Frage mit der Zeit ändert. Wenn ja, muss die Seite neu sein. Fehlt das Datum ganz, weißt du nicht, wie alt die Angabe ist, und bleibst vorsichtig.
 
           **Merke: Alt stört nur, wenn sich die Antwort mit der Zeit ändert.**
   - type: section
@@ -93,22 +93,6 @@ blocks:
     id: uebung
     title: Begründe
     blocks:
-      - type: single-choice
-        id: gestern
-        text:
-          "Ben findet eine Seite von gestern über das schwerste Kaninchen. Sie hat keinen Namen. Er sagt: „Von gestern,
-          also stimmt sie.“ Was ist richtig?"
-        options:
-          - text: Ben hat recht, denn was neu ist, wurde auch gerade geprüft
-            correct: false
-            info: Auch eine neue Seite kann jemand schreiben, der nichts geprüft hat.
-          - text: Ben irrt, denn das Datum zeigt nur, wann geschrieben wurde
-            correct: true
-            info: Wer geschrieben hat, ist damit noch offen.
-          - text: Ben irrt, denn bei Kaninchen spielt das Datum gar keine Rolle
-            correct: false
-            info: Rekorde ändern sich. Das Datum ist hier gerade wichtig.
-        explanation: "Jede Frage beantwortet nur sich selbst: Das Datum ersetzt keinen Namen."
       - type: multiple-choice
         id: aendert-sich
         text: Bei welchen Suchfragen ist das Datum wichtig?
@@ -116,7 +100,7 @@ blocks:
           - text: Wie viele Tiger leben gerade im Zoo Musterstadt?
             correct: true
             info: Tiere kommen und gehen. Die Zahl ändert sich.
-          - text: Wie viele Flügel hat ein Vogel?
+          - text: Wie viele Ohren hat ein Hase?
             correct: false
             info: Das bleibt gleich.
           - text: Welches Tier ist der neueste Rekordhalter im Tierpark?
@@ -133,3 +117,19 @@ blocks:
         explanation:
           Gewichtsrekorde ändern sich. Ohne Datum weißt du nicht, ob die Zahl noch gilt, auch wenn sie glaubwürdig
           klingt.
+      - type: single-choice
+        id: gestern
+        text:
+          "Ben findet eine Seite von gestern über das schwerste Kaninchen. Sie hat keinen Namen. Er sagt: „Von gestern,
+          also stimmt sie.“ Was ist richtig?"
+        options:
+          - text: Ben hat recht, denn was neu ist, wurde auch gerade geprüft
+            correct: false
+            info: Auch eine neue Seite kann jemand schreiben, der nichts geprüft hat.
+          - text: Ben irrt, denn das Datum zeigt nur, wann geschrieben wurde
+            correct: true
+            info: Wer geschrieben hat, ist damit noch offen.
+          - text: Ben irrt, denn bei Kaninchen spielt das Datum gar keine Rolle
+            correct: false
+            info: Rekorde ändern sich. Das Datum ist hier gerade wichtig.
+        explanation: "Jede Frage beantwortet nur sich selbst: Das Datum ersetzt keinen Namen."
