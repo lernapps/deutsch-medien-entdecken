@@ -1,49 +1,56 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Woher weiß man das?
 description: "Die vierte Frage: Nennt die Seite, woher ihr Wissen kommt?"
-competencies: [quellen-pruefen]
+competencies:
+  - quellen-pruefen
 scope: |
   Die Seite zeigt Belege: eine Quellenangabe nennt, woher das Wissen kommt (Buch, Museum, Liste, Messung).
   „Fachleute sagen“ oder „man sagt“ ist kein Beleg, weil niemand genannt ist, den man prüfen kann. Ohne jede
   Angabe fehlt der Beleg.
 blocks:
+  - type: text
+    text:
+      "Wer, wann und wozu hast du geprüft. Bleibt ein Problem, das du vom Schulhof kennst: Jemand sagt „Das weiß doch
+      jeder!“, und du kannst nicht nachsehen, ob es stimmt. Für ein Plakat, das Besucher lesen, reicht das nicht. Die vierte
+      Frage heißt: **Belege?**"
   - type: section
     id: einstieg
-    title: Nachprüfbar?
+    title: Zwei Plakate
     blocks:
+      - type: example
+        title: Zwei Entwürfe für die Ausstellung (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Plakat 1:** „Strauße laufen bis zu 70 Kilometer in der Stunde. Fachleute sagen das.“
+
+              **Plakat 2:** „Strauße laufen bis zu 70 Kilometer in der Stunde. Quelle: Buch ‚Laufvögel‘, Wolkenverlag, Seite 12.“
       - type: single-choice
         id: nachpruefen
-        text: Welche Angabe kannst du selbst nachprüfen?
+        text: "Eine Besucherin fragt: „Stimmt das wirklich?“ Bei welchem Plakat kannst du ihr zeigen, wie sie es selbst prüft?"
         options:
-          - text: "„Forscher haben das herausgefunden.“"
+          - text: Bei Plakat 1, denn Fachleute wissen Bescheid
             correct: false
-            info: Welche Forscher? Du kannst nirgends nachsehen.
-          - text: "„Das steht überall im Internet.“"
-            correct: false
-            info: Vieles steht oft im Netz und ist trotzdem falsch. Du hast keine Stelle.
-          - text: "„Quelle: Buch ‚Beuteltiere‘, Wolkenverlag, Seite 34“"
+            info: Welche Fachleute? Die Besucherin kann niemanden fragen und nirgends nachlesen.
+          - text: Bei Plakat 2, denn dort steht, wo man nachlesen kann
             correct: true
-            info: Du kannst das Buch holen und Seite 34 lesen.
-          - text: "„Alle wissen das.“"
+            info: Sie kann das Buch holen und Seite 12 aufschlagen.
+          - text: Bei beiden gleich, denn die Zahl ist dieselbe
             correct: false
-            info: Damit nennt niemand eine Stelle zum Nachsehen.
-        explanation: Ein Beleg sagt, wo du nachsehen kannst.
+            info: Dieselbe Zahl sagt noch nicht, woher sie kommt.
+        explanation: Nachprüfen kannst du nur, wenn eine Stelle genannt ist.
   - type: section
     id: regel
-    title: Ein Beleg nennt die Stelle
+    title: Die Stelle zum Nachsehen
     blocks:
       - type: text
         text: |
-          Die vierte Frage heißt **Belege?** Ein **Beleg** sagt, woher das Wissen kommt, so genau, dass du nachsehen
-          kannst: ein Buch mit Seite, ein Museum, eine Liste.
+          Die beiden Plakate unterscheiden sich nur in der letzten Zeile. Plakat 2 nennt einen **Beleg**: eine Stelle, die du finden kannst, etwa ein Buch mit Seitenzahl, eine Liste oder die Tafel in einem Zoo. „Fachleute sagen“ oder „man weiß“ klingt nach Wissen, nennt aber niemanden, den du fragen könntest. Steht gar nichts da, fehlt der Beleg. Wichtig: Belege sind eine eigene Frage. Auch wer viel weiß, muss sagen, woher eine Angabe stammt, damit du nachsehen kannst.
+
+          **Merke: Ein Beleg sagt, wo du nachsehen kannst.**
       - type: definition
         term: Beleg
         explanation: Eine Angabe, mit der man nachprüfen kann, woher ein Wissen kommt.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: "„Fachleute sagen das“ klingt gut, ist aber kein Beleg: Du weißt nicht, wer das war."
   - type: section
     id: pruefen
     title: Vier Fragen
@@ -54,51 +61,63 @@ blocks:
         id: belege-check
         component: QuellenCheck
         props:
-          themen: { data: quellenthemen }
-          quellentypen: { data: quellentypen }
-          meldungen: { data: meldungen }
-          checkfragen: { data: checkfragen }
+          themen:
+            data: quellenthemen
+          quellentypen:
+            data: quellentypen
+          meldungen:
+            data: meldungen
+          checkfragen:
+            data: checkfragen
           bisKapitel: 5
-          aktiv: "wer,wann,wozu,belege"
+          aktiv: wer,wann,wozu,belege
           typen: seite,beitrag
         examples:
           accepted:
-            - {
-                seed: 1,
-                answer:
-                  {
-                    wer: { wert: ohne, stelle: autor },
-                    wann: { wert: kein, stelle: datum },
-                    wozu: { wert: unterhalten, stelle: text },
-                    belege: { wert: keine, stelle: beleg },
-                  },
-              }
+            - seed: 1
+              answer:
+                wer:
+                  wert: ohne
+                  stelle: autor
+                wann:
+                  wert: kein
+                  stelle: datum
+                wozu:
+                  wert: unterhalten
+                  stelle: text
+                belege:
+                  wert: keine
+                  stelle: beleg
           rejected:
-            - {
-                seed: 1,
-                answer:
-                  {
-                    wer: { wert: ohne, stelle: autor },
-                    wann: { wert: kein, stelle: datum },
-                    wozu: { wert: informieren, stelle: text },
-                    belege: { wert: keine, stelle: beleg },
-                  },
-              }
+            - seed: 1
+              answer:
+                wer:
+                  wert: ohne
+                  stelle: autor
+                wann:
+                  wert: kein
+                  stelle: datum
+                wozu:
+                  wert: informieren
+                  stelle: text
+                belege:
+                  wert: keine
+                  stelle: beleg
   - type: section
     id: uebung
-    title: Jetzt du
+    title: Begründe
     blocks:
       - type: multiple-choice
         id: welche-belege
         text: Welche Angaben kannst du nachprüfen?
         options:
-          - text: "„Wiegeliste des Tierparks Musterstadt, März“"
+          - text: „Wiegeliste des Tierparks Musterstadt, März“
             correct: true
             info: Man kann im Tierpark nach dieser Liste fragen.
-          - text: "„Laut einem Buch“"
+          - text: „Laut einem Buch“
             correct: false
             info: Welches Buch, welche Seite? So kannst du nicht nachsehen.
-          - text: "„Infotafel am Elefantengehege, Zoo Musterstadt“"
+          - text: „Infotafel am Elefantengehege, Zoo Musterstadt“
             correct: true
             info: Die Tafel kann man selbst ansehen.
           - text: "„Quelle: Internet“"
@@ -107,7 +126,7 @@ blocks:
         explanation: Ein Beleg nennt eine Stelle, die man finden kann.
       - type: single-choice
         id: zwei-fachleute
-        text: "Eine Tierärztin schreibt auf ihrer Seite über Koalas, nennt aber keine Quelle. Wie ist das bei „Belege?“"
+        text: Eine Tierärztin schreibt auf ihrer Seite über Koalas, nennt aber keine Quelle. Wie ist das bei „Belege?“
         options:
           - text: keine
             correct: true
