@@ -77,7 +77,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe woerter-wahl der Seite „Gezielt suchen“
-- A2: Aufgabe treffer-wahl der Seite „Gezielt suchen“
+- A2: Aufgabe treffer-zwei der Seite „Gezielt suchen“
 - A3: Aufgabe buch-wahl der Seite „In der Bibliothek“
 - A4: Aufgabe wer-check der Seite „Wer steht dahinter?“
 - A5: Aufgabe netzwerk-impressum der Seite „Wer steht dahinter?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

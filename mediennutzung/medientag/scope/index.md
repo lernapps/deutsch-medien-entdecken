@@ -1,8 +1,6 @@
 # Dein Medientag
 
-Die Seite hilft, über die eigene Mediennutzung nachzudenken: Medium, Dauer, Zweck und Befinden. Es gibt kein
-Richtig oder Falsch beim eigenen Tag. Nichts wird gesendet, der Bogen wird nicht gespeichert, und nach Namen, Plattformen oder
-Uhrzeiten wird nicht gefragt.
+Die Seite hilft, über die eigene Mediennutzung nachzudenken: Medium, Dauer, Zweck und Befinden. Es gibt kein Richtig oder Falsch beim eigenen Tag, und das Ausfüllen ist freiwillig. Nichts wird gesendet oder gespeichert, und nach Namen, Plattformen oder Uhrzeiten wird nicht gefragt.
 
 ## Gehört nicht dazu
 

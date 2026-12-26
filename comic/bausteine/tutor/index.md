@@ -43,34 +43,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Panel, Sprechblase, Gedankenblase, Blocktext, Lautmalerei und Bewegungslinien.
 
-### Ein Kühlschrank niest
+Du weißt, welche Fragen du an eine Geschichte stellst. Vielleicht hast du beim Lesen eines Comics schon einmal gerätselt, ob eine Figur etwas laut sagt oder nur denkt. Ein Comic zeigt das nicht in ganzen Sätzen, sondern mit Kästen, Blasen und Strichen.
 
-Ella, 10 Jahre alt, schleicht spät am Abend in die Küche. Ihr Abenteuer mit dem Kühlschrank wird dein erster Comic.
+### Eine Tür knallt
+
+**Beispiel: Ein Bild aus Bens Comic (ausgedacht)**
+
+Ben, 11 Jahre alt, schleicht zur Haustür hinaus. Oben in einem Kasten steht: „Sehr früh am Morgen.“ Über Ben schwebt eine Wolke: „Hoffentlich merkt’s keiner.“ Neben der Tür steht riesig: „RUMMS! KRAWUMM! RUMMS!“ Aus dem Flur ragt eine Blase mit Spitze: „Ben, bist du schon wach?“
 
 - Aufgabe `woran-erkennst` (unten)
 
-### Sechs Fachwörter
+### Die Zeichen eines Comics
+
+Die vier Texte sehen verschieden aus, weil sie Verschiedenes tun. Jedes Bildfeld heißt **Panel**. Der Kasten ist ein **Blocktext**: Er erzählt dir, etwa wann oder wo. Die Wolke mit den kleinen Kreisen ist eine **Gedankenblase** (auch Denkblase): Sie zeigt, was Ben denkt. Gesprochenes steht in einer **Sprechblase** mit Spitze zum Mund. Wörter wie „RUMMS“ oder „KRAWUMM“, die wie ein Geräusch klingen, heißen **Lautmalerei**. Striche, die eine Bewegung sichtbar machen, nennt man **Bewegungslinien**.
+
+**Merke: Die Figuren hören, was gesprochen wird und was Geräusche macht, nicht die Gedanken und den Blocktext.**
 
 - **Panel**: Ein einzelnes Bildfeld eines Comics.
-
-Woran du sie erkennst:
-- Fachwort | Erkennen
-- Panel | ein Bildfeld mit Rahmen
-- Sprechblase | Blase mit Spitze zum Mund: gesprochen
-- Gedankenblase | Wolke mit kleinen Kreisen: gedacht (auch Denkblase)
-- Blocktext | Kasten mit Erzähltext, z. B. „Später …“
-- Lautmalerei | Wörter, die wie Geräusche klingen
-- Bewegungslinien | Striche, die Bewegung zeigen
-
-**Merke: Typischer Fehler**
-
-Gedankenblase und Sprechblase sehen ähnlich aus. Die anderen Figuren hören nur die Sprechblase.
 
 ### Was ist bei der Nummer?
 
 - Aufgabe `begriffe` (unten)
 
-### Jetzt du
+### Begründe
 
 - Aufgabe `was-wohin` (unten)
 
@@ -80,14 +75,15 @@ Gedankenblase und Sprechblase sehen ähnlich aus. Die anderen Figuren hören nur
 
 ### Aufgabe woran-erkennst
 
-- Aufgabe: In einem Comic steht in großen Buchstaben „HATSCHI!“ neben einem Kühlschrank. Was zeigt das?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Vier Texte stehen im Bild. Welche könnte jemand im Haus wirklich hören?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Geräusch, das du dir beim Lesen vorstellen sollst – Die großen Buchstaben machen das Niesen hörbar.
-  - ✗ Ein Wort, das Ben laut sagt – Dann stünde es in einer Sprechblase mit Spitze zu Ben.
-  - ✗ Was eine Figur denkt – Gedanken stehen in einer Blase. Hier steht das Wort frei im Bild.
-- Lösung: Ein Geräusch, das du dir beim Lesen vorstellen sollst
-- Erklärung: Comics zeigen Geräusche mit Wörtern.
+  - ✗ „Sehr früh am Morgen.“ – Das erzählt nur dir, wann es passiert. Im Haus sagt das niemand.
+  - ✗ „Hoffentlich merkt’s keiner.“ – Das denkt Ben. Im Haus bleibt es still.
+  - ✓ „RUMMS! KRAWUMM! RUMMS!“ – So klingt eine Tür, die laut zufällt.
+  - ✓ „Ben, bist du schon wach?“ – Die Blase mit Spitze zeigt, dass jemand ruft.
+- Lösung: „RUMMS! KRAWUMM! RUMMS!“; „Ben, bist du schon wach?“
+- Erklärung: Die Form eines Textes verrät, wer ihn wahrnimmt.
 - Link: [../?via=tutor#woran-erkennst](../?via=tutor#woran-erkennst)
 
 ### Aufgabe begriffe
@@ -171,9 +167,9 @@ Gedankenblase und Sprechblase sehen ähnlich aus. Die anderen Figuren hören nur
 
 ### Aufgabe was-wohin
 
-- Aufgabe: Was schreibst du wohin?
+- Aufgabe: Du zeichnest selbst. Was nimmst du wofür?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Drei Tage später.“ – Blocktext; Ben ruft: „Komm her!“ – Sprechblase; Ben überlegt: Ob sie noch wartet? – Gedankenblase; Eine Tür fällt zu: RUMMS! – Lautmalerei
+- Lösung: Die Leser sollen wissen, dass eine Woche vergangen ist. – Blocktext; Lea soll hören, dass Ben sie ruft. – Sprechblase; Ben hat eine Sorge, die niemand mitbekommen darf. – Gedankenblase; Eine Pfanne knallt auf den Boden. – Lautmalerei
 - Erklärung: Erzählen, sprechen, denken und Geräusche haben verschiedene Formen.
 - Link: [../?via=tutor#was-wohin](../?via=tutor#was-wohin)
 
@@ -183,20 +179,20 @@ Gedankenblase und Sprechblase sehen ähnlich aus. Die anderen Figuren hören nur
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Lea kann Bens Gedanken gar nicht hören. – Gedanken hört nur, wer liest. Dafür müsste Ben es aussprechen.
-  - ✗ Lea müsste auch in einer Gedankenblase antworten. – Sie darf sprechen. Das Problem ist, dass sie Bens Gedanken nicht kennen kann.
-  - ✗ Eine Gedankenblase darf keinen Satz enthalten. – In Gedankenblasen stehen oft ganze Sätze.
+  - ✗ Lea müsste in einer Gedankenblase antworten. – Sie darf sprechen. Das Problem ist, dass sie Bens Gedanken nicht kennen kann.
+  - ✗ Eine Gedankenblase darf keinen Satz zeigen. – In Gedankenblasen stehen oft ganze Sätze.
 - Lösung: Lea kann Bens Gedanken gar nicht hören.
 - Erklärung: Die anderen Figuren hören nur, was in Sprechblasen steht.
 - Link: [../?via=tutor#nur-laut](../?via=tutor#nur-laut)
 
 ### Aufgabe fallen
 
-- Aufgabe: Du willst zeigen, dass ein Glas vom Tisch kippt. Womit machst du die Bewegung sichtbar?
+- Aufgabe: In einem Comic stößt sich Ben. In einem Erzählkasten steht: „Aua!“ Was ist daran falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Mit Bewegungslinien neben dem Glas – Striche zeigen, dass sich das Glas bewegt.
-  - ✗ Mit einem Blocktext „Kurz darauf“ – Der Blocktext erzählt von der Zeit. Er zeigt keine Bewegung.
-  - ✗ Mit einer Gedankenblase über dem Glas – Ein Glas denkt normalerweise nicht, und Bewegung zeigt sie auch nicht.
-- Lösung: Mit Bewegungslinien neben dem Glas
-- Erklärung: Bewegungslinien lassen ein stilles Bild bewegt wirken.
+  - ✓ Ben ruft das, also gehört es in eine Sprechblase – Was eine Figur ruft, steht in einer Blase mit Spitze zu ihr.
+  - ✗ Gerufene Wörter gehören in eine Gedankenblase – Eine Gedankenblase zeigt nur, was niemand hört.
+  - ✗ Ein Erzählkasten darf nur die Uhrzeit nennen – Er darf vieles erzählen, etwa auch den Ort.
+- Lösung: Ben ruft das, also gehört es in eine Sprechblase
+- Erklärung: Der Kasten gehört dem Erzähler, die Sprechblase der Figur.
 - Link: [../?via=tutor#fallen](../?via=tutor#fallen)

@@ -43,27 +43,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Bild und Text können dasselbe sagen, sich ergänzen oder sich widersprechen.
 
-### Perfekt frisiert?
+Die Zeichen kennst du. Spannend wird es, weil Bild und Text nicht dasselbe sagen müssen. Das kennst du vielleicht aus Nachrichten: Jemand schreibt „Alles super!“ und schickt ein Foto, auf dem gerade alles schiefgeht.
+
+### Zweimal derselbe Satz
+
+**Beispiel: Zwei Panels (ausgedacht)**
+
+**Panel A:** Ein Kind liegt lachend im Gras. Darunter: „Alles bestens.“
+
+**Panel B:** Ein Kind hält ein abgebrochenes Regalbrett, rundherum liegen Bücher. Darunter: „Alles bestens.“
 
 - Aufgabe `chaos` (unten)
 
-### Drei Arten
+### Drei Arten des Zusammenspiels
 
-Bild und Text:
-- Art | Beispiel
-- dasselbe | Text „Sie rennt.“, Bild: eine rennende Figur
-- Bild ergänzt | Text „Zu spät!“, Bild: ein Bus fährt weg
-- Widerspruch | Text „Ich bin ganz mutig.“, Bild: eine Figur unter dem Bett
+Die beiden Panels zeigen: Du verstehst eine Stelle erst, wenn du fragst, was das Bild zum Text **tut**. Sagt es **dasselbe** wie der Text, etwa „Sie rennt“ unter einer rennenden Figur, dann bestätigt es ihn. **Ergänzt** es ihn, steht im Bild, was die Worte nicht sagen: „Zu spät!“, und der Bus fährt weg. Zeigt es das Gegenteil, ist es ein **Widerspruch** wie bei Panel B. Das wirkt oft lustig oder verrät, dass jemand etwas verschweigt.
 
-**Merke: Typischer Fehler**
-
-„Das Bild zeigt nur, was der Text sagt.“ Meist steckt im Bild viel mehr, zum Beispiel, wie eine Figur sich fühlt.
+**Merke: Frag, ob das Bild den Text wiederholt, ergänzt oder ihm widerspricht.**
 
 ### Schau genau hin
 
 - Aufgabe `zusammenspiel` (unten)
 
-### Jetzt du
+### Begründe
 
 - Aufgabe `arten` (unten)
 
@@ -71,14 +73,14 @@ Bild und Text:
 
 ### Aufgabe chaos
 
-- Aufgabe: Ein Bildfeld im Comic (Panel) zeigt ein Kind, dem die Haare wild nach allen Seiten stehen. Darunter steht: „Meine Frisur sitzt perfekt.“ Warum ist das lustig?
+- Aufgabe: Der Satz ist gleich. Warum liest du ihn bei Panel B anders?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil das Bild genau das zeigt, was im Text steht – Schau auf die Haare. Sitzt da etwas?
-  - ✓ Weil Text und Bild Gegenteiliges sagen – Der Widerspruch macht die Stelle komisch.
-  - ✗ Weil das Bild etwas Neues zum Text ergänzt – Das Bild fügt nicht nur etwas hinzu. Es sagt das Gegenteil.
-- Lösung: Weil Text und Bild Gegenteiliges sagen
-- Erklärung: Comics spielen oft damit, dass Text und Bild nicht übereinstimmen.
+  - ✓ Weil das Bild das Gegenteil von dem zeigt, was da steht – Umgefallene Bücher und „bestens“ passen nicht zusammen.
+  - ✗ Weil der Satz in Panel B viel lauter gesprochen wird – Am Satz selbst ist nichts anders geschrieben.
+  - ✗ Weil Panel B den Satz nur ein zweites Mal erklärt – Das Bild erzählt etwas, das nicht in den Worten steckt.
+- Lösung: Weil das Bild das Gegenteil von dem zeigt, was da steht
+- Erklärung: Erst Bild und Text zusammen sagen, was gemeint ist.
 - Link: [../?via=tutor#chaos](../?via=tutor#chaos)
 
 ### Aufgabe zusammenspiel
@@ -162,20 +164,25 @@ Bild und Text:
 
 ### Aufgabe arten
 
-- Aufgabe: Welche Art ist es?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Text „Ein großer Hund.“, Bild: ein großer Hund – dasselbe; Text „Geschafft!“, Bild: ein Kind auf einem Berggipfel – Bild ergänzt; Text „Ich habe nichts genascht.“, Bild: Schokolade am Mund – Widerspruch
-- Erklärung: Frag, ob das Bild etwas Neues sagt, dasselbe oder das Gegenteil.
+- Aufgabe: Ein Bild zeigt einen Hund in einem zerrissenen Kissen zwischen Federn. Welcher Text macht daraus einen Witz?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Ein Hund sitzt in einem kaputten Kissen.“ – Der Text sagt nur, was du siehst.
+  - ✗ „Das Kissen ist leider kaputtgegangen.“ – Auch das zeigt das Bild schon.
+  - ✓ „Ich war die ganze Zeit ganz brav.“ – Der Satz und die Federn widersprechen sich.
+- Lösung: „Ich war die ganze Zeit ganz brav.“
+- Erklärung: Ein Witz entsteht hier, weil Text und Bild Gegenteiliges behaupten.
 - Link: [../?via=tutor#arten](../?via=tutor#arten)
 
 ### Aufgabe gefuehl
 
-- Aufgabe: Eine Figur sagt „Mir geht es gut.“ Im Bild lässt sie die Schultern hängen und schaut zu Boden. Was erfährst du aus dem Bild?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Eine Figur sagt: „Mir geht es gut.“ Im Bild lässt sie die Schultern hängen und schaut zu Boden. Was darfst du daraus schließen?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nichts, der Text erklärt alles – Die Haltung sagt etwas, das im Text fehlt.
-  - ✓ Vielleicht geht es ihr in Wahrheit nicht gut – Das Bild zeigt das Gefühl und widerspricht dem Satz.
-  - ✗ Die Figur ist heute sehr zufrieden – Hängende Schultern und gesenkter Blick passen nicht zu Zufriedenheit.
-- Lösung: Vielleicht geht es ihr in Wahrheit nicht gut
-- Erklärung: Körperhaltung und Blick erzählen mit.
+  - ✓ Vielleicht geht es ihr in Wahrheit nicht gut – Die Haltung zeigt etwas anderes als der Satz.
+  - ✗ Die Figur ist heute rundum froh und zufrieden – Hängende Schultern und gesenkter Blick passen nicht dazu.
+  - ✓ Ihr Satz und ihre Haltung passen nicht zusammen – Das ist ein Widerspruch zwischen Bild und Text.
+  - ✗ Sie hat gerade eine schlechte Note bekommen – Das Bild zeigt ein Gefühl, aber keinen Grund dafür.
+- Lösung: Vielleicht geht es ihr in Wahrheit nicht gut; Ihr Satz und ihre Haltung passen nicht zusammen
+- Erklärung: Das Bild erzählt mit. Einen Grund darfst du nur nennen, wenn er zu sehen ist.
 - Link: [../?via=tutor#gefuehl](../?via=tutor#gefuehl)

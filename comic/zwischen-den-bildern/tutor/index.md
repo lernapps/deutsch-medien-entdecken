@@ -43,22 +43,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Was zwischen zwei Panels passiert, denkst du selbst dazu. Ordne Panels und erzähle weiter.
 
+Bisher hast du einzelne Bilder angeschaut. Ein Comic ist aber eine Reihe, und zwischen zwei Bildern fehlt immer etwas. Das ist wie bei zwei Fotos vom Ausflug: Zwischen ihnen erzählst du selbst, was passiert ist.
+
 ### Die Lücke
 
 - Aufgabe `luecke-einstieg` (unten)
 
 ### Augenblicke, die du verbindest
 
-Ein Comic zeigt nur einzelne Augenblicke. Das Dazwischen denkst du dazu. Darum ist die **Reihenfolge**
-wichtig: Vertauschst du zwei Panels, erzählt die Seite etwas anderes.
+Zwischen den Schrank-Bildern hast du das Öffnen selbst dazugedacht. Ein Comic zeigt nur einzelne Augenblicke, den Weg dazwischen füllst du. Darum zählt die **Reihenfolge**: Vertauschst du zwei Panels, erzählt die Seite etwas anderes. Und darum muss die Lücke klein genug sein, dass man sie füllen kann, und groß genug, dass es nicht langweilig wird. Eine kurze Reihe weniger Panels heißt **Comicstreifen** (Comicstrip). Ein Comic als Buch mit abgeschlossener, vielschichtiger Geschichte (es geht um mehrere Dinge zugleich, etwa Heimweh und Freundschaft) heißt **Graphic Novel**. Das sagt nichts darüber, wie alt die Leser sind.
 
-Ein **Comicstreifen** (Comicstrip) ist eine kurze Reihe von wenigen Panels. Ein **Comicheft** ist ein Comic als dünnes Heft.
+**Merke: Ein Comic erzählt auch mit dem, was er weglässt.**
 
 - **Graphic Novel**: Ein Comic als Buch, der eine abgeschlossene, vielschichtige Geschichte erzählt.
-
-**Merke: Typischer Fehler**
-
-„Graphic Novel heißt Comic für Erwachsene.“ Es geht um Buchform und eine abgeschlossene, vielschichtige Geschichte.
 
 ### Fülle und ordne
 
@@ -66,24 +63,22 @@ Ein **Comicstreifen** (Comicstrip) ist eine kurze Reihe von wenigen Panels. Ein 
 
 - Aufgabe `panels-ordnen` (unten)
 
-### Jetzt du
+### Entscheide
 
 - Aufgabe `welches-ist-gn` (unten)
-
-- Aufgabe `formen` (unten)
 
 - Aufgabe `eigener-streifen` (unten)
 
 ### Aufgabe luecke-einstieg
 
-- Aufgabe: Panel 1: Ein Kind steht vor einem Schrank mit geschlossener Tür. Panel 2: Das Kind hält ein großes Geschenk. Was ist passiert?
+- Aufgabe: Panel 1: Ein Kind steht vor einem geschlossenen Schrank. Panel 2: Die Schranktür steht offen, das Kind hält ein großes Geschenk. Was ist dazwischen passiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Kind hat das Geschenk in den Schrank gelegt und die Tür geschlossen. – Dann müsste dieses Bild zuletzt kommen.
-  - ✓ Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt. – Das passt zu beiden Bildern.
-  - ✗ Jemand hat dem Kind vorher gesagt, der Schrank sei leer. – Dann hätte das Kind im zweiten Bild kein Geschenk.
-- Lösung: Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt.
-- Erklärung: Zwischen zwei Panels vergeht Zeit. Du füllst sie selbst.
+  - ✓ Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt – Das passt zu beiden Bildern.
+  - ✗ Das Kind hat das Geschenk von draußen ins Zimmer mitgebracht – Dann spielte der Schrank im ersten Bild keine Rolle.
+  - ✗ Das Kind hat die Schranktür abgeschlossen und ist gegangen – Dann wäre es im zweiten Bild nicht mehr mit einem Geschenk zu sehen.
+- Lösung: Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt
+- Erklärung: Kein Bild zeigt das Öffnen, und doch weißt du es.
 - Link: [../?via=tutor#luecke-einstieg](../?via=tutor#luecke-einstieg)
 
 ### Aufgabe luecke
@@ -142,9 +137,7 @@ Ein **Comicstreifen** (Comicstrip) ist eine kurze Reihe von wenigen Panels. Ein 
   - Nr. 43: Was ist zwischen den beiden Panels passiert? Panel 1: Ein Kern fällt in einen Topf mit Erde. Panel 2: Aus dem Topf wächst eine hohe Sonnenblume, daneben steht eine Gießkanne. - Ein Vogel hat den Kern aus dem Topf geholt. - Jemand hat die Blume gerade eben eingepflanzt. - Die Blume ist in wenigen Minuten gewachsen. - Wochen sind vergangen, und jemand hat gegossen. → Lösung: Wochen sind vergangen, und jemand hat gegossen.
   - Nr. 44: Was ist zwischen den beiden Panels passiert? Panel 1: Ein ganzer Kuchen steht auf dem Tisch, darunter sitzt ein Hund. Panel 2: Der Teller ist leer, der Hund hat Sahne an der Nase. - Jemand hat den Kuchen in den Kühlschrank gestellt. - Die Familie hat alles aufgegessen, der Hund bekam nichts. - Der Hund ist hochgesprungen und hat den Kuchen gefressen. - Der Hund hat nur kurz am Teller geschnuppert. → Lösung: Der Hund ist hochgesprungen und hat den Kuchen gefressen.
   - Nr. 45: Was ist zwischen den beiden Panels passiert? Panel 1: Ein ganzer Kuchen steht auf dem Tisch, darunter sitzt ein Hund. Panel 2: Der Teller ist leer, der Hund hat Sahne an der Nase. - Der Hund ist hochgesprungen und hat den Kuchen gefressen. - Die Familie hat alles aufgegessen, der Hund bekam nichts. - Jemand hat den Kuchen in den Kühlschrank gestellt. - Der Hund hat nur kurz am Teller geschnuppert. → Lösung: Der Hund ist hochgesprungen und hat den Kuchen gefressen.
-  - Nr. 46: Was ist zwischen den beiden Panels passiert? Panel 1: Ein Kern fällt in einen Topf mit Erde. Panel 2: Aus dem Topf wächst eine hohe Sonnenblume, daneben steht eine Gießkanne. - Die Blume ist in wenigen Minuten gewachsen. - Wochen sind vergangen, und jemand hat gegossen. - Jemand hat die Blume gerade eben eingepflanzt. - Ein Vogel hat den Kern aus dem Topf geholt. → Lösung: Wochen sind vergangen, und jemand hat gegossen.
-  - Nr. 47: Was ist zwischen den beiden Panels passiert? Panel 1: Ein volles Glas steht am Rand des Tisches, eine Katze sitzt daneben. Panel 2: Auf dem Boden liegen Scherben in einer Pfütze, die Katze schaut hinunter. - Jemand hat das Glas ausgetrunken und weggestellt. - Jemand hat neues Wasser ins Glas gefüllt. - Die Katze hat das Glas angestoßen, und es ist gefallen. - Die Katze hat das Glas nur angeschaut und ist gegangen. → Lösung: Die Katze hat das Glas angestoßen, und es ist gefallen.
-- Hier stehen die Nummern 1 bis 47 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe panels-ordnen
 
@@ -204,32 +197,25 @@ Ein **Comicstreifen** (Comicstrip) ist eine kurze Reihe von wenigen Panels. Ein 
 
 ### Aufgabe welches-ist-gn
 
-- Aufgabe: Ein dickes Comicbuch für Kinder erzählt von einem Umzug, von Heimweh und neuen Freunden. Am Ende ist die Geschichte zu Ende. Ist das eine Graphic Novel?
+- Aufgabe: Ein dickes Buch erzählt in Panels von einem Umzug, von Heimweh und neuen Freunden. Was spricht dafür, es Graphic Novel zu nennen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nein, denn Graphic Novels sind nur für Erwachsene. – Es kommt auf Buchform und Geschichte an, nicht auf das Alter.
-  - ✓ Ja, denn es ist ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte. – Das passt zur Beschreibung einer Graphic Novel.
-  - ✗ Nein, denn Graphic Novels haben keine Sprechblasen. – Auch Graphic Novels arbeiten mit Sprechblasen.
-- Lösung: Ja, denn es ist ein Buch mit einer abgeschlossenen, vielschichtigen Geschichte.
-- Erklärung: Comics als Buch mit abgeschlossener, vielschichtiger Geschichte nennt man Graphic Novel.
+  - ✗ Es erzählt in Panels, zwischen denen man sich etwas dazudenkt – Das gilt auch für einen kurzen Comicstreifen.
+  - ✓ Es ist ein Buch mit einer langen, abgeschlossenen Geschichte – Buchform und eine abgeschlossene Geschichte über mehrere Dinge.
+  - ✗ Es handelt von ernsten Dingen, die nur Erwachsene verstehen – Auf das Alter der Leser kommt es nicht an.
+- Lösung: Es ist ein Buch mit einer langen, abgeschlossenen Geschichte
+- Erklärung: Ein Streifen ist eine kurze Reihe, eine Graphic Novel ein Buch mit einer langen, abgeschlossenen Geschichte.
 - Link: [../?via=tutor#welches-ist-gn](../?via=tutor#welches-ist-gn)
-
-### Aufgabe formen
-
-- Aufgabe: Was ist was?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Drei Panels nebeneinander mit einem Witz – Comicstreifen; Dünnes Heft, Fortsetzung folgt im nächsten – Comicheft; Dickes Buch, eine Geschichte bis zum Ende – Graphic Novel
-- Erklärung: Form und Umfang der Geschichte unterscheiden die drei.
-- Link: [../?via=tutor#formen](../?via=tutor#formen)
 
 ### Aufgabe eigener-streifen
 
-- Aufgabe: Plane einen eigenen Comicstreifen (eine Reihe aus drei Panels) zum Thema „Ein Tier in unserer Ausstellung tut etwas Unerwartetes“. Schreibe für jedes Panel, was man sieht, und den Text in Blase oder Kasten.
+- Aufgabe: Lea schickt dir ihren Entwurf für ein Plakat: „Ben gähnt, wenn er ihn liest. Was soll ich ändern?“ **Panel 1:** Ein Koala schläft im Baum. Kasten: „Der Koala schläft.“ **Panel 2:** Ein Koala schläft im Baum. Kasten: „Der Koala schläft immer noch.“ **Panel 3:** Vorher ist er vom Baum gerutscht. Jetzt sitzt der Koala mit großen Augen im Gras. Kasten: „Der Koala sitzt im Gras.“ Antworte Lea: Warum langweilt der Streifen? Schreib dann neue Texte für die Panels, die etwas ändern.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Drei Panels mit klarer Reihenfolge, und zwischen ihnen bleibt etwas zum Dazudenken. Quelle: [/comic/zwischen-den-bildern/#regel](../../../comic/zwischen-den-bildern/#regel)
-  - P2 (Inhalt) Du benutzt mindestens zwei Bausteine, zum Beispiel Blocktext und Lautmalerei. Quelle: [/comic/bausteine/#regel](../../../comic/bausteine/#regel)
-  - P3 (Inhalt) Mindestens einmal ergänzt das Bild den Text oder widerspricht ihm. Quelle: [/comic/bild-und-text/#regel](../../../comic/bild-und-text/#regel)
-- Musterantwort: Panel 1: Blocktext „Mittags im Tierpark.“ Ein Koala schläft im Baum. Panel 2: Gedankenblase „Nur noch kurz …“, die Augen sind zu. Panel 3: „PLUMPS!“ Der Koala sitzt im Gras, mit Sprechblase „Ich war gar nicht eingeschlafen.“
+  - P1 (Inhalt) Ich habe erklärt, dass die Kästen nur sagen, was man im Bild schon sieht. Quelle: [/comic/bild-und-text/#regel](../../../comic/bild-und-text/#regel)
+  - P2 (Inhalt) Mindestens ein neuer Text ergänzt das Bild oder widerspricht ihm, etwa wenn beim Schlafen „Ich bin hellwach“ steht. Quelle: [/comic/bild-und-text/#regel](../../../comic/bild-und-text/#regel)
+  - P3 (Inhalt) Ich habe an die Stelle des Sturzes etwas gesetzt, das man nicht in Worten erzählt, etwa „PLUMPS!“ oder Bewegungslinien. Quelle: [/comic/bausteine/#regel](../../../comic/bausteine/#regel)
+  - P4 (Inhalt) Die Leser können sich noch denken, was zwischen dem Baum und dem Gras passiert ist. Quelle: [/comic/zwischen-den-bildern/#regel](../../../comic/zwischen-den-bildern/#regel)
+- Musterantwort: Lea, deine Kästen sagen nur, was man sowieso sieht. Schreib in Panel 1 in eine Sprechblase: „Ich bin hellwach!“, während man ihn schlafen sieht. In Panel 2 reicht ein Kasten „Zwei Sekunden später“ und eine Blase mit „Chrrr“. In Panel 3 steht groß „PLUMPS!“, und er sagt: „Das war Absicht.“ Dass er vom Baum gerutscht ist, denkt sich jeder selbst.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-streifen](../?via=tutor#eigener-streifen)

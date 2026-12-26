@@ -1,8 +1,6 @@
 # Dein Urteil
 
-Die Seite zeigt die Regel: verlässlich nur, wenn der Name Fachbezug hat, das Datum passt, der Zweck informieren ist
-und Quellen genannt sind. Nicht verlässlich, wenn niemand bekannt ist und Belege fehlen, oder wenn die Seite
-verkauft und Belege fehlen. Sonst mit Vorsicht. Auch eine Quelle mit Mängeln kann eine wahre Aussage enthalten.
+Die Seite zeigt die Regel: verlässlich nur, wenn der Name Fachbezug hat, das Datum passt, der Zweck informieren ist und Quellen genannt sind. Nicht verlässlich, wenn drei oder vier Fragen schlecht ausfallen, wenn niemand bekannt ist und Belege fehlen oder wenn die Seite verkauft und Belege fehlen. Sonst mit Vorsicht. Auch eine Quelle mit Mängeln kann eine wahre Aussage enthalten.
 
 ## Gehört nicht dazu
 

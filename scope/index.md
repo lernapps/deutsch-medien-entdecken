@@ -11,19 +11,17 @@ sind erfunden.
 Die Seite zeigt, wie man eine Frage in Suchwörter zerlegt (die wichtigen Wörter, ohne Füllwörter, nicht zu weit) und
 wie man aus einer Trefferliste den passenden Treffer wählt: Titel und Vorschau lesen, Anzeigen erkennen, Treffer zu
 einer anderen Frage übergehen.
+Danach folgt die schwerere Stufe: Die Frage hat zwei Bedingungen, und ein Treffer muss beide erfüllen.
 
 ### In der Bibliothek
 
-Die Seite zeigt, wie man in der Bibliothek sucht: ein Sachbuch zum Thema wählen (keine Geschichte), im
-Inhaltsverzeichnis die Kapitel ansehen und im Register nach dem Stichwort nachschlagen, um die Seite zu finden.
+Die Seite zeigt, wie man in der Bibliothek sucht: ein Sachbuch zum Thema wählen, im Inhaltsverzeichnis die Kapitel ansehen und im Register nach dem Stichwort oder einem verwandten Wort nachschlagen, um die Seite zu finden.
 
 ## Quellen prüfen
 
 ### Wer steht dahinter?
 
-Die Seite zeigt, wie man bei einer Internetseite fragt, wer dahintersteht: die Autorzeile nennt, wer geschrieben
-hat; das Impressum nennt, wer für die Seite verantwortlich ist, mit Name und Anschrift. Fachbezug heißt: Die
-Person hat durch Beruf oder Aufgabe mit dem Thema zu tun. Fehlt jeder Name, ist die Quelle „unbekannt“.
+Die Seite zeigt, wie man bei einer Internetseite fragt, wer dahintersteht: die Autorzeile nennt, wer geschrieben hat; das Impressum nennt, wer für die Seite verantwortlich ist, mit Name und Anschrift. Fachbezug heißt: Die Person hat durch Beruf oder Aufgabe mit dem Thema zu tun. In einem Netzwerk steht beim Profil, wer schreibt; das Impressum nennt nur den Betreiber. Fehlt jeder Name, ist die Quelle „unbekannt“.
 
 ### Wann ist das geschrieben?
 
@@ -45,9 +43,7 @@ Angabe fehlt der Beleg.
 
 ### Dein Urteil
 
-Die Seite zeigt die Regel: verlässlich nur, wenn der Name Fachbezug hat, das Datum passt, der Zweck informieren ist
-und Quellen genannt sind. Nicht verlässlich, wenn niemand bekannt ist und Belege fehlen, oder wenn die Seite
-verkauft und Belege fehlen. Sonst mit Vorsicht. Auch eine Quelle mit Mängeln kann eine wahre Aussage enthalten.
+Die Seite zeigt die Regel: verlässlich nur, wenn der Name Fachbezug hat, das Datum passt, der Zweck informieren ist und Quellen genannt sind. Nicht verlässlich, wenn drei oder vier Fragen schlecht ausfallen, wenn niemand bekannt ist und Belege fehlen oder wenn die Seite verkauft und Belege fehlen. Sonst mit Vorsicht. Auch eine Quelle mit Mängeln kann eine wahre Aussage enthalten.
 
 ### Welche Quelle ist besser?
 
@@ -63,9 +59,7 @@ halten, etwas gestalten. Das gleiche Gerät dient verschiedenen Zwecken, und ein
 
 ### Dein Medientag
 
-Die Seite hilft, über die eigene Mediennutzung nachzudenken: Medium, Dauer, Zweck und Befinden. Es gibt kein
-Richtig oder Falsch beim eigenen Tag. Nichts wird gesendet, der Bogen wird nicht gespeichert, und nach Namen, Plattformen oder
-Uhrzeiten wird nicht gefragt.
+Die Seite hilft, über die eigene Mediennutzung nachzudenken: Medium, Dauer, Zweck und Befinden. Es gibt kein Richtig oder Falsch beim eigenen Tag, und das Ausfüllen ist freiwillig. Nichts wird gesendet oder gespeichert, und nach Namen, Plattformen oder Uhrzeiten wird nicht gefragt.
 
 ## Comic und Graphic Novel
 
@@ -86,17 +80,13 @@ sie widersprechen sich. Widerspruch kann lustig oder überraschend wirken.
 
 ### Zwischen den Bildern
 
-Die Seite zeigt, dass ein Comic nur einzelne Augenblicke zeigt: Was dazwischen passiert, ergänzt man beim Lesen.
-Die Reihenfolge der Panels trägt die Handlung. Eine Graphic Novel ist ein Comic als Buch mit einer abgeschlossenen, oft vielschichtigen Geschichte
-in Comicform.
+Die Seite zeigt, dass ein Comic nur einzelne Augenblicke zeigt: Was dazwischen passiert, ergänzt man beim Lesen. Die Reihenfolge der Panels trägt die Handlung. Ein Comicstreifen ist eine kurze Reihe von Panels, eine Graphic Novel ein Comic als Buch mit einer abgeschlossenen, oft vielschichtigen Geschichte.
 
 ## Hörspiel
 
 ### Die Mittel des Hörspiels
 
-Die Seite zeigt vier Mittel des Hörspiels: die Stimme (laut, leise, schnell, langsam, zitternd), Geräusche, Musik
-und Stille. Sie erzeugen eine Stimmung, zum Beispiel unheimlich, fröhlich, spannend oder traurig. Ton hört man auf
-der Seite nicht; die Klänge stehen als Beschreibung da.
+Die Seite zeigt vier Mittel des Hörspiels: die Stimme (laut, leise, schnell, langsam, zitternd), Geräusche, Musik und Stille. Sie erzeugen eine Stimmung, zum Beispiel unheimlich, fröhlich oder traurig. Spannung ist davon getrennt: das Warten darauf, was kommt. Ton hört man auf der Seite nicht; die Klänge stehen als Beschreibung da.
 
 ### Eine Szene einrichten
 

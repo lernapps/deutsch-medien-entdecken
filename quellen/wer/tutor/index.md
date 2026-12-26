@@ -43,65 +43,56 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die erste Frage an jede Seite: Wer hat sie gemacht, und kennt sich die Person mit dem Thema aus?
 
-### Wem glaubst du?
+Deine Suche hat passende Treffer gebracht. Passend heißt aber noch nicht richtig: Über Tiere schreiben viele, auch Leute, die selbst wenig darüber wissen. Wie bei einem Tipp für deinen Hamster, den dir jemand im Chat schickt, lohnt sich vor dem Glauben die erste Frage: **Wer** sagt das?
 
-Du suchst für die Ausstellung: Wie viele Stunden schläft ein Koala? Zwei Seiten sagen Verschiedenes.
+### Dreimal „Dr.“
+
+**Beispiel: Drei Treffer zum Winterschlaf des Igels (ausgedacht)**
+
+**Treffer 1:** „So schläft der Igel“, von Dr. Jana Lorenz, Zahnärztin.
+
+**Treffer 2:** „Igel im Winter“, von Dr. Timo Weiß, Tierarzt in der Igelstation Musterstadt.
+
+**Treffer 3:** „Igel-Liebe“, Beitrag vom Profil „Dr_Igel“ mit 5000 Freunden.
 
 - Aufgabe `wem-zuerst` (unten)
 
-### Zwei Stellen, eine Frage
+### Name und Fachbezug
 
-Wer hinter einer Seite steckt, steht meist an zwei Stellen. Die **Autorzeile** nennt, wer den Text
-geschrieben hat, und oft auch den Beruf. Sie steht oft über dem Text. Das **Impressum** steht oft ganz unten, oder unten führt ein Link dorthin.
+Die drei Treffer zeigen, dass ein „Dr.“ wenig verrät. Frag deshalb zweierlei. Erstens: **Gibt es einen Namen?** Er steht oft in der **Autorzeile** über dem Text, meist mit dem Beruf. Fehlt sie, hilft das **Impressum**, das oft ganz unten steht oder dort verlinkt ist. Zweitens: **Hat diese Person mit meinem Thema zu tun?** Das nennt man Fachbezug. Er hängt an der Frage: Die Zahnärztin hat ihn für Zähne, nicht für den Winterschlaf der Igel.
 
-- **Fachbezug**: Ein Name allein reicht nicht. Die Person muss durch Beruf oder Aufgabe mit dem Thema zu tun haben.
+In einem **Netzwerk** schreiben viele Menschen kurze **Beiträge**. Wer schreibt, steht beim **Profil** (der Visitenkarte). Das Impressum eines Netzwerks nennt nur die Firma, die das Netzwerk betreibt. „GmbH“ im Namen zeigt so eine Firma an. Findest du nirgends einen Namen, sondern nur einen Profilnamen wie „tierfan_77“, ist die Quelle **unbekannt**.
+
+**Merke: Frag nach dem Namen und danach, was die Person mit deinem Thema zu tun hat.**
+
+- **Fachbezug**: Die Person hat durch Beruf oder Aufgabe mit dem Thema zu tun.
 
 - **Impressum**: Die Angaben dazu, wer für eine Seite verantwortlich ist, mit Name und Anschrift.
 
-In einem **Netzwerk** schreiben viele Menschen kurze **Beiträge**. Wer schreibt, steht beim **Profil**
-(seiner Visitenkarte). Das Impressum des Netzwerks nennt nur die Firma, die das Netzwerk betreibt. Eine
-Firma heißt oft GmbH.
+### Prüfe eine Quelle
 
-Was bedeutet das, was du findest?:
-- Du findest | Wer?
-- „Von Dr. Anke Brück, Tierärztin im Zoo“ | Name mit Fachbezug
-- „Von Herrn Ott, verkauft Autos“ | Name ohne Fachbezug
-- „Thema: Tiere“, unten nur „Datenschutz“, kein Impressum | unbekannt
-- Beitrag: nur das Profil „tierfan_77“ | unbekannt
-
-**Merke: Typischer Fehler**
-
-Ein Profilname wie „tierfan_77“ ist **kein** Name. Und ein Doktortitel hilft nur, wenn er zum
-Thema passt: Ein Arzt für Augen kennt sich nicht automatisch mit Koalas aus.
-
-### Prüfe die Seite
-
-Wähle deine Antwort, tippe auf **Stelle zeigen** und dann in der Quelle auf die Stelle, an der du es
-siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
+Wähle deine Antwort, tippe auf **Stelle zeigen** und dann in der Quelle auf die Stelle, an der du es siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
 
 - Aufgabe `wer-check` (unten)
 
-### Jetzt du
+### Begründe
 
-- Aufgabe `stelle-suchen` (unten)
+- Aufgabe `name-reicht-nicht` (unten)
 
 - Aufgabe `fachbezug` (unten)
-
-- Aufgabe `dr-koala` (unten)
 
 - Aufgabe `netzwerk-impressum` (unten)
 
 ### Aufgabe wem-zuerst
 
-- Aufgabe: Zwei Seiten passen zu deiner Frage, sagen aber Verschiedenes über Koalas. Was prüfst du jetzt?
+- Aufgabe: Alle drei haben ein „Dr“. Bei welchem Treffer weißt du, dass die Person durch ihre Arbeit mit Igeln zu tun haben kann?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Welche Seite mehr Zahlen nennt – Zahlen wirken genau. Sie können trotzdem falsch sein oder von jemandem stammen, der nichts weiß.
-  - ✗ Welche Seite neuer aussieht – Ein neues Aussehen kann jede Person ihrer Seite geben.
-  - ✓ Wer die Seiten gemacht hat – Davon hängt ab, ob du ihr trauen kannst.
-  - ✗ Welche Seite deine Freundin empfohlen hat – Deine Freundin meint es gut. Ob sie sich mit Koalas auskennt oder die Seite geprüft hat, weißt du damit nicht.
-- Lösung: Wer die Seiten gemacht hat
-- Erklärung: Passt eine Seite zu deiner Frage, fragst du, wer dahintersteht.
+  - ✗ Bei Treffer 1, von der Zahnärztin mit Titel – Ihr Doktortitel und ihr Name stehen da. Ihre Arbeit sind aber Zähne.
+  - ✓ Bei Treffer 2, vom Tierarzt der Igelstation – Er nennt seinen Namen, und seine Arbeit sind Igel.
+  - ✗ Bei Treffer 3, vom Profil mit vielen Freunden – Einen Profilnamen kann sich jeder aussuchen. Freunde zeigen nicht, was jemand gelernt hat.
+- Lösung: Bei Treffer 2, vom Tierarzt der Igelstation
+- Erklärung: Ein Titel allein sagt nicht, womit sich jemand auskennt. Es kommt auf den Beruf oder die Aufgabe an.
 - Link: [../?via=tutor#wem-zuerst](../?via=tutor#wem-zuerst)
 
 ### Aufgabe wer-check
@@ -121,7 +112,7 @@ siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
   - Nr. 4: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Beine hat eine Spinne? Internetseite (krabbelkunde.example/spinnen) - Überschrift: So ist eine Spinne gebaut - Autorzeile: Von Jonas Reich, Biologe am Museum Musterstadt - Datumszeile: Stand: vor 9 Jahren - Text: Eine Spinne hat acht Beine. Insekten haben dagegen nur sechs. - Quellenzeile: Mehr zum Thema: Fotos - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Jonas Reich, Musterweg 4, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Autorzeile) – Ein Biologe im Museum erforscht Tiere.
   - Nr. 5: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wann hat der Zoo Musterstadt heute geöffnet? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Öffnungszeiten im Zoo Musterstadt - Profil: Von Emma Kurt, war einmal im Zoo - Zeitangabe: Gepostet vor 3 Tagen - Beitrag: Der Zoo Musterstadt hat täglich von 9 bis 18 Uhr geöffnet. - Quellenangabe: Mehr zum Thema: Fotos - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Profil) – Ein Besuch macht niemanden zur Stelle für Öffnungszeiten.
   - Nr. 6: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Internetseite (tierwissen.example/koala) - Überschrift: Der Schlaf der Koalas - Autorzeile: Von Dr. Ina Moser, Tierärztin im Zoo Musterstadt - Datumszeile: Stand: vor 2 Wochen - Text: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenzeile: Mehr zum Thema: Fotos - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Dr. Ina Moser, Musterweg 4, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Autorzeile) – Eine Tierärztin im Zoo kennt die Tiere dort.
-  - Nr. 7: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Der Schlaf der Koalas - Profil: Von Dr. Lea Winter, Zahnärztin - Zeitangabe: Gepostet letzten Monat - Beitrag: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenangabe: Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34 - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Profil) – Zahnärzte kennen sich mit Zähnen aus, nicht mit dem Schlaf von Koalas.
+  - Nr. 7: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Der Schlaf der Koalas - Profil: Von Dr. Lea Winter, Zahnärztin - Zeitangabe: Gepostet vor 10 Tagen - Beitrag: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenangabe: Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34 - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Profil) – Zahnärzte kennen sich mit Zähnen aus, nicht mit dem Schlaf von Koalas.
   - Nr. 8: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wann hat der Zoo Musterstadt heute geöffnet? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Öffnungszeiten im Zoo Musterstadt - Profil: Von Emma Kurt, war einmal im Zoo - Zeitangabe: Gepostet vor 9 Jahren - Beitrag: Der Zoo Musterstadt hat täglich von 9 bis 18 Uhr geöffnet. - Quellenangabe: Mehr zum Thema: Fotos - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Profil) – Ein Besuch macht niemanden zur Stelle für Öffnungszeiten.
   - Nr. 9: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie schwer ist das schwerste Kaninchen im Tierpark Musterstadt? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Das schwerste Kaninchen im Tierpark - Profil: tierfan_77 · 12 Freunde - Zeitangabe: Teilen · Drucken - Beitrag: Im Tierpark Musterstadt wiegt das schwerste Kaninchen 7 Kilogramm. - Quellenangabe: Quelle: Wiegeliste des Tierparks Musterstadt - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? unbekannt (Stelle: Profil) – Es steht nirgends ein Name einer Person.
   - Nr. 10: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie schwer ist das schwerste Kaninchen im Tierpark Musterstadt? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Das schwerste Kaninchen im Tierpark - Profil: Von Nina Alt, schreibt Pferdebücher - Zeitangabe: Gepostet vor 9 Jahren - Beitrag: Im Tierpark Musterstadt wiegt das schwerste Kaninchen 7 Kilogramm. - Quellenangabe: Quelle: Wiegeliste des Tierparks Musterstadt - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Profil) – Bücher über Pferde sagen nichts über das Gewicht eines Kaninchens.
@@ -143,7 +134,7 @@ siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
   - Nr. 26: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Internetseite (tierwissen.example/koala) - Überschrift: Der Schlaf der Koalas - Autorzeile: Von Dr. Mira Sonnfeld, Tierärztin im Zoo Musterstadt - Datumszeile: Teilen · Drucken - Text: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenzeile: Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34 - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Dr. Mira Sonnfeld, Musterweg 4, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Autorzeile) – Eine Tierärztin im Zoo kennt die Tiere dort.
   - Nr. 27: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wann hat der Zoo Musterstadt heute geöffnet? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Öffnungszeiten im Zoo Musterstadt - Profil: Von Sara Demir, arbeitet an der Zookasse - Zeitangabe: Gepostet vor 3 Tagen - Beitrag: Der Zoo Musterstadt hat täglich von 9 bis 18 Uhr geöffnet. - Quellenangabe: Das hört man oft. - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Profil) – Wer an der Kasse arbeitet, kennt die Öffnungszeiten.
   - Nr. 28: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Internetseite (tierwissen.example/koala) - Überschrift: Der Schlaf der Koalas - Autorzeile: Von Dr. Lea Winter, Zahnärztin - Datumszeile: Stand: vor 3 Tagen - Text: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenzeile: Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34 - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Dr. Lea Winter, Musterweg 4, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Autorzeile) – Zahnärzte kennen sich mit Zähnen aus, nicht mit dem Schlaf von Koalas.
-  - Nr. 29: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie schwer ist das schwerste Kaninchen im Tierpark Musterstadt? Internetseite (tierpark-news.example/kaninchen) - Überschrift: Das schwerste Kaninchen im Tierpark - Autorzeile: Von Nina Alt, schreibt Pferdebücher - Datumszeile: Stand: letzten Monat - Text: Im Tierpark Musterstadt wiegt das schwerste Kaninchen 7 Kilogramm. - Quellenzeile: Mehr zum Thema: Fotos - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Nina Alt, Musterweg 4, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Autorzeile) – Bücher über Pferde sagen nichts über das Gewicht eines Kaninchens.
+  - Nr. 29: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie schwer ist das schwerste Kaninchen im Tierpark Musterstadt? Internetseite (tierpark-news.example/kaninchen) - Überschrift: Das schwerste Kaninchen im Tierpark - Autorzeile: Von Nina Alt, schreibt Pferdebücher - Datumszeile: Stand: vor 10 Tagen - Text: Im Tierpark Musterstadt wiegt das schwerste Kaninchen 7 Kilogramm. - Quellenzeile: Mehr zum Thema: Fotos - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Nina Alt, Musterweg 4, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Autorzeile) – Bücher über Pferde sagen nichts über das Gewicht eines Kaninchens.
   - Nr. 30: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie schwer ist das schwerste Kaninchen im Tierpark Musterstadt? Internetseite (tierpark-news.example/kaninchen) - Überschrift: Das schwerste Kaninchen im Tierpark - Autorzeile: Von Nina Alt, schreibt Pferdebücher - Datumszeile: Stand: vor 9 Jahren - Text: Im Tierpark Musterstadt wiegt das schwerste Kaninchen 7 Kilogramm. - Quellenzeile: Quelle: Wiegeliste des Tierparks Musterstadt - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Nina Alt, Musterweg 4, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Autorzeile) – Bücher über Pferde sagen nichts über das Gewicht eines Kaninchens.
   - Nr. 31: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wann hat der Zoo Musterstadt heute geöffnet? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Öffnungszeiten im Zoo Musterstadt - Profil: Von Emma Kurt, war einmal im Zoo - Zeitangabe: Gepostet vor 9 Jahren - Beitrag: Der Zoo Musterstadt hat täglich von 9 bis 18 Uhr geöffnet. - Quellenangabe: Quelle: Aushang am Eingang des Zoos - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Profil) – Ein Besuch macht niemanden zur Stelle für Öffnungszeiten.
   - Nr. 32: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wann hat der Zoo Musterstadt heute geöffnet? Internetseite (zoo-musterstadt-info.example/zeiten) - Überschrift: Öffnungszeiten im Zoo Musterstadt - Autorzeile: Thema: Tiere - Datumszeile: Stand: vor 6 Jahren - Text: Der Zoo Musterstadt hat täglich von 9 bis 18 Uhr geöffnet. - Quellenzeile: Quelle: Aushang am Eingang des Zoos - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Datenschutz · Kontaktformular → Lösung: - Wer? unbekannt (Stelle: Autorzeile) – Es steht nirgends ein Name einer Person.
@@ -158,12 +149,12 @@ siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
   - Nr. 41: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie trinkt ein Elefant? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Der Rüssel als Werkzeug - Profil: Von Aylin Kaya, Tierpflegerin bei den Elefanten im Zoo Musterstadt - Zeitangabe: Gepostet vor 4 Jahren - Beitrag: Ein Elefant saugt Wasser in den Rüssel und spritzt es sich dann ins Maul. - Quellenangabe: Das sagen viele. - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Profil) – Eine Pflegerin bei den Elefanten sieht täglich, wie sie trinken.
   - Nr. 42: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Beine hat eine Spinne? Internetseite (krabbelkunde.example/spinnen) - Überschrift: So ist eine Spinne gebaut - Autorzeile: Von Jonas Reich, Biologe am Museum Musterstadt - Datumszeile: Stand: vor 6 Jahren - Text: Eine Spinne hat acht Beine. Insekten haben dagegen nur sechs. - Quellenzeile: Quelle: Museum für Naturkunde Musterstadt, Ausstellung „Spinnen“ - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Jonas Reich, Musterweg 4, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Autorzeile) – Ein Biologe im Museum erforscht Tiere.
   - Nr. 43: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Der Schlaf der Koalas - Profil: Von Dr. Eva Kurz, Zahnärztin - Zeitangabe: Gepostet vor 2 Wochen - Beitrag: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenangabe: Fachleute sagen das. - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Profil) – Zahnärzte kennen sich mit Zähnen aus, nicht mit dem Schlaf von Koalas.
-  - Nr. 44: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie schwer ist das schwerste Kaninchen im Tierpark Musterstadt? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Das schwerste Kaninchen im Tierpark - Profil: Von Paul Brandt, Tierpfleger im Tierpark Musterstadt - Zeitangabe: Gepostet letzten Monat - Beitrag: Im Tierpark Musterstadt wiegt das schwerste Kaninchen 7 Kilogramm. - Quellenangabe: Das sagen viele. - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Profil) – Ein Tierpfleger wiegt und versorgt die Tiere.
+  - Nr. 44: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie schwer ist das schwerste Kaninchen im Tierpark Musterstadt? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Das schwerste Kaninchen im Tierpark - Profil: Von Paul Brandt, Tierpfleger im Tierpark Musterstadt - Zeitangabe: Gepostet vor 10 Tagen - Beitrag: Im Tierpark Musterstadt wiegt das schwerste Kaninchen 7 Kilogramm. - Quellenangabe: Das sagen viele. - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Profil) – Ein Tierpfleger wiegt und versorgt die Tiere.
   - Nr. 45: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Der Schlaf der Koalas - Profil: tierfan_77 · 12 Freunde - Zeitangabe: Gepostet vor 4 Jahren - Beitrag: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenangabe: Das sagen viele. - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? unbekannt (Stelle: Profil) – Es steht nirgends ein Name einer Person.
   - Nr. 46: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie trinkt ein Elefant? Internetseite (dickhaeuter.example/trinken) - Überschrift: Der Rüssel als Werkzeug - Autorzeile: Von Aylin Kaya, Tierpflegerin bei den Elefanten im Zoo Musterstadt - Datumszeile: Stand: vor 9 Jahren - Text: Ein Elefant saugt Wasser in den Rüssel und spritzt es sich dann ins Maul. - Quellenzeile: Das hört man oft. - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Aylin Kaya, Musterweg 4, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Autorzeile) – Eine Pflegerin bei den Elefanten sieht täglich, wie sie trinken.
   - Nr. 47: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wann hat der Zoo Musterstadt heute geöffnet? Internetseite (zoo-musterstadt-info.example/zeiten) - Überschrift: Öffnungszeiten im Zoo Musterstadt - Autorzeile: Von Sara Demir, arbeitet an der Zookasse - Datumszeile: Stand: vor 9 Jahren - Text: Der Zoo Musterstadt hat täglich von 9 bis 18 Uhr geöffnet. - Quellenzeile: Das hört man oft. - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Sara Demir, Musterweg 4, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Autorzeile) – Wer an der Kasse arbeitet, kennt die Öffnungszeiten.
   - Nr. 48: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Internetseite (tierwissen.example/koala) - Überschrift: Der Schlaf der Koalas - Autorzeile: Von Dr. Mira Sonnfeld, Tierärztin im Zoo Musterstadt - Datumszeile: Stand: vor 4 Jahren - Text: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenzeile: Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34 - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Dr. Mira Sonnfeld, Musterweg 4, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Autorzeile) – Eine Tierärztin im Zoo kennt die Tiere dort.
-  - Nr. 49: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Internetseite (tierwissen.example/koala) - Überschrift: Der Schlaf der Koalas - Autorzeile: Von Dr. Eva Kurz, Zahnärztin - Datumszeile: Stand: letzten Monat - Text: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenzeile: Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34 - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Dr. Eva Kurz, Musterweg 4, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Autorzeile) – Zahnärzte kennen sich mit Zähnen aus, nicht mit dem Schlaf von Koalas.
+  - Nr. 49: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Internetseite (tierwissen.example/koala) - Überschrift: Der Schlaf der Koalas - Autorzeile: Von Dr. Eva Kurz, Zahnärztin - Datumszeile: Stand: vor 10 Tagen - Text: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenzeile: Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34 - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Dr. Eva Kurz, Musterweg 4, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Autorzeile) – Zahnärzte kennen sich mit Zähnen aus, nicht mit dem Schlaf von Koalas.
   - Nr. 50: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Der Schlaf der Koalas - Profil: Von Dr. Mira Sonnfeld, Tierärztin im Zoo Musterstadt - Zeitangabe: Gepostet vor 4 Jahren - Beitrag: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenangabe: Quelle: Buch „Beuteltiere“, Wolkenverlag, Seite 34 - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Profil) – Eine Tierärztin im Zoo kennt die Tiere dort.
   - Nr. 51: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wann hat der Zoo Musterstadt heute geöffnet? Internetseite (zoo-musterstadt-info.example/zeiten) - Überschrift: Öffnungszeiten im Zoo Musterstadt - Autorzeile: Thema: Tiere - Datumszeile: Stand: vor 3 Tagen - Text: Der Zoo Musterstadt hat täglich von 9 bis 18 Uhr geöffnet. - Quellenzeile: Das hört man oft. - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Datenschutz · Kontaktformular → Lösung: - Wer? unbekannt (Stelle: Autorzeile) – Es steht nirgends ein Name einer Person.
   - Nr. 52: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie schwer ist das schwerste Kaninchen im Tierpark Musterstadt? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Das schwerste Kaninchen im Tierpark - Profil: Von Paul Brandt, Tierpfleger im Tierpark Musterstadt - Zeitangabe: Gepostet vor 3 Tagen - Beitrag: Im Tierpark Musterstadt wiegt das schwerste Kaninchen 7 Kilogramm. - Quellenangabe: Das hört man oft. - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Profil) – Ein Tierpfleger wiegt und versorgt die Tiere.
@@ -172,7 +163,7 @@ siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
   - Nr. 55: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wann hat der Zoo Musterstadt heute geöffnet? Internetseite (zoo-musterstadt-info.example/zeiten) - Überschrift: Öffnungszeiten im Zoo Musterstadt - Autorzeile: Von Tim Sauer, war einmal im Zoo - Datumszeile: Teilen · Drucken - Text: Der Zoo Musterstadt hat täglich von 9 bis 18 Uhr geöffnet. - Quellenzeile: Das hört man oft. - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Tim Sauer, Musterweg 4, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Autorzeile) – Ein Besuch macht niemanden zur Stelle für Öffnungszeiten.
   - Nr. 56: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wann hat der Zoo Musterstadt heute geöffnet? Internetseite (zoo-musterstadt-info.example/zeiten) - Überschrift: Öffnungszeiten im Zoo Musterstadt - Autorzeile: Von Emma Kurt, war einmal im Zoo - Datumszeile: Stand: vor 3 Tagen - Text: Der Zoo Musterstadt hat täglich von 9 bis 18 Uhr geöffnet. - Quellenzeile: Quelle: Aushang am Eingang des Zoos - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Emma Kurt, Musterweg 4, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Autorzeile) – Ein Besuch macht niemanden zur Stelle für Öffnungszeiten.
   - Nr. 57: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Der Schlaf der Koalas - Profil: tierfan_77 · 12 Freunde - Zeitangabe: Gepostet vor 9 Jahren - Beitrag: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenangabe: Mehr zum Thema: Fotos - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? unbekannt (Stelle: Profil) – Es steht nirgends ein Name einer Person.
-  - Nr. 58: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wann hat der Zoo Musterstadt heute geöffnet? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Öffnungszeiten im Zoo Musterstadt - Profil: Von Leon Horn, arbeitet an der Zookasse - Zeitangabe: Gepostet letzten Monat - Beitrag: Der Zoo Musterstadt hat täglich von 9 bis 18 Uhr geöffnet. - Quellenangabe: Das sagen viele. - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Profil) – Wer an der Kasse arbeitet, kennt die Öffnungszeiten.
+  - Nr. 58: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wann hat der Zoo Musterstadt heute geöffnet? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: Öffnungszeiten im Zoo Musterstadt - Profil: Von Leon Horn, arbeitet an der Zookasse - Zeitangabe: Gepostet vor 10 Tagen - Beitrag: Der Zoo Musterstadt hat täglich von 9 bis 18 Uhr geöffnet. - Quellenangabe: Das sagen viele. - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Profil) – Wer an der Kasse arbeitet, kennt die Öffnungszeiten.
   - Nr. 59: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Internetseite (tierwissen.example/koala) - Überschrift: Der Schlaf der Koalas - Autorzeile: Thema: Tiere - Datumszeile: Stand: vor 3 Tagen - Text: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenzeile: Mehr zum Thema: Fotos - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Datenschutz · Kontaktformular → Lösung: - Wer? unbekannt (Stelle: Autorzeile) – Es steht nirgends ein Name einer Person.
   - Nr. 60: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Stunden schläft ein Koala am Tag? Internetseite (tierwissen.example/koala) - Überschrift: Der Schlaf der Koalas - Autorzeile: Von Dr. Ina Moser, Tierärztin im Zoo Musterstadt - Datumszeile: Stand: vor 9 Jahren - Text: Ein Koala schläft etwa 18 bis 22 Stunden am Tag. Sein Futter, Eukalyptus, gibt nur wenig Energie. - Quellenzeile: Das hört man oft. - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Impressum: Dr. Ina Moser, Musterweg 4, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Autorzeile) – Eine Tierärztin im Zoo kennt die Tiere dort.
   - Nr. 61: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie trinkt ein Elefant? Internetseite (dickhaeuter.example/trinken) - Überschrift: Der Rüssel als Werkzeug - Autorzeile: Thema: Tiere - Datumszeile: Teilen · Drucken - Text: Ein Elefant saugt Wasser in den Rüssel und spritzt es sich dann ins Maul. - Quellenzeile: Mehr zum Thema: Fotos - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Datenschutz · Kontaktformular → Lösung: - Wer? unbekannt (Stelle: Autorzeile) – Es steht nirgends ein Name einer Person.
@@ -183,17 +174,17 @@ siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
   - Nr. 66: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Beine hat eine Spinne? Beitrag im Netzwerk „Tierfreunde“ - Überschrift: So ist eine Spinne gebaut - Profil: Von Ben Roth, hat ein Spinnen-Poster - Zeitangabe: Teilen · Drucken - Beitrag: Eine Spinne hat acht Beine. Insekten haben dagegen nur sechs. - Quellenangabe: Das hört man oft. - Seitenleiste: Weitere Artikel: Tiere im Winter · Nester bauen - Impressum des Netzwerks: Impressum: Tierfreunde GmbH, Beispielplatz 1, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Profil) – Ein Poster zeigt, dass man Spinnen mag, nicht, dass man sie erforscht.
   - Nr. 67: Prüfe die Quelle: Wähle deine Antwort und zeig die Stelle in der Quelle. Deine Suchfrage: Wie viele Beine hat eine Spinne? Internetseite (krabbelkunde.example/spinnen) - Überschrift: So ist eine Spinne gebaut - Autorzeile: Thema: Tiere - Datumszeile: Teilen · Drucken - Text: Eine Spinne hat acht Beine. Insekten haben dagegen nur sechs. - Quellenzeile: Quelle: Museum für Naturkunde Musterstadt, Ausstellung „Spinnen“ - Seitenrand: Weitere Artikel: Tiere im Winter · Nester bauen - Fußzeile: Datenschutz · Kontaktformular → Lösung: - Wer? unbekannt (Stelle: Autorzeile) – Es steht nirgends ein Name einer Person.
 
-### Aufgabe stelle-suchen
+### Aufgabe name-reicht-nicht
 
-- Aufgabe: Auf einer Internetseite findest du keine Autorzeile. Wo suchst du als Nächstes nach einem Namen?
+- Aufgabe: Jonas sagt: „Im Impressum steht Nina Alt. Sie schreibt Pferdebücher. Also kann ich ihr beim Gewicht eines Kaninchens trauen.“ Was fehlt in seiner Begründung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Impressum – Es nennt, wer verantwortlich ist.
-  - ✗ In der Überschrift – Sie sagt, worum es geht, nicht wer die Seite macht.
-  - ✗ In der Werbung am Rand – Werbung will etwas verkaufen.
-- Lösung: Im Impressum
-- Erklärung: Fehlt die Autorzeile, hilft das Impressum.
-- Link: [../?via=tutor#stelle-suchen](../?via=tutor#stelle-suchen)
+  - ✗ Ein Name, denn er hat auf der Seite keinen gefunden – Den Namen hat er: Nina Alt.
+  - ✓ Ein Fachbezug, denn Pferde sind keine Kaninchen – Ihre Arbeit hat mit dem Thema nichts zu tun.
+  - ✗ Eine Anschrift, denn ohne sie zählt der Name nicht – Ein Impressum nennt auch die Anschrift. Am Thema ändert sie nichts.
+- Lösung: Ein Fachbezug, denn Pferde sind keine Kaninchen
+- Erklärung: Ein Name zeigt, wer etwas sagt. Ob die Person Bescheid weiß, zeigt erst ihr Fachbezug.
+- Link: [../?via=tutor#name-reicht-nicht](../?via=tutor#name-reicht-nicht)
 
 ### Aufgabe fachbezug
 
@@ -208,27 +199,14 @@ siehst. „Neue Aufgabe“ gibt dir eine neue Quelle.
 - Erklärung: Fachbezug hängt am Thema der Frage, nicht nur an einem Beruf.
 - Link: [../?via=tutor#fachbezug](../?via=tutor#fachbezug)
 
-### Aufgabe dr-koala
-
-- Aufgabe: Ein Beitrag steht unter dem Profil „Dr_Koala“, das 5000 Freunde hat. Darunter steht: „Ich liebe Koalas!“ Was davon zeigt, dass sich die Person mit Koalas auskennt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das „Dr“ im Profilnamen – Einen Profilnamen kann sich jeder aussuchen. Und ein Doktor kann ein Zahnarzt sein.
-  - ✗ Die 5000 Freunde – Viele Freunde heißt nur, dass viele den Beitrag sehen.
-  - ✓ Weder Name noch Freunde noch Liebe zu Koalas – Keine dieser Angaben zeigt, was jemand gelernt hat.
-  - ✗ Dass die Person Koalas liebt – Lieben kann man Koalas auch, ohne viel über sie zu wissen.
-- Lösung: Weder Name noch Freunde noch Liebe zu Koalas
-- Erklärung: Fachbezug zeigt sich am Beruf oder an der Aufgabe, nicht an Profilname oder Beliebtheit.
-- Link: [../?via=tutor#dr-koala](../?via=tutor#dr-koala)
-
 ### Aufgabe netzwerk-impressum
 
 - Aufgabe: Mia liest im Netzwerk einen Beitrag. Ganz unten steht: „Impressum: Tierfreunde GmbH“. Mia sagt: „Dann hat die GmbH den Beitrag geschrieben.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die GmbH betreibt das Netzwerk. Wer den Beitrag schrieb, steht beim Profil. – Es nennt den Betreiber, nicht die Person, die schreibt.
-  - ✗ Die GmbH hat den Beitrag geschrieben, denn ihr Name steht unter ihm. – Es steht unter allen Beiträgen, egal wer schreibt.
-  - ✗ Die GmbH hat den Beitrag geprüft, also stimmt, was darin steht. – Ein Impressum sagt nicht, dass der Betreiber einen Beitrag geprüft hat.
+  - ✗ Die GmbH hat den Beitrag selbst geschrieben, denn ihr Name steht darunter. – Es steht unter allen Beiträgen, egal wer schreibt.
+  - ✗ Die GmbH hat den Beitrag vorher geprüft, also stimmt alles, was darin steht. – Ein Impressum sagt nicht, dass der Betreiber einen Beitrag geprüft hat.
 - Lösung: Die GmbH betreibt das Netzwerk. Wer den Beitrag schrieb, steht beim Profil.
 - Erklärung: Bei Beiträgen suchst du zuerst beim Profil, wer schreibt.
 - Link: [../?via=tutor#netzwerk-impressum](../?via=tutor#netzwerk-impressum)

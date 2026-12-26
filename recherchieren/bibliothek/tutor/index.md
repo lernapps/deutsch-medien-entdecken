@@ -43,26 +43,26 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit dem richtigen Buch, dem Inhaltsverzeichnis und dem Register findest du die Seite.
 
-### Welches Buch?
+Im Netz hast du mit Suchwörtern gesucht. Für ein Plakat lohnt sich ein zweiter Weg: Bücher. In der Schulbücherei stehst du dann vor einem Regal mit vielen dicken Bänden und brauchst nur eine Angabe. Alles zu lesen dauert viel zu lange.
+
+### Zwei Bücher, eine Frage
+
+Ein Blick in zwei Bücher (ausgedacht):
+- Buch | Vorn und hinten steht
+- „Vögel der Welt“ | hinten: Pinguin 30
+- „Pinguine im Eis“ | vorn: „Brüten, ab Seite 18“; hinten: Ei 19, Futter 24
 
 - Aufgabe `welches-buch` (unten)
 
-### Inhalt und Register
+### Vorn für das Thema, hinten für das Wort
 
-- **Sachbuch**: Ein Buch, das Tatsachen erklärt. Es erzählt keine erfundene Geschichte.
+In „Pinguine im Eis“ hast du die Stelle gefunden, ohne eine Seite zu lesen. Vorn steht das **Inhaltsverzeichnis**: Es zeigt die Kapitel, also worum es im Buch geht. Hinten steht in vielen Sachbüchern das **Register**: wichtige Wörter nach dem Alphabet mit den Seiten, auf denen sie vorkommen. Wähl also zuerst ein Sachbuch zu deinem Tier. Such dann im Register dein Wort. Fehlt es, probier ein verwandtes, etwa „Futter“ statt „Essen“.
+
+**Merke: Vorn siehst du, ob das Buch passt, hinten, auf welcher Seite die Antwort steht.**
 
 - **Inhaltsverzeichnis**: Liste der Kapitel am Anfang eines Buches, mit den Seitenzahlen.
 
-- **Register**: Liste wichtiger Wörter am Ende eines Sachbuches, nach dem Alphabet, mit den Seiten, auf denen sie vorkommen.
-
-Was hilft wobei?:
-- Du willst | Du schaust
-- wissen, worum ein Buch geht | ins Inhaltsverzeichnis
-- eine bestimmte Sache finden | ins Register
-
-**Merke: Typischer Fehler**
-
-Das ganze Buch von vorn zu lesen, um eine einzige Angabe zu finden. Das Register führt dich direkt hin.
+- **Register**: Liste wichtiger Wörter am Ende eines Sachbuches, nach dem Alphabet, mit Seitenzahlen.
 
 ### Jetzt schlägst du nach
 
@@ -70,7 +70,7 @@ Nimm das passende Buch, schau ins Register und wähle die Seite.
 
 - Aufgabe `buch-wahl` (unten)
 
-### Jetzt du
+### Entscheide
 
 - Aufgabe `was-im-register` (unten)
 
@@ -78,14 +78,14 @@ Nimm das passende Buch, schau ins Register und wähle die Seite.
 
 ### Aufgabe welches-buch
 
-- Aufgabe: Du willst wissen, wie ein Pinguin seine Eier warm hält. Zwei Sachbücher: In „Vögel der Welt“ steht im Register nur „Pinguin 30“. In „Pinguine im Eis“ steht im Inhalt das Kapitel „Brüten“. Welches nimmst du zuerst?
+- Aufgabe: Du willst wissen, wie ein Pinguin seine Eier warm hält. Wo suchst du zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Vögel der Welt“, weil es mehr Vögel enthält – Mehr Vögel heißt oft weniger über jeden einzelnen.
-  - ✓ „Pinguine im Eis“, weil ein Kapitel zu deiner Frage passt – Beim Brüten geht es um die Eier.
-  - ✗ Egal, denn beide sind Sachbücher – Schau ins Inhaltsverzeichnis und ins Register, ehe du wählst.
-- Lösung: „Pinguine im Eis“, weil ein Kapitel zu deiner Frage passt
-- Erklärung: Inhaltsverzeichnis und Register zeigen, welches Buch deine Frage beantwortet.
+  - ✗ In „Vögel der Welt“, weil dort mehr Vögel vorkommen – Ein Buch über viele Vögel hat für jeden nur wenig Platz.
+  - ✓ In „Pinguine im Eis“, weil ein Kapitel zur Frage passt – Beim Brüten geht es um die Eier.
+  - ✗ In beiden von vorn bis hinten, damit nichts entgeht – Beide Bücher sagen dir, wo etwas steht. Nutze das.
+- Lösung: In „Pinguine im Eis“, weil ein Kapitel zur Frage passt
+- Erklärung: Die Listen vorn und hinten im Buch zeigen, ob es zu deiner Frage passt und wo die Antwort steht.
 - Link: [../?via=tutor#welches-buch](../?via=tutor#welches-buch)
 
 ### Aufgabe buch-wahl
@@ -96,7 +96,8 @@ Nimm das passende Buch, schau ins Register und wähle die Seite.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Füllwörter, ein zu weites, zu enges oder nebensächliches Wort in die Suche geschrieben.
   - F2: Die Anzeige oder einen Treffer zu einer anderen Frage gewählt.
-  - F3: Eine Geschichte statt eines Sachbuchs genommen.
+  - F3: Bei zwei Bedingungen einen Treffer gewählt, der nur eine erfüllt.
+  - F4: Eine Geschichte statt eines Sachbuchs genommen.
 - Link zu Nummer n: `../?buch-wahl=n&via=tutor#buch-wahl`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Welches Buch aus der Bibliothek nimmst du? Deine Frage: Wie lange ruht ein Koala am Tag? - Tiere der Erde (Sachbuch). Inhaltsverzeichnis: Afrika, ab Seite 6; Asien, ab Seite 20; Australien, ab Seite 40. Register: Elefant 8, Koala 42, Tiger 24 - Beuteltiere (Sachbuch). Inhaltsverzeichnis: Wie Koalas leben, ab Seite 8; Essen und Trinken, ab Seite 20; Ein Tag im Baum, ab Seite 30. Register: Eukalyptus 22, Jungtier 12, Krallen 9, Schlaf 34 - Kimo der kleine Koala (Geschichte). Inhaltsverzeichnis: Kimo wacht auf; Der Sturm; Kimo findet Freunde. Dieses Buch hat kein Register. → Lösung: Buch „Beuteltiere“, Register: Schlaf, Seite 34.
@@ -169,25 +170,25 @@ Nimm das passende Buch, schau ins Register und wähle die Seite.
 
 ### Aufgabe was-im-register
 
-- Aufgabe: Welche Aussagen stimmen?
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: Du suchst im Register eines Elefantenbuches „Schwimmen“. Das Wort steht nicht da. Was tust du?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Register stehen Wörter nach dem Alphabet. – So findest du ein Wort schnell.
-  - ✓ Das Register steht meist am Ende des Buches. – Dort liegen die Stichwörter mit Seitenzahlen.
-  - ✗ Jede Geschichte hat ein Register. – Geschichten haben meist keines.
-  - ✗ Die Seitenzahl im Register zeigt, wie viele Seiten das Buch hat. – Sie zeigt, auf welcher Seite das Wort vorkommt.
-- Lösung: Im Register stehen Wörter nach dem Alphabet.; Das Register steht meist am Ende des Buches.
-- Erklärung: Register führen dich über ein Wort zur Seite.
+  - ✓ Ich schaue bei einem verwandten Wort wie „Wasser“ nach – Das Buch kann dieselbe Sache mit einem anderen Wort nennen.
+  - ✗ Ich weiß dann, dass in dem Buch nichts dazu steht – Vielleicht heißt die Sache dort nur anders.
+  - ✗ Ich lese das Buch von der ersten bis zur letzten Seite – Das geht, dauert aber lange. Versuch erst etwas Schnelleres.
+- Lösung: Ich schaue bei einem verwandten Wort wie „Wasser“ nach
+- Erklärung: Im Register steht ein Wort für die Sache. Es muss nicht dein Wort sein.
 - Link: [../?via=tutor#was-im-register](../?via=tutor#was-im-register)
 
 ### Aufgabe suchplan
 
-- Aufgabe: Du sollst für die Ausstellung herausfinden, wie lange ein Elefant am Tag frisst. Schreib deinen Suchplan: Suchwörter, was du bei den Treffern beachtest, und wie du in einem Buch nachschlägst.
+- Aufgabe: Jonas schreibt dir: „Ich soll fürs Plakat herausfinden, wie lange ein Elefant am Tag frisst. Ich habe getippt: ‚Wie lange frisst ein Elefant am Tag bitte‘ und gleich den obersten Treffer geöffnet: ‚Anzeige: Kuschel-Elefant jetzt kaufen‘. Dann habe ich ‚Tiere der Erde‘ von Seite 1 an gelesen und nach zwanzig Minuten aufgehört. Was soll ich machen?“ Antworte Jonas mit einem besseren Plan in drei bis fünf Sätzen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Suchwörter nennen Tier und Sache, ohne Füllwörter. Quelle: [/recherchieren/suchen/#regel](../../../recherchieren/suchen/#regel)
-  - P2 (Inhalt) Du sagst, woran du Anzeigen oder unpassende Treffer erkennst. Quelle: [/recherchieren/suchen/#regel](../../../recherchieren/suchen/#regel)
-  - P3 (Inhalt) Du schlägst im Register eines Sachbuches nach. Quelle: [/recherchieren/bibliothek/#regel](../../../recherchieren/bibliothek/#regel)
-- Musterantwort: Ich suche mit „Elefant fressen Stunden“. Bei den Treffern lese ich Titel und Vorschau und übergehe die Anzeige. In der Bibliothek nehme ich ein Sachbuch über Elefanten und suche im Register unter „Futter“.
+  - P1 (Inhalt) Ich habe Jonas Suchwörter genannt, die Elefant, Fressen und die Zeit enthalten, ohne Füllwörter wie „bitte“. Quelle: [/recherchieren/suchen/#regel](../../../recherchieren/suchen/#regel)
+  - P2 (Inhalt) Ich habe erklärt, dass sein oberster Treffer eine Anzeige war, die etwas verkaufen will und seine Frage nicht beantwortet. Quelle: [/recherchieren/suchen/#regel](../../../recherchieren/suchen/#regel)
+  - P3 (Inhalt) Ich habe ihm ein Sachbuch über Elefanten empfohlen statt eines Buches über alle Tiere. Quelle: [/recherchieren/bibliothek/#regel](../../../recherchieren/bibliothek/#regel)
+  - P4 (Inhalt) Ich habe gesagt, dass er hinten im Register unter „Fressen“, „Futter“ oder „Nahrung“ nachschlägt, statt von vorn zu lesen. Quelle: [/recherchieren/bibliothek/#regel](../../../recherchieren/bibliothek/#regel)
+- Musterantwort: Jonas, such lieber mit „Elefant fressen Stunden“. Dein oberster Treffer war eine Anzeige: Er will dir ein Kuscheltier verkaufen und sagt nichts übers Fressen. In der Bücherei nimmst du besser ein Sachbuch nur über Elefanten. Schau hinten im Register unter „Futter“ oder „Fressen“ nach, dann musst du nicht von vorn lesen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#suchplan](../?via=tutor#suchplan)

@@ -43,27 +43,35 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Regieanweisungen sagen, was man hört. So richtest du eine Szene ein und begründest deine Wahl.
 
-### Was steht in Klammern?
+Du weißt, womit ein Hörspiel arbeitet. Für die Hörstation müssen mehrere Kinder dieselbe Szene so sprechen, dass sie gleich klingt. Das kennst du vom Klassentheater: Ohne Hinweise spricht jeder anders.
+
+### Ein Skript
+
+**Beispiel: Nachts in der Ausstellung (ausgedacht)**
+
+(Stille. Dann: ein Tropfen.)
+
+MIA (flüstert): Hörst du das?
+
+BEN (zittert): Das kommt aus dem Raum mit den Fischen.
+
+(Schritte auf dem Holzboden. Die Musik wird tiefer.)
+
+MIA (schnell): Licht an, sofort!
+
+(Schalter klickt. Fröhliche Flöte.)
+
+BEN (lacht): Nur der Wasserhahn!
 
 - Aufgabe `klammer` (unten)
 
-### Das Skript
+### Was in Klammern steht
 
-**Nachts in der Ausstellung** (ausgedacht)
+Das Skript enthält zwei Sorten von Zeilen: Was die Figuren sagen, und in Klammern, was man sonst hört oder wie jemand spricht. Solche Hinweise heißen **Regieanweisungen**. Sie machen aus Wörtern eine Szene: erst Stille und ein Tropfen, dann ein zittriges Flüstern, am Ende Flöte und Lachen. Jede Anweisung soll zur Stimmung passen, die du willst. Viele Geräusche gleichzeitig machen eine Szene nicht spannender.
 
-(Stille. Dann: ein Tropfen.)
-MIA (flüstert): Hörst du das?
-BEN (zittert): Das kommt aus dem Raum mit den Fischen.
-(Schritte auf dem Holzboden. Die Musik wird tiefer.)
-MIA (schnell): Licht an, sofort!
-(Schalter klickt. Fröhliche Flöte.)
-BEN (lacht): Nur der Wasserhahn!
+**Merke: Jede Anweisung soll etwas dazu tun, wie sich die Zuhörer fühlen.**
 
 - **Regieanweisung**: Ein Hinweis im Skript, meist in Klammern, der sagt, was zu hören ist oder wie jemand spricht.
-
-**Merke: Typischer Fehler**
-
-Viele Geräusche gleichzeitig machen eine Szene nicht spannender. Jedes Mittel soll zur Stimmung passen.
 
 ### Bau die Szene
 
@@ -79,20 +87,20 @@ Viele Geräusche gleichzeitig machen eine Szene nicht spannender. Jedes Mittel s
 
 ### Deine Szene
 
-Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: Du hast gesucht, geprüft und selbst erzählt.
-
 - Aufgabe `eigene-szene` (unten)
+
+Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: Du hast gesucht, geprüft und selbst erzählt.
 
 ### Aufgabe klammer
 
-- Aufgabe: Im Skript steht: MIA (flüstert): Hörst du das? Was bedeutet „(flüstert)“?
+- Aufgabe: Mia soll bei „Hörst du das?“ nicht ängstlich klingen, sondern freudig gespannt. Welche Anweisung passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das liest Mia laut vor – Es ist eine Anweisung an die Sprecherin, kein Text der Figur.
-  - ✓ So soll Mia den Satz sprechen – Die Regieanweisung sagt, wie man spricht.
-  - ✗ Mia darf den Satz weglassen – Der Satz danach gehört zur Szene.
-- Lösung: So soll Mia den Satz sprechen
-- Erklärung: Regieanweisungen sagen, was man hört und wie man spricht. Sie werden nicht mitgelesen.
+  - ✗ (flüstert mit zittriger Stimme) – Zittern und Flüstern klingen nach Angst.
+  - ✓ (ruft laut, hell und lachend) – Eine helle, lachende Stimme klingt nach Freude.
+  - ✗ (spricht ganz langsam und tief) – Langsam und tief klingt ernst, nicht freudig.
+- Lösung: (ruft laut, hell und lachend)
+- Erklärung: Die Klammer sagt, wie ein Satz klingen soll. Mit ihr ändert sich, was die Zuhörer fühlen.
 - Link: [../?via=tutor#klammer](../?via=tutor#klammer)
 
 ### Aufgabe szene-ordnen
@@ -130,12 +138,12 @@ Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: D
 
 ### Aufgabe tropfen
 
-- Aufgabe: Warum beginnt die Szene mit Stille und einem einzelnen Tropfen?
+- Aufgabe: Warum beginnt die Szene „Nachts in der Ausstellung“ von oben mit Stille und einem einzelnen Tropfen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist – In der Stille fällt ein einzelnes Geräusch besonders auf.
-  - ✗ Damit man erfährt, wo die Szene spielt, mehr nicht – Ein Tropfen verrät etwas vom Ort, soll aber vor allem gespannt machen.
-  - ✗ Weil ein Hörspiel immer so anfangen muss – Es gibt viele Anfänge. Hier soll es unheimlich beginnen.
+  - ✗ Damit die Zuhörenden gleich am Anfang wissen, wie die Szene ausgeht – Ein Tropfen verrät noch nicht, was am Ende passiert.
+  - ✗ Weil jedes Hörspiel mit genau so einem Geräusch anfangen muss – Es gibt viele Anfänge. Hier soll es unheimlich beginnen.
 - Lösung: Damit die Zuhörenden aufmerksam lauschen und sich fragen, was das ist
 - Erklärung: Stille schafft Erwartung.
 - Link: [../?via=tutor#tropfen](../?via=tutor#tropfen)
@@ -146,33 +154,34 @@ Mit Comic und Hörspiel ist die Ausstellung „Rekorde der Tierwelt“ fertig: D
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ (Schritte, die näher kommen) – Näherkommen erzeugt Erwartung.
-  - ✗ (Lautes Türenschlagen, dann ist alles hell und ruhig.) – Wird alles hell und ruhig, ist die Spannung vorbei.
+  - ✗ (Sanfte Musik, alles wird ruhig) – Wird alles sanft und ruhig, ist die Spannung vorbei.
   - ✓ (Herzklopfen wird schneller) – Daran hört man, wie aufgeregt das Kind ist.
-  - ✗ (Jemand erzählt gemütlich vom Frühstück.) – Das lenkt von der Tür weg.
+  - ✗ (Teller klappern beim Frühstück) – Das lenkt von der Tür weg.
 - Lösung: (Schritte, die näher kommen); (Herzklopfen wird schneller)
 - Erklärung: Passende Mittel verstärken die Stimmung.
 - Link: [../?via=tutor#welche-regie](../?via=tutor#welche-regie)
 
 ### Aufgabe aufloesung
 
-- Aufgabe: Stell dir vor, am Ende wird die fröhliche Flöte gestrichen. Nur der Schalter klickt, die tiefe Musik spielt weiter. Wie wirkt der Schluss?
+- Aufgabe: Stell dir vor, am Ende von „Nachts in der Ausstellung“ wird die fröhliche Flöte gestrichen. Nur der Schalter klickt, die tiefe Musik spielt weiter. Wie wirkt der Schluss?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Noch immer unheimlich, obwohl Ben lacht. – Die tiefe Musik hält die Stimmung fest und widerspricht dem Lachen.
-  - ✗ Genauso fröhlich wie vorher. – Ohne den Wechsel der Musik fehlt die Entwarnung im Ohr.
-  - ✗ Ganz ohne Stimmung, weil es um ein Licht geht. – Musik erzeugt immer eine Stimmung, auch beim Lichtschalten.
+  - ✗ Genauso fröhlich wie mit der Flöte am Ende. – Ohne den Wechsel der Musik fehlt die Entwarnung im Ohr.
+  - ✗ Ohne Stimmung, weil es um ein Licht geht. – Musik erzeugt immer eine Stimmung, auch beim Lichtschalten.
 - Lösung: Noch immer unheimlich, obwohl Ben lacht.
 - Erklärung: Wechselt die Musik nicht, wechselt auch die Stimmung kaum.
 - Link: [../?via=tutor#aufloesung](../?via=tutor#aufloesung)
 
 ### Aufgabe eigene-szene
 
-- Aufgabe: Schreib eine kurze Hörspielszene (4 bis 8 Zeilen) zu „Ein Tier in unserer Ausstellung bewegt sich“. Lege vorher die Stimmung fest. Nutze Regieanweisungen.
+- Aufgabe: Die Regie der Hörstation schreibt: „Wir nehmen dieselben vier Sätze zweimal auf. Einmal sollen die Zuhörer Angst bekommen, einmal sollen sie sich riesig auf etwas freuen. Schreib uns für beide Fassungen die Regieanweisungen!“ MIA: Hörst du das? BEN: Es kommt aus dem Karton. MIA: Er wackelt. BEN: Ich mache ihn auf. Schreib beide Fassungen mit Anweisungen. Erkläre dann in zwei Sätzen, warum sie verschieden wirken.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Figuren stehen vor dem Satz, Regieanweisungen in Klammern. Quelle: [/hoerspiel/szene/#regel](../../../hoerspiel/szene/#regel)
-  - P2 (Inhalt) Mindestens zwei verschiedene Mittel: zum Beispiel Stimme und Geräusch. Quelle: [/hoerspiel/mittel/#regel](../../../hoerspiel/mittel/#regel)
-  - P3 (Inhalt) Du sagst in einem Satz, welche Stimmung du wolltest und welches Mittel dabei hilft. Quelle: [/hoerspiel/mittel/#regel](../../../hoerspiel/mittel/#regel)
-- Musterantwort: Stimmung: unheimlich, am Ende lustig. (Leises Scharren.) LEA (flüstert): Das Modell bewegt sich. BEN (schnell): Unmöglich! (Lautes Klappern.) LEA (lacht): Da sitzt die Schulkatze drin! Das Scharren und das Flüstern machen es unheimlich, das Lachen löst die Spannung.
+  - P1 (Inhalt) In der Angst-Fassung sprechen Mia und Ben leise, zitternd oder flüsternd, und die Geräusche oder Musik klingen dunkel. Quelle: [/hoerspiel/mittel/#regel](../../../hoerspiel/mittel/#regel)
+  - P2 (Inhalt) In der Freude-Fassung sprechen sie hell, schnell oder lachend, und die Geräusche oder Musik klingen leicht. Quelle: [/hoerspiel/mittel/#regel](../../../hoerspiel/mittel/#regel)
+  - P3 (Inhalt) In beiden Fassungen steht vor dem Öffnen etwas, das warten lässt, etwa eine Stille oder ein Trommeln. Quelle: [/hoerspiel/mittel/#regel](../../../hoerspiel/mittel/#regel)
+  - P4 (Inhalt) Ich habe erklärt, dass die Wörter gleich sind und erst Stimme, Geräusch, Musik oder Stille die Stimmung machen. Quelle: [/hoerspiel/szene/#regel](../../../hoerspiel/szene/#regel)
+- Musterantwort: Angst: (Dunkler, tiefer Ton.) MIA (flüstert): Hörst du das? BEN (zittert): Es kommt aus dem Karton. (Ein Kratzen.) MIA (ganz leise): Er wackelt. (Stille.) BEN (stockt): Ich mache ihn auf. Freude: (Eine helle Flöte.) MIA (lacht): Hörst du das? BEN (schnell, hell): Es kommt aus dem Karton. (Ein fröhliches Fiepen.) MIA (jubelt): Er wackelt. (Ein Trommelwirbel.) BEN (lacht): Ich mache ihn auf. Die Wörter sind gleich. Erst die Stimmen und Klänge sagen, ob man sich fürchtet oder freut.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-szene](../?via=tutor#eigene-szene)

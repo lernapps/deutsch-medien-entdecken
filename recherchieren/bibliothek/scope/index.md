@@ -1,7 +1,6 @@
 # In der Bibliothek
 
-Die Seite zeigt, wie man in der Bibliothek sucht: ein Sachbuch zum Thema wählen (keine Geschichte), im
-Inhaltsverzeichnis die Kapitel ansehen und im Register nach dem Stichwort nachschlagen, um die Seite zu finden.
+Die Seite zeigt, wie man in der Bibliothek sucht: ein Sachbuch zum Thema wählen, im Inhaltsverzeichnis die Kapitel ansehen und im Register nach dem Stichwort oder einem verwandten Wort nachschlagen, um die Seite zu finden.
 
 ## Gehört nicht dazu
 

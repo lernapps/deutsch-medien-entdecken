@@ -43,36 +43,35 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Denk über einen Tag mit Medien nach: was, wie lange, wozu und wie es dir ging.
 
-### Beschreiben, nicht bewerten
+Du weißt jetzt, wozu du Medien nutzt. Ob dir das guttut, sagt der Zweck allein nicht. Vielleicht kennst du das: Nach einem Nachmittag am Bildschirm bist du einmal gut gelaunt und ein anderes Mal müde und knurrig. Um zu merken, woran das liegt, musst du genau hinschauen.
 
-- Aufgabe `beschreibung` (unten)
-
-### Vier Fragen an deinen Tag
-
-Zu jeder Medienzeit kannst du vier Dinge festhalten: **Welches Medium? Wie lange? Wozu? Wie ging es mir
-danach?** Daran merkst du, was dir guttut und was nicht.
-
-**Merke: Keine Noten**
-
-Lange ist nicht gleich schlecht und kurz nicht gleich gut. Ein Film mit der Familie kann lang sein und guttun.
-
-### Mias Tag (ausgedacht)
+### Mias Tag
 
 Mia schreibt einen Tag auf:
 - Medium und Dauer | Wozu | Danach
 - Video, eine halbe Stunde | Plätzchen backen lernen | gut
-- Nachrichten, zehn Minuten | mit Oma reden | gut
+- Sprachnachrichten, zehn Minuten | mit Oma reden | gut
 - Spiel, zwei Stunden bis spät | sich unterhalten | müde und gereizt
+
+- Aufgabe `beschreibung` (unten)
+
+### Beschreiben, dann überlegen
+
+Mias Liste hilft, weil zu jedem Eintrag vier Dinge dastehen: **Welches Medium? Wie lange? Wozu? Wie ging es mir danach?** Schreib zuerst nur auf, was war, ohne „zu viel“ oder „schlecht“. Danach überlegst du, was dir guttut und was du ändern möchtest. Lange ist nicht gleich schlecht: Ein Film mit der Familie kann lang sein und guttun. Ein guter Vorsatz setzt genau dort an, wo es nicht gut ging.
+
+**Merke: Erst genau beschreiben, dann entscheiden, was du änderst.**
+
+### Dein Tag (wenn du magst)
+
+Du musst nichts ausfüllen. Wenn du magst, halte einen Tag fest, deinen oder einen ausgedachten. Nichts wird gespeichert.
+
+Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **Medium**, **Dauer** (kurz, mittel, lang), **Zweck** und **wie es dir danach ging** (gut, geht so, nicht so gut). Nichts wird gespeichert oder gesendet. Ohne JavaScript kannst du die vier Fragen auf Papier beantworten.
+
+### Jetzt urteilst du
 
 - Aufgabe `mia-vorsatz` (unten)
 
 - Aufgabe `mia-satz` (unten)
-
-### Dein Tag
-
-Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **Medium**, **Dauer** (kurz, mittel, lang), **Zweck** und **wie es dir danach ging** (gut, geht so, nicht so gut). Nichts wird gespeichert oder gesendet. Ohne JavaScript kannst du die vier Fragen auf Papier beantworten.
-
-### Jetzt du
 
 - Aufgabe `lang-schlecht` (unten)
 
@@ -80,14 +79,14 @@ Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **
 
 ### Aufgabe beschreibung
 
-- Aufgabe: In welchem Satz fehlt, wozu das Medium genutzt wurde?
+- Aufgabe: Mia war am Abend müde und gereizt. Was in ihrer Liste hängt vermutlich damit zusammen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ich habe eine halbe Stunde lang am Tablet ein Video angeschaut. – Medium und Dauer stehen da, der Zweck fehlt.
-  - ✗ Ich habe eine halbe Stunde ein Hörspiel gehört, um mich auszuruhen. – Der Zweck steht da, um sich auszuruhen.
-  - ✗ Ich habe zehn Minuten meiner Oma geschrieben, um von der Schule zu erzählen. – Der Zweck steht da, um zu erzählen.
-- Lösung: Ich habe eine halbe Stunde lang am Tablet ein Video angeschaut.
-- Erklärung: Eine genaue Beschreibung nennt Medium, Dauer und Zweck.
+  - ✗ Dass sie an dem Tag Medien genutzt hat – Nach dem Video und den Sprachnachrichten ging es ihr gut.
+  - ✓ Das lange Spiel, das bis spät dauerte – Bei diesem Eintrag steht, wie es ihr danach ging.
+  - ✗ Die Sprachnachrichten an ihre Oma – Danach ging es Mia gut.
+- Lösung: Das lange Spiel, das bis spät dauerte
+- Erklärung: Erst wenn Dauer, Zweck und Befinden nebeneinanderstehen, sieht man so einen Zusammenhang.
 - Link: [../?via=tutor#beschreibung](../?via=tutor#beschreibung)
 
 ### Aufgabe mia-vorsatz
@@ -95,10 +94,10 @@ Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **
 - Aufgabe: Welcher Vorsatz passt zu Mias Tag?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nach dem Abendessen stelle ich beim Spielen einen Wecker. – Er setzt genau dort an, wo es Mia nicht gut ging.
-  - ✗ Ich nutze ab morgen gar keine Medien mehr. – Das Video und die Nachrichten haben Mia gutgetan.
-  - ✗ Ich schaue keine Backvideos mehr an. – Damit war Mia danach zufrieden.
-- Lösung: Nach dem Abendessen stelle ich beim Spielen einen Wecker.
+  - ✗ Ab morgen nutze ich überhaupt keine Medien mehr. – Das Video und die Nachrichten haben Mia gutgetan.
+  - ✓ Beim Spielen am Abend stelle ich mir einen Wecker. – Er setzt genau dort an, wo es Mia nicht gut ging.
+  - ✗ Ich schaue mir ab morgen keine Backvideos mehr an. – Damit war Mia danach zufrieden.
+- Lösung: Beim Spielen am Abend stelle ich mir einen Wecker.
 - Erklärung: Nachdenken heißt, genau hinzusehen, was guttut und was nicht.
 - Link: [../?via=tutor#mia-vorsatz](../?via=tutor#mia-vorsatz)
 
@@ -108,8 +107,8 @@ Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Am Abend habe ich zwei Stunden gespielt und war danach gereizt. – Dauer, Tätigkeit und Befinden stehen da.
-  - ✗ Mein Abend war total schlecht und völlig sinnlos. – Das ist nur ein Urteil. Was Mia getan hat, fehlt.
-  - ✗ Ich habe wie immer viel zu lange gespielt. – „Viel zu lange“ bewertet nur. Dauer und Befinden fehlen.
+  - ✗ Mein ganzer Abend war total schlecht und völlig sinnlos. – Das ist nur ein Urteil. Was Mia getan hat, fehlt.
+  - ✗ Ich habe wie immer am Abend wieder viel zu lange gespielt. – „Viel zu lange“ bewertet nur. Dauer und Befinden fehlen.
 - Lösung: Am Abend habe ich zwei Stunden gespielt und war danach gereizt.
 - Erklärung: Erst beschreiben, dann überlegen, was du ändern willst.
 - Link: [../?via=tutor#mia-satz](../?via=tutor#mia-satz)
@@ -124,12 +123,13 @@ Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **
 
 ### Aufgabe was-tut-gut
 
-- Aufgabe: Schreib drei Sätze zu deiner Mediennutzung: Was tut dir gut? Was möchtest du ändern? Was machst du stattdessen? Du musst niemandem zeigen, was du schreibst. Nichts wird gesendet. Dein Text bleibt nur auf diesem Gerät, bis du den Tab schließt.
+- Aufgabe: Ben schreibt dir: „Gestern habe ich zwei Stunden mit meiner Cousine per Video zusammen ein Baumhaus gezeichnet. Danach ging es mir super. Später habe ich zehn Minuten im Bett Videos geschaut, in denen Leute erschreckt werden. Dann lag ich lange wach. Mama sagt: Ab jetzt nie länger als eine halbe Stunde ans Tablet. Was meinst du?“ Antworte Ben in drei bis fünf Sätzen. Du musst nichts von dir erzählen. Dein Text bleibt nur auf diesem Gerät, bis du den Tab schließt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du nennst etwas, das dir guttut, und sagst, warum. Quelle: [/mediennutzung/medientag/#regel](../../../mediennutzung/medientag/#regel)
-  - P2 (Inhalt) Du nennst etwas, das du ändern möchtest, oder sagst, warum du nichts ändern willst. Quelle: [/mediennutzung/medientag/#regel](../../../mediennutzung/medientag/#regel)
-  - P3 (Inhalt) Du schreibst, was du stattdessen oder daneben machen kannst. Quelle: [/mediennutzung/medientag/#regel](../../../mediennutzung/medientag/#regel)
-- Musterantwort: Ein Beispiel: Mir tut gut, abends ein Hörspiel zu hören, weil ich dabei ruhig werde. Ich möchte nicht mehr beim Essen Videos schauen. Stattdessen erzähle ich am Tisch, was in der Schule los war.
+  - P1 (Inhalt) Ich habe gesagt, dass das lange Zeichnen Ben gutgetan hat, weil er dabei etwas gestaltet und Kontakt zu seiner Cousine hatte. Quelle: [/mediennutzung/zwecke/#regel](../../../mediennutzung/zwecke/#regel)
+  - P2 (Inhalt) Ich habe gesagt, dass er wahrscheinlich wegen der kurzen Schreck-Videos im Bett wach lag. Quelle: [/mediennutzung/medientag/#regel](../../../mediennutzung/medientag/#regel)
+  - P3 (Inhalt) Ich habe erklärt, dass Mamas Regel das Gute verbietet und die zehn Minuten im Bett trotzdem erlaubt. Quelle: [/mediennutzung/medientag/#regel](../../../mediennutzung/medientag/#regel)
+  - P4 (Inhalt) Ich habe einen Vorsatz vorgeschlagen, der bei den Videos im Bett ansetzt. Quelle: [/mediennutzung/medientag/#regel](../../../mediennutzung/medientag/#regel)
+- Musterantwort: Ben, das lange Zeichnen hat dir gutgetan: Du hast etwas gestaltet und warst mit deiner Cousine zusammen. Wach gelegen hast du wahrscheinlich wegen der Schreck-Videos, obwohl sie nur kurz liefen. Mamas Regel würde das Zeichnen verbieten und die Videos im Bett trotzdem erlauben. Schlag ihr lieber vor, dass das Tablet beim Schlafengehen draußen bleibt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#was-tut-gut](../?via=tutor#was-tut-gut)

@@ -2,9 +2,7 @@
 
 ## Wer steht dahinter?
 
-Die Seite zeigt, wie man bei einer Internetseite fragt, wer dahintersteht: die Autorzeile nennt, wer geschrieben
-hat; das Impressum nennt, wer für die Seite verantwortlich ist, mit Name und Anschrift. Fachbezug heißt: Die
-Person hat durch Beruf oder Aufgabe mit dem Thema zu tun. Fehlt jeder Name, ist die Quelle „unbekannt“.
+Die Seite zeigt, wie man bei einer Internetseite fragt, wer dahintersteht: die Autorzeile nennt, wer geschrieben hat; das Impressum nennt, wer für die Seite verantwortlich ist, mit Name und Anschrift. Fachbezug heißt: Die Person hat durch Beruf oder Aufgabe mit dem Thema zu tun. In einem Netzwerk steht beim Profil, wer schreibt; das Impressum nennt nur den Betreiber. Fehlt jeder Name, ist die Quelle „unbekannt“.
 
 ## Wann ist das geschrieben?
 
@@ -26,9 +24,7 @@ Angabe fehlt der Beleg.
 
 ## Dein Urteil
 
-Die Seite zeigt die Regel: verlässlich nur, wenn der Name Fachbezug hat, das Datum passt, der Zweck informieren ist
-und Quellen genannt sind. Nicht verlässlich, wenn niemand bekannt ist und Belege fehlen, oder wenn die Seite
-verkauft und Belege fehlen. Sonst mit Vorsicht. Auch eine Quelle mit Mängeln kann eine wahre Aussage enthalten.
+Die Seite zeigt die Regel: verlässlich nur, wenn der Name Fachbezug hat, das Datum passt, der Zweck informieren ist und Quellen genannt sind. Nicht verlässlich, wenn drei oder vier Fragen schlecht ausfallen, wenn niemand bekannt ist und Belege fehlen oder wenn die Seite verkauft und Belege fehlen. Sonst mit Vorsicht. Auch eine Quelle mit Mängeln kann eine wahre Aussage enthalten.
 
 ## Welche Quelle ist besser?
 

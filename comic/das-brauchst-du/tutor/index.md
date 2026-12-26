@@ -45,8 +45,7 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurze Wiederholung: Ort, Zeit, Figuren, Handlungsschritte und Höhepunkt einer Geschichte.
 
-Comics erzählen Geschichten. Dafür brauchst du fünf Fragen, die du von Erzählungen kennst.
-Mehr dazu: [Handlung erschließen](https://lernapps.net/apps/map/deutsch/c/handlung-erschliessen/).
+Über deine eigene Mediennutzung hast du nachgedacht. Jetzt schaust du, wie ein Medium erzählt: der Comic. Wenn du jemandem einen Comic nacherzählst und hörst „Und dann? Wo war das überhaupt?“, helfen dir fünf Fragen, die du von Erzählungen kennst. Mehr dazu: [Handlung erschließen](https://lernapps.net/apps/map/deutsch/c/handlung-erschliessen/).
 
 Fünf Fragen an jede Geschichte:
 - Frage | Beispiel
@@ -58,7 +57,7 @@ Fünf Fragen an jede Geschichte:
 
 **Merke: Merke**
 
-Im Comic stehen Ort, Zeit und Figuren oft nur im Bild. Schau genau hin, nicht nur auf den Text.
+Im Comic stehen Ort, Zeit und Figuren oft nur im Bild. Schau dort genauso hin wie auf den Text.
 
 - Aufgabe `hoehepunkt` (unten)
 
@@ -67,9 +66,9 @@ Im Comic stehen Ort, Zeit und Figuren oft nur im Bild. Schau genau hin, nicht nu
 - Aufgabe: Ein Kind baut eine Sandburg, eine Welle kommt, die Burg stürzt fast ein, das Kind gräbt schnell einen Graben. Wo ist es am spannendsten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Als das Kind zu bauen beginnt – Das ist der Anfang. Da ist noch nichts in Gefahr.
+  - ✗ Als das Kind gerade anfängt, die Burg zu bauen – Das ist der Anfang. Da ist noch nichts in Gefahr.
   - ✓ Als die Welle kommt und die Burg fast einstürzt – Hier steht am meisten auf dem Spiel.
-  - ✗ Als der Graben fertig ist – Danach löst sich die Spannung schon.
+  - ✗ Als der Graben rund um die Burg fertig ist – Danach löst sich die Spannung schon.
 - Lösung: Als die Welle kommt und die Burg fast einstürzt
 - Erklärung: Der Höhepunkt ist die spannendste Stelle.
 - Link: [../?via=tutor#hoehepunkt](../?via=tutor#hoehepunkt)
