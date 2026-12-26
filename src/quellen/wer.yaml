@@ -20,9 +20,9 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Treffer 1:** „So schläft der Koala“, von Dr. Eva Kurz, Zahnärztin.
+              **Treffer 1:** „So schläft der Koala“, von Dr. Jana Lorenz, Zahnärztin.
 
-              **Treffer 2:** „Koalas im Baum“, von Dr. Mira Sonnfeld, Tierärztin im Zoo Musterstadt.
+              **Treffer 2:** „Koalas im Baum“, von Dr. Timo Weiß, Tierarzt im Zoo Musterstadt.
 
               **Treffer 3:** „Koala-Liebe“, Beitrag vom Profil „Dr_Koala“ mit 5000 Freunden.
       - type: single-choice
@@ -34,9 +34,9 @@ blocks:
           - text: Bei Treffer 1, von der Zahnärztin
             correct: false
             info: Ihr Doktortitel und ihr Name stehen da. Ihre Arbeit sind aber Zähne.
-          - text: Bei Treffer 2, von der Tierärztin im Zoo
+          - text: Bei Treffer 2, vom Tierarzt im Zoo
             correct: true
-            info: Sie nennt ihren Namen, und ihre Arbeit sind Tiere im Zoo.
+            info: Er nennt seinen Namen, und seine Arbeit sind Tiere im Zoo.
           - text: Bei Treffer 3, mit den vielen Freunden
             correct: false
             info: Einen Profilnamen kann sich jeder aussuchen. Freunde zeigen nicht, was jemand gelernt hat.

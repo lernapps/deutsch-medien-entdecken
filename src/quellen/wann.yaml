@@ -22,7 +22,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Seite 1**, Stand: vor 6 Jahren, von einer Tierpflegerin: „Der Zoo Musterstadt hat bis 17 Uhr geöffnet.“
+              **Seite 1**, Stand: vor 6 Jahren, von einer Tierpflegerin: „Die Löwen im Zoo Musterstadt werden um 15 Uhr gefüttert.“
 
               **Seite 2**, Stand: vor 6 Jahren, von derselben Tierpflegerin: „Eine Spinne hat acht Beine.“
       - type: single-choice
@@ -30,9 +30,9 @@ blocks:
         text: Beide Seiten sind gleich alt und von derselben Person. Welchen Satz würdest du heute ungeprüft aufs Plakat
           schreiben?
         options:
-          - text: Den Satz über den Zoo, denn eine Pflegerin kennt ihn
+          - text: Den Satz über die Löwen, denn eine Pflegerin kennt ihn
             correct: false
-            info: Sie kannte die Zeiten von damals. Öffnungszeiten können inzwischen geändert sein.
+            info: Sie kannte die Zeit von damals. Fütterungszeiten können inzwischen geändert sein.
           - text: Den Satz über die Spinne, denn an den Beinen ändert sich nichts
             correct: true
             info: Spinnen haben heute so viele Beine wie vor sechs Jahren.
@@ -46,7 +46,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Beide Sätze sind gleich alt, und doch ist nur beim Zoo Vorsicht nötig. Öffnungszeiten, Rekorde und die Zahl der Tiere im Gehege ändern sich. Die Zahl der Beine einer Spinne ändert sich nicht. Such deshalb zuerst das Datum, oft in einer Zeile oben oder unten („Stand: …“). Frag dann, ob sich die Antwort auf deine Frage mit der Zeit ändert. Wenn ja, muss die Seite neu sein. Fehlt das Datum ganz, weißt du nicht, wie alt die Angabe ist, und bleibst vorsichtig.
+          Beide Sätze sind gleich alt, und doch ist nur bei den Löwen Vorsicht nötig. Öffnungszeiten, Rekorde und die Zahl der Tiere im Gehege ändern sich. Die Zahl der Beine einer Spinne ändert sich nicht. Such deshalb zuerst das Datum, oft in einer Zeile oben oder unten („Stand: …“). Frag dann, ob sich die Antwort auf deine Frage mit der Zeit ändert. Wenn ja, muss die Seite neu sein. Fehlt das Datum ganz, weißt du nicht, wie alt die Angabe ist, und bleibst vorsichtig.
 
           **Merke: Alt stört nur, wenn sich die Antwort mit der Zeit ändert.**
   - type: section

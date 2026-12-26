@@ -17,19 +17,19 @@ blocks:
     title: Zweimal gesucht
     blocks:
       - type: example
-        title: Jonas sucht für das Koala-Plakat (ausgedacht)
+        title: Jonas sucht für das Igel-Plakat (ausgedacht)
         blocks:
           - type: text
             text: |
-              **Erste Suche:** „Koala“
-              1. Anzeige: Koala-Kissen jetzt kaufen
-              2. Tiere aus aller Welt
-              3. Was frisst ein Koala?
+              **Erste Suche:** „Igel“
+              1. Anzeige: Igel-Häuschen jetzt kaufen
+              2. Tiere im Garten
+              3. Was frisst ein Igel?
 
-              **Zweite Suche:** „Koala Schlaf Stunden“
-              1. Anzeige: Koala-Kissen jetzt kaufen
-              2. Koala: So lange schläft er am Tag
-              3. Schlafen Koalas im Regen?
+              **Zweite Suche:** „Igel Winterschlaf Dauer“
+              1. Anzeige: Igel-Häuschen jetzt kaufen
+              2. Igel: So lange dauert sein Winterschlaf
+              3. Wo schläft ein Igel?
       - type: single-choice
         id: ganzer-satz
         text: Was ist bei der zweiten Suche anders, und was ist gleich geblieben?
@@ -50,7 +50,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jonas’ erste Suche nennt nur das Tier. Darum kommt alles über Koalas und noch mehr. Die zweite nennt auch, was er wissen will. Solche Wörter heißen **Suchwörter**. Nimm die wichtigen Wörter deiner Frage und lass Füllwörter wie „wie“ oder „bitte“ weg. Manchmal passt ein anderes Wort besser: Aus „Wie schnell?“ wird „Geschwindigkeit“. Ein Wort, das viel zu weit, zu eng oder nur ein Nebenthema ist, führt dich weg.
+          Jonas’ erste Suche nennt nur das Tier. Darum kommt alles über Igel und noch mehr. Die zweite nennt auch, was er wissen will. Solche Wörter heißen **Suchwörter**. Nimm die wichtigen Wörter deiner Frage und lass Füllwörter wie „wie“ oder „bitte“ weg. Manchmal passt ein anderes Wort besser: Aus „Wie schnell?“ wird „Geschwindigkeit“. Ein Wort, das viel zu weit, zu eng oder nur ein Nebenthema ist, führt dich weg.
 
           Die Suche zeigt dann **Treffer** mit Titel, Adresse und einer kurzen Vorschau. Oben steht oft eine **Anzeige**: Dafür hat jemand bezahlt, damit du sie zuerst siehst.
 
@@ -129,18 +129,18 @@ blocks:
       - type: single-choice
         id: frage-woerter
         text:
-          Du suchst „Igel“ und bekommst sehr viele Seiten. Du willst wissen, wo ein Igel den Winter verbringt. Welche
+          Du suchst „Fledermaus“ und bekommst sehr viele Seiten. Du willst wissen, wo eine Fledermaus den Winter verbringt. Welche
           Suche hilft am meisten?
         options:
-          - text: Igel Tier Natur
+          - text: Fledermaus Tier Natur
             correct: false
             info: Diese Wörter sagen nichts über den Winter. Die Suche bleibt weit.
-          - text: Igel Winterschlaf Quartier
+          - text: Fledermaus Winter Quartier
             correct: true
             info: Die Wörter nennen genau, was du wissen willst.
-          - text: Igel Winter Futter
+          - text: Fledermaus Winter Futter
             correct: false
-            info: Mit „Futter“ findest du, was Igel fressen, nicht wo sie den Winter verbringen.
+            info: Mit „Futter“ findest du, was Fledermäuse fressen, nicht wo sie den Winter verbringen.
         explanation: Füge das Wort hinzu, das zu deiner Frage gehört.
       - type: multiple-choice
         id: anzeige-zeichen
