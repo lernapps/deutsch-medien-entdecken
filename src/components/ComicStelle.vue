@@ -177,6 +177,8 @@ const alt = computed(
           <path d="M196 80 h10 l-10 12 h10" />
         </template>
         <template v-else-if="task.bild.id === 'zimmer'">
+          <circle cx="70" cy="70" r="14" />
+          <path d="M70 84 v34 M70 94 l-18 12 M70 94 l18 12 M70 118 l-12 20 M70 118 l12 20" />
           <path d="M20 196 h200" />
           <path d="M26 196 v-60 M26 160 h70 v36 M26 150 h24 v10" />
           <path d="M34 146 q16 -22 30 0 q14 -20 30 10 l6 26" />

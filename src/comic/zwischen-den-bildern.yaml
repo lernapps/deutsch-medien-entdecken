@@ -17,7 +17,7 @@ blocks:
       - type: single-choice
         id: luecke-einstieg
         text:
-          "Panel 1: Ein Kind steht vor einem geschlossenen Schrank. Panel 2: Das Kind hält ein großes Geschenk. Was ist
+          "Panel 1: Ein Kind steht vor einem geschlossenen Schrank. Panel 2: Die Schranktür steht offen, das Kind hält ein großes Geschenk. Was ist
           dazwischen passiert?"
         options:
           - text: Das Kind hat den Schrank geöffnet und das Geschenk herausgeholt
@@ -111,7 +111,7 @@ blocks:
           - text: Es hat Panels, zwischen denen man sich etwas dazudenken muss
             correct: false
             info: Das gilt auch für einen kurzen Comicstreifen.
-          - text: Es ist ein Buch, und darin wird mehr als ein Witz zu Ende erzählt
+          - text: Es ist ein Buch mit einer langen, abgeschlossenen Geschichte über mehrere Dinge
             correct: true
             info: Buchform und eine abgeschlossene Geschichte über mehrere Dinge.
           - text: Es handelt von ernsten Dingen, die nur Erwachsene verstehen
@@ -127,7 +127,7 @@ blocks:
 
           **Panel 2:** Ein Koala schläft im Baum. Kasten: „Der Koala schläft immer noch.“
 
-          **Panel 3:** Der Koala sitzt mit großen Augen im Gras. Kasten: „Der Koala ist vom Baum gerutscht und sitzt im Gras.“
+          **Panel 3:** Vorher ist er vom Baum gerutscht. Jetzt sitzt der Koala mit großen Augen im Gras. Kasten: „Der Koala sitzt im Gras.“
 
           Antworte Lea: Warum langweilt der Streifen? Schreib dann neue Texte für die Panels, die etwas ändern.
         points:
