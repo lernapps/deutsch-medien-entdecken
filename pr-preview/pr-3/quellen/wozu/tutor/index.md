@@ -76,7 +76,7 @@ Jetzt prüfst du drei Fragen. Schau auch an den Rand: Dort stehen oft Angebote u
 - Aufgabe: Der Satz über den Winterschlaf stimmt. Warum steht er auf dieser Seite?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Damit du etwas Neues über Igel lernst – Du lernst zwar etwas, aber die Seite endet mit einem Preis.
+  - ✗ Damit du etwas ganz Neues über Igel dazulernst – Du lernst zwar etwas, aber die Seite endet mit einem Preis.
   - ✓ Damit du Lust bekommst, das Häuschen zu kaufen – Überschrift und Preis zeigen, wohin der Satz führen soll.
   - ✗ Damit du über die schlafenden Igel lachen kannst – Hier macht niemand einen Witz. Es gibt ein Angebot mit Preis.
 - Lösung: Damit du Lust bekommst, das Häuschen zu kaufen
@@ -175,7 +175,7 @@ Jetzt prüfst du drei Fragen. Schau auch an den Rand: Dort stehen oft Angebote u
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zum Informieren, denn die Anzeige ist von jemand anderem – Die Seite selbst bietet nichts an. Genau lesen lohnt sich trotzdem.
   - ✗ Zum Verkaufen, denn am Rand steht ein Angebot mit Rabatt – Schau, wer etwas anbietet und worum es in Überschrift und Text geht.
-  - ✗ Zum Überzeugen, denn alle sollen Fahrrad fahren – Im Text steht keine Meinung, die du teilen sollst.
+  - ✗ Zum Überzeugen, denn alle sollen jetzt mehr Fahrrad fahren – Im Text steht keine Meinung, die du teilen sollst.
 - Lösung: Zum Informieren, denn die Anzeige ist von jemand anderem
 - Erklärung: Entscheidend ist, was die Seite selbst will. Eine fremde Anzeige ändert das nicht.
 - Link: [../?via=tutor#grenzfall](../?via=tutor#grenzfall)

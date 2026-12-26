@@ -200,10 +200,10 @@ Zwischen den Schrank-Bildern hast du das Öffnen selbst dazugedacht. Ein Comic z
 - Aufgabe: Ein dickes Buch erzählt in Panels von einem Umzug, von Heimweh und neuen Freunden. Was spricht dafür, es Graphic Novel zu nennen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es hat Panels, zwischen denen man sich etwas dazudenken muss – Das gilt auch für einen kurzen Comicstreifen.
-  - ✓ Es ist ein Buch mit einer langen, abgeschlossenen Geschichte über mehrere Dinge – Buchform und eine abgeschlossene Geschichte über mehrere Dinge.
+  - ✗ Es erzählt in Panels, zwischen denen man sich etwas dazudenkt – Das gilt auch für einen kurzen Comicstreifen.
+  - ✓ Es ist ein Buch mit einer langen, abgeschlossenen Geschichte – Buchform und eine abgeschlossene Geschichte über mehrere Dinge.
   - ✗ Es handelt von ernsten Dingen, die nur Erwachsene verstehen – Auf das Alter der Leser kommt es nicht an.
-- Lösung: Es ist ein Buch mit einer langen, abgeschlossenen Geschichte über mehrere Dinge
+- Lösung: Es ist ein Buch mit einer langen, abgeschlossenen Geschichte
 - Erklärung: Ein Streifen ist eine kurze Reihe, eine Graphic Novel ein Buch mit einer langen, abgeschlossenen Geschichte.
 - Link: [../?via=tutor#welches-ist-gn](../?via=tutor#welches-ist-gn)
 

@@ -95,9 +95,9 @@ Interaktiv: Ein Bogen für deinen Medientag: Zu bis zu vier Dingen wählst du **
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ab morgen nutze ich überhaupt keine Medien mehr. – Das Video und die Nachrichten haben Mia gutgetan.
-  - ✓ Beim Spielen nach dem Abendessen stelle ich einen Wecker. – Er setzt genau dort an, wo es Mia nicht gut ging.
+  - ✓ Beim Spielen am Abend stelle ich mir einen Wecker. – Er setzt genau dort an, wo es Mia nicht gut ging.
   - ✗ Ich schaue mir ab morgen keine Backvideos mehr an. – Damit war Mia danach zufrieden.
-- Lösung: Beim Spielen nach dem Abendessen stelle ich einen Wecker.
+- Lösung: Beim Spielen am Abend stelle ich mir einen Wecker.
 - Erklärung: Nachdenken heißt, genau hinzusehen, was guttut und was nicht.
 - Link: [../?via=tutor#mia-vorsatz](../?via=tutor#mia-vorsatz)
 

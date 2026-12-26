@@ -49,13 +49,13 @@ Du weißt, welche Fragen du an eine Geschichte stellst. Vielleicht hast du beim 
 
 **Beispiel: Ein Bild aus Bens Comic (ausgedacht)**
 
-Ben, 11 Jahre alt, schleicht zur Haustür hinaus. Oben in einem Kasten steht: „Sehr früh am Morgen.“ Über Ben schwebt eine Wolke: „Hoffentlich merkt es keiner.“ Neben der Tür steht riesig: „RUMMS!“ Aus dem Flur ragt eine Blase mit Spitze: „Ben?“
+Ben, 11 Jahre alt, schleicht zur Haustür hinaus. Oben in einem Kasten steht: „Sehr früh am Morgen.“ Über Ben schwebt eine Wolke: „Hoffentlich merkt’s keiner.“ Neben der Tür steht riesig: „RUMMS! KRACH! BOING!“ Aus dem Flur ragt eine Blase mit Spitze: „Ben, bist du schon wach?“
 
 - Aufgabe `woran-erkennst` (unten)
 
 ### Die Zeichen eines Comics
 
-Die vier Texte sehen verschieden aus, weil sie Verschiedenes tun. Jedes Bildfeld heißt **Panel**. Der Kasten ist ein **Blocktext**: Er erzählt dir, etwa wann oder wo. Die Wolke mit den kleinen Kreisen ist eine **Gedankenblase** (auch Denkblase): Sie zeigt, was Ben denkt. Gesprochenes steht in einer **Sprechblase** mit Spitze zum Mund. Wörter wie „RUMMS“, die wie ein Geräusch klingen, heißen **Lautmalerei**. Striche, die eine Bewegung sichtbar machen, nennt man **Bewegungslinien**.
+Die vier Texte sehen verschieden aus, weil sie Verschiedenes tun. Jedes Bildfeld heißt **Panel**. Der Kasten ist ein **Blocktext**: Er erzählt dir, etwa wann oder wo. Die Wolke mit den kleinen Kreisen ist eine **Gedankenblase** (auch Denkblase): Sie zeigt, was Ben denkt. Gesprochenes steht in einer **Sprechblase** mit Spitze zum Mund. Wörter wie „RUMMS“ oder „BOING“, die wie ein Geräusch klingen, heißen **Lautmalerei**. Striche, die eine Bewegung sichtbar machen, nennt man **Bewegungslinien**.
 
 **Merke: Die Figuren hören, was gesprochen wird und was Geräusche macht, nicht die Gedanken und den Blocktext.**
 
@@ -79,10 +79,10 @@ Die vier Texte sehen verschieden aus, weil sie Verschiedenes tun. Jedes Bildfeld
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Sehr früh am Morgen.“ – Das erzählt nur dir, wann es passiert. Im Haus sagt das niemand.
-  - ✗ „Hoffentlich merkt es keiner.“ – Das denkt Ben. Im Haus bleibt es still.
-  - ✓ „RUMMS!“ – So klingt eine Tür, die zufällt.
-  - ✓ „Ben?“ – Die Blase mit Spitze zeigt, dass jemand ruft.
-- Lösung: „RUMMS!“; „Ben?“
+  - ✗ „Hoffentlich merkt’s keiner.“ – Das denkt Ben. Im Haus bleibt es still.
+  - ✓ „RUMMS! KRACH! BOING!“ – So klingt eine Tür, die zufällt.
+  - ✓ „Ben, bist du schon wach?“ – Die Blase mit Spitze zeigt, dass jemand ruft.
+- Lösung: „RUMMS! KRACH! BOING!“; „Ben, bist du schon wach?“
 - Erklärung: Die Form eines Textes verrät, wer ihn wahrnimmt.
 - Link: [../?via=tutor#woran-erkennst](../?via=tutor#woran-erkennst)
 
@@ -179,8 +179,8 @@ Die vier Texte sehen verschieden aus, weil sie Verschiedenes tun. Jedes Bildfeld
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Lea kann Bens Gedanken gar nicht hören. – Gedanken hört nur, wer liest. Dafür müsste Ben es aussprechen.
-  - ✗ Lea müsste auch in einer Gedankenblase antworten. – Sie darf sprechen. Das Problem ist, dass sie Bens Gedanken nicht kennen kann.
-  - ✗ Eine Gedankenblase darf keinen Satz enthalten. – In Gedankenblasen stehen oft ganze Sätze.
+  - ✗ Lea müsste in einer Gedankenblase antworten. – Sie darf sprechen. Das Problem ist, dass sie Bens Gedanken nicht kennen kann.
+  - ✗ Eine Gedankenblase darf keinen Satz zeigen. – In Gedankenblasen stehen oft ganze Sätze.
 - Lösung: Lea kann Bens Gedanken gar nicht hören.
 - Erklärung: Die anderen Figuren hören nur, was in Sprechblasen steht.
 - Link: [../?via=tutor#nur-laut](../?via=tutor#nur-laut)

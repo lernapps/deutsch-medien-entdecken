@@ -89,9 +89,9 @@ Die vier Fragen und die erste aus der Suche („Passt der Treffer?“) ergeben z
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ich übernehme ihn gleich, denn drei Antworten sind gut – Die Seite will Geld verdienen. Das kann eine Angabe schöner machen, als sie ist.
-  - ✓ Ich sehe zuerst an der genannten Stelle nach – Die Seite nennt eine Stelle. Dort kannst du den Satz prüfen.
+  - ✓ Ich sehe erst einmal an der genannten Stelle nach – Die Seite nennt eine Stelle. Dort kannst du den Satz prüfen.
   - ✗ Ich streiche ihn, denn wer etwas verkauft, der lügt – Eine Seite, die verkauft, kann trotzdem Richtiges schreiben.
-- Lösung: Ich sehe zuerst an der genannten Stelle nach
+- Lösung: Ich sehe erst einmal an der genannten Stelle nach
 - Erklärung: Eine einzige schlechte Antwort macht eine Seite noch nicht wertlos, aber auch nicht sicher.
 - Link: [../?via=tutor#urteil-raten](../?via=tutor#urteil-raten)
 

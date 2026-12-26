@@ -147,9 +147,9 @@ Ordne jede Karte einem Zweck zu. Bei manchen passen zwei oder drei. Dann zählt 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ben spielt mit einer Freundin und redet dabei mit ihr – Er hält dabei auch Kontakt.
   - ✗ Ben spielt ein Rennspiel und freut sich über den Sieg – Das ist Unterhaltung. Es passt zu Bens Satz.
-  - ✓ Ben übt mit einem Rechenspiel das Einmaleins – Er will dabei etwas können, also lernt er.
-  - ✗ Ben spielt ein Rennspiel länger, als er wollte – Die Dauer sagt nichts über einen anderen Zweck.
-- Lösung: Ben spielt mit einer Freundin und redet dabei mit ihr; Ben übt mit einem Rechenspiel das Einmaleins
+  - ✓ Ben übt mit einem Rechenspiel jeden Tag das Einmaleins – Er will dabei etwas können, also lernt er.
+  - ✗ Ben spielt ein Rennspiel viel länger, als er wollte – Die Dauer sagt nichts über einen anderen Zweck.
+- Lösung: Ben spielt mit einer Freundin und redet dabei mit ihr; Ben übt mit einem Rechenspiel jeden Tag das Einmaleins
 - Erklärung: Ein Spiel kann neben dem Spaß noch etwas anderes leisten.
 - Link: [../?via=tutor#zweck-beispiele](../?via=tutor#zweck-beispiele)
 

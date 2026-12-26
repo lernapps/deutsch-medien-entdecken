@@ -88,9 +88,9 @@ Wähle deine Antwort, tippe auf **Stelle zeigen** und dann in der Quelle auf die
 - Aufgabe: Alle drei haben ein „Dr“. Bei welchem Treffer weißt du, dass die Person durch ihre Arbeit mit Igeln zu tun haben kann?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Bei Treffer 1, von der Zahnärztin – Ihr Doktortitel und ihr Name stehen da. Ihre Arbeit sind aber Zähne.
+  - ✗ Bei Treffer 1, von der Zahnärztin mit Titel – Ihr Doktortitel und ihr Name stehen da. Ihre Arbeit sind aber Zähne.
   - ✓ Bei Treffer 2, vom Tierarzt der Igelstation – Er nennt seinen Namen, und seine Arbeit sind Igel.
-  - ✗ Bei Treffer 3, mit den vielen Freunden – Einen Profilnamen kann sich jeder aussuchen. Freunde zeigen nicht, was jemand gelernt hat.
+  - ✗ Bei Treffer 3, vom Profil mit vielen Freunden – Einen Profilnamen kann sich jeder aussuchen. Freunde zeigen nicht, was jemand gelernt hat.
 - Lösung: Bei Treffer 2, vom Tierarzt der Igelstation
 - Erklärung: Ein Titel allein sagt nicht, womit sich jemand auskennt. Es kommt auf den Beruf oder die Aufgabe an.
 - Link: [../?via=tutor#wem-zuerst](../?via=tutor#wem-zuerst)
@@ -179,7 +179,7 @@ Wähle deine Antwort, tippe auf **Stelle zeigen** und dann in der Quelle auf die
 - Aufgabe: Jonas sagt: „Im Impressum steht Nina Alt. Sie schreibt Pferdebücher. Also kann ich ihr beim Gewicht eines Kaninchens trauen.“ Was fehlt in seiner Begründung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Name, denn einen Namen hat er gar nicht gefunden – Den Namen hat er: Nina Alt.
+  - ✗ Ein Name, denn einen richtigen Namen hat er gar nicht gefunden – Den Namen hat er: Nina Alt.
   - ✓ Ein Fachbezug, denn Pferdebücher sagen nichts über Kaninchen – Ihre Arbeit hat mit dem Thema nichts zu tun.
   - ✗ Eine Anschrift, denn ohne sie zählt ein Name überhaupt nicht – Ein Impressum nennt auch die Anschrift. Am Thema ändert sie nichts.
 - Lösung: Ein Fachbezug, denn Pferdebücher sagen nichts über Kaninchen

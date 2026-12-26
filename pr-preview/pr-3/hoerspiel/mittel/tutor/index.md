@@ -183,8 +183,8 @@ In den Hörproben haben sich drei Dinge geändert: die **Stimme** (flüstern ode
 - Aufgabe: Der Satz „Du bist wieder da!“ soll erschrocken klingen. Wie spricht man ihn am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Langsam und fröhlich singend – So klingt Freude, nicht Schreck.
-  - ✗ Ganz gleichmäßig wie beim Vorlesen einer Liste – Ohne Veränderung hört man kein Gefühl.
+  - ✗ Langsam und fröhlich, fast wie gesungen – So klingt Freude, nicht Schreck.
+  - ✗ Gleichmäßig wie beim Vorlesen einer Liste – Ohne Veränderung hört man kein Gefühl.
   - ✓ Schnell, hoch und mit kurzem Luftholen – Schreck macht die Stimme schnell und hoch.
 - Lösung: Schnell, hoch und mit kurzem Luftholen
 - Erklärung: Die Stimme macht den Satz zu einem Gefühl.
@@ -197,7 +197,7 @@ In den Hörproben haben sich drei Dinge geändert: die **Stimme** (flüstern ode
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Erst ist es spannend, dann fröhlich – Man wartet zuerst, dann löst sich das Warten in Freude.
   - ✗ Erst ist es traurig, dann spannend – Ticken und Rascheln klingen nicht nach Trauer, und beim Jubel wartet man nicht mehr.
-  - ✗ Die Stimmung bleibt, nur die Lautstärke steigt – Die Musik und der Jubel ändern auch, wie man sich fühlt.
+  - ✗ Alles bleibt gleich, nur wird es lauter – Die Musik und der Jubel ändern auch, wie man sich fühlt.
 - Lösung: Erst ist es spannend, dann fröhlich
 - Erklärung: Spannung ist das Warten, die Stimmung ist das Gefühl dabei.
 - Link: [../?via=tutor#spannung-stimmung](../?via=tutor#spannung-stimmung)

@@ -180,9 +180,9 @@ Die beiden Panels zeigen: Du verstehst eine Stelle erst, wenn du fragst, was das
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Vielleicht geht es ihr in Wahrheit nicht gut – Die Haltung zeigt etwas anderes als der Satz.
-  - ✗ Die Figur ist heute rundum zufrieden – Hängende Schultern und gesenkter Blick passen nicht dazu.
+  - ✗ Die Figur ist heute rundum froh und zufrieden – Hängende Schultern und gesenkter Blick passen nicht dazu.
   - ✓ Ihr Satz und ihre Haltung passen nicht zusammen – Das ist ein Widerspruch zwischen Bild und Text.
-  - ✗ Sie hat eine schlechte Note bekommen – Das Bild zeigt ein Gefühl, aber keinen Grund dafür.
+  - ✗ Sie hat gerade eine schlechte Note bekommen – Das Bild zeigt ein Gefühl, aber keinen Grund dafür.
 - Lösung: Vielleicht geht es ihr in Wahrheit nicht gut; Ihr Satz und ihre Haltung passen nicht zusammen
 - Erklärung: Das Bild erzählt mit. Einen Grund darfst du nur nennen, wenn er zu sehen ist.
 - Link: [../?via=tutor#gefuehl](../?via=tutor#gefuehl)

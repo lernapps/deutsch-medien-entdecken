@@ -83,7 +83,7 @@ Nimm das passende Buch, schau ins Register und wähle die Seite.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ In „Vögel der Welt“, weil dort mehr Vögel vorkommen – Ein Buch über viele Vögel hat für jeden nur wenig Platz.
   - ✓ In „Pinguine im Eis“, weil ein Kapitel zur Frage passt – Beim Brüten geht es um die Eier.
-  - ✗ In beiden von vorn, damit dir nichts entgeht – Beide Bücher sagen dir, wo etwas steht. Nutze das.
+  - ✗ In beiden von vorn bis hinten, damit nichts entgeht – Beide Bücher sagen dir, wo etwas steht. Nutze das.
 - Lösung: In „Pinguine im Eis“, weil ein Kapitel zur Frage passt
 - Erklärung: Die Listen vorn und hinten im Buch zeigen, ob es zu deiner Frage passt und wo die Antwort steht.
 - Link: [../?via=tutor#welches-buch](../?via=tutor#welches-buch)
@@ -96,7 +96,8 @@ Nimm das passende Buch, schau ins Register und wähle die Seite.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Füllwörter, ein zu weites, zu enges oder nebensächliches Wort in die Suche geschrieben.
   - F2: Die Anzeige oder einen Treffer zu einer anderen Frage gewählt.
-  - F3: Eine Geschichte statt eines Sachbuchs genommen.
+  - F3: Bei zwei Bedingungen einen Treffer gewählt, der nur eine erfüllt.
+  - F4: Eine Geschichte statt eines Sachbuchs genommen.
 - Link zu Nummer n: `../?buch-wahl=n&via=tutor#buch-wahl`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Welches Buch aus der Bibliothek nimmst du? Deine Frage: Wie lange ruht ein Koala am Tag? - Tiere der Erde (Sachbuch). Inhaltsverzeichnis: Afrika, ab Seite 6; Asien, ab Seite 20; Australien, ab Seite 40. Register: Elefant 8, Koala 42, Tiger 24 - Beuteltiere (Sachbuch). Inhaltsverzeichnis: Wie Koalas leben, ab Seite 8; Essen und Trinken, ab Seite 20; Ein Tag im Baum, ab Seite 30. Register: Eukalyptus 22, Jungtier 12, Krallen 9, Schlaf 34 - Kimo der kleine Koala (Geschichte). Inhaltsverzeichnis: Kimo wacht auf; Der Sturm; Kimo findet Freunde. Dieses Buch hat kein Register. → Lösung: Buch „Beuteltiere“, Register: Schlaf, Seite 34.
@@ -173,8 +174,8 @@ Nimm das passende Buch, schau ins Register und wähle die Seite.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ich schaue unter einem verwandten Wort wie „Wasser“ nach – Das Buch kann dieselbe Sache mit einem anderen Wort nennen.
-  - ✗ Ich weiß dann, dass in dem Buch nichts dazu steht – Vielleicht heißt die Sache dort nur anders.
-  - ✗ Ich lese das ganze Buch von der ersten Seite an – Das geht, dauert aber lange. Versuch erst etwas Schnelleres.
+  - ✗ Ich weiß dann sicher, dass im Buch nichts dazu steht – Vielleicht heißt die Sache dort nur anders.
+  - ✗ Ich lese das ganze Buch von der ersten Seite bis zum Ende – Das geht, dauert aber lange. Versuch erst etwas Schnelleres.
 - Lösung: Ich schaue unter einem verwandten Wort wie „Wasser“ nach
 - Erklärung: Im Register steht ein Wort für die Sache. Es muss nicht dein Wort sein.
 - Link: [../?via=tutor#was-im-register](../?via=tutor#was-im-register)
