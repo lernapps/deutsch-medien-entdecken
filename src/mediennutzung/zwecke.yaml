@@ -91,20 +91,23 @@ blocks:
     id: uebung
     title: Begründe
     blocks:
-      - type: single-choice
+      - type: multiple-choice
         id: zweck-beispiele
-        text: "Ben sagt: „Ein Spiel ist immer nur zur Unterhaltung da.“ Welches Beispiel widerlegt das am besten?"
+        text: "Ben sagt: „Ein Spiel ist immer nur zur Unterhaltung da.“ Welche Beispiele widerlegen das?"
         options:
-          - text: Ben spielt ein Rennspiel und freut sich über den Sieg
-            correct: false
-            info: Das ist Unterhaltung. Es passt zu Bens Satz.
-          - text: Ben spielt ein Rennspiel länger, als er wollte
-            correct: false
-            info: Die Dauer sagt nichts über einen anderen Zweck.
           - text: Ben spielt mit einer Freundin und redet dabei mit ihr
             correct: true
             info: Er hält dabei auch Kontakt.
-        explanation: Dieselbe Tätigkeit kann neben dem Spaß noch etwas anderes leisten.
+          - text: Ben spielt ein Rennspiel und freut sich über den Sieg
+            correct: false
+            info: Das ist Unterhaltung. Es passt zu Bens Satz.
+          - text: Ben übt mit einem Rechenspiel das Einmaleins
+            correct: true
+            info: Er will dabei etwas können, also lernt er.
+          - text: Ben spielt ein Rennspiel länger, als er wollte
+            correct: false
+            info: Die Dauer sagt nichts über einen anderen Zweck.
+        explanation: Ein Spiel kann neben dem Spaß noch etwas anderes leisten.
       - type: single-choice
         id: zwei-zwecke
         text: Ole kocht mit seinem Papa nach einem Rezeptvideo und hat dabei viel Spaß. Welche Zwecke hat das Video?
